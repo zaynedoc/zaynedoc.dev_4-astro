@@ -16,6 +16,36 @@ const pageEntry = ['home','works','roles','me','wave'].includes(page) || 'cover'
 <!doctype html>
 <html lang="en"><head>
   <meta charset="UTF-8" />
+  {page === 'home' && <script is:inline>
+    (() => {
+      if (!matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+      const root = document.documentElement;
+      root.setAttribute('data-landing-entry-pending', '');
+      let paintObserver;
+      const reveal = () => {
+        root.removeAttribute('data-landing-entry-pending');
+        paintObserver?.disconnect();
+        clearTimeout(fallback);
+      };
+      // Release the page even if a deferred resource prevents DOMContentLoaded.
+      const fallback = setTimeout(reveal, 2500);
+      document.addEventListener('DOMContentLoaded', () => {
+        requestAnimationFrame(() => {
+          document.fonts.ready.then(() => {
+            if (!root.hasAttribute('data-landing-entry-pending')) return;
+            // CSS animations can finish while the browser holds the first paint.
+            if (performance.getEntriesByType('paint').length ||
+                !window.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {
+              requestAnimationFrame(reveal);
+              return;
+            }
+            paintObserver = new PerformanceObserver(() => requestAnimationFrame(reveal));
+            paintObserver.observe({ type: 'paint', buffered: true });
+          });
+        });
+      }, { once: true });
+    })();
+  </script>}
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content={config.description} />
   <meta name="robots" content={['resume','404','library','wave'].includes(page) ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
