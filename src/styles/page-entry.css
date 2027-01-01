@@ -1,0 +1,21 @@
+@keyframes portfolio-page-enter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* A page without the shared header enters as one complete surface. */
+  body[data-page-entry] main.portfolio:not(:has(> .site-header)) {
+    animation: portfolio-page-enter 300ms ease-out backwards;
+  }
+
+  body[data-page-entry] main.portfolio > .site-header {
+    animation: portfolio-page-enter 300ms ease-out backwards;
+  }
+
+  /* Keep every content block on the same schedule, including display:contents islands. */
+  body[data-page-entry] main.portfolio:has(> .site-header) > :not(.site-header, .sr-only, astro-island, script, style),
+  body[data-page-entry] main.portfolio:has(> .site-header) > astro-island > :not(script, style, astro-slot, astro-static-slot) {
+    animation: portfolio-page-enter 300ms ease-out 300ms backwards;
+  }
+}

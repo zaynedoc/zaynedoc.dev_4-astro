@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import '../styles/font.css';
+import '../styles/page-entry.css';
 import { siteConfig, structuredData, type PageName } from '../data/site';
 import libraryOg from '../data/library-og.generated.json';
 import listeningData from '../data/listening-stats.generated.json';
@@ -10,6 +11,7 @@ const config = page === 'library' ? {title:'Music Library | Zayne Dockery',descr
 const image = page==='library' ? `/images/library-og.png?v=${libraryOg.version}` : page==='wave' ? '/images/wave-og.png' : 'cover' in config ? `/og/case-studies/${config.cover.file}` : siteConfig.socialImage.path;
 const imageAlt = page==='library' ? libraryOg.alt : page==='wave' ? 'A wave climbing through tight switchbacks on Hard difficulty.' : 'cover' in config ? config.cover.alt : siteConfig.socialImage.alt;
 const canonical = new URL(config.path, siteConfig.url).href;
+const pageEntry = ['home','works','roles','me','wave'].includes(page) || 'cover' in config;
 ---
 <!doctype html>
 <html lang="en"><head>
@@ -31,4 +33,4 @@ const canonical = new URL(config.path, siteConfig.url).href;
   <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={config.title} />
   <meta name="twitter:description" content={config.description} /><meta name="twitter:image" content={new URL(image, siteConfig.url).href} /><meta name="twitter:image:alt" content={imageAlt} />
   <script type="application/ld+json" set:html={JSON.stringify(structuredData).replace(/</g, '\\u003c')} />
-</head><body><slot /></body></html>
+</head><body data-page-entry={pageEntry ? page : undefined}><slot /></body></html>
