@@ -77,7 +77,7 @@ try {
     const hash = decodeURIComponent(new URL(url).hash.slice(1));
     if (hash) assert.ok(await page.evaluate(id => Boolean(document.getElementById(id)), hash), `${url} missing anchor`);
   }
-  for (const route of ['/missing', '/works/1118', '/works/szg', '/library', '/wave']) {
+  for (const route of ['/missing', '/library', '/wave']) {
     assert.equal((await page.goto(origin + route)).status(), 404, route);
   }
   for (const route of ['/work','/archive']) {

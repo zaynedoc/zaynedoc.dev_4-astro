@@ -20,10 +20,10 @@ const { items } = Astro.props;
       </summary>
       <div class={styles.reveal}><div class={styles.panel}>
         {item.details.carousel && <ProjectCarousel {...item.details.carousel} sizes="(max-width:45rem) 90vw,40rem" keyboardNavigation client:visible />}
-        {item.details.videoSrc && item.id !== '1118' && <div class={`${styles.video} media-frame`}><video data-src={item.details.videoSrc} poster={`/images/project-posters/${item.id}.webp`} width="960" height="540" aria-label={`${item.title} project demonstration`} controls loop muted playsinline preload="none" /></div>}
-        {item.details.thumbnail && item.id !== 'szg' && (item.logo ? <a href={item.url} aria-label={`Visit ${item.title}`} target="_blank" rel="noreferrer"><img class={styles.thumbnail} src={item.details.thumbnail.src} alt={item.details.thumbnail.alt} width="1920" height="1080" loading="lazy" decoding="async" /></a> : <img class={styles.thumbnail} src={item.details.thumbnail.src} alt={item.details.thumbnail.alt} width="1920" height="1080" loading="lazy" decoding="async" />)}
+        {item.details.videoSrc && <div class={`${styles.video} media-frame`}><video data-src={item.details.videoSrc} poster={`/images/project-posters/${item.id}.webp`} width="960" height="540" aria-label={`${item.title} project demonstration`} controls loop muted playsinline preload="none" /></div>}
+        {item.details.thumbnail && (item.logo ? <a href={item.url} aria-label={`Visit ${item.title}`} target="_blank" rel="noreferrer"><img class={styles.thumbnail} src={item.details.thumbnail.src} alt={item.details.thumbnail.alt} width="1920" height="1080" loading="lazy" decoding="async" /></a> : <img class={styles.thumbnail} src={item.details.thumbnail.src} alt={item.details.thumbnail.alt} width="1920" height="1080" loading="lazy" decoding="async" />)}
         <div class={styles.description}>{item.details.description && <p>{item.details.description}</p>}{item.details.descriptionHtml && <Fragment set:html={item.details.descriptionHtml} />}</div>
-        {item.id !== '1118' && item.id !== 'szg' && !(item.logo && item.details.thumbnail && !item.details.carousel && !item.details.videoSrc) && <div class={styles.actions}>
+        {!(item.logo && item.details.thumbnail && !item.details.carousel && !item.details.videoSrc) && <div class={styles.actions}>
           {item.caseStudyHref && <a href={item.caseStudyHref}>Read case study</a>}
           <a href={item.url} target={item.urlExternal === false ? undefined : '_blank'} rel="noreferrer">{item.urlExternal === false ? 'Open' : item.logo ? 'Visit' : 'View'} {item.title} {item.urlExternal !== false && <span class="external-arrow" aria-hidden="true">↗</span>}</a>
         </div>}
