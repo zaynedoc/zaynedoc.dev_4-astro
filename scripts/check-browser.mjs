@@ -123,6 +123,7 @@ try {
       await page.waitForFunction(()=>document.querySelector('button[aria-pressed=true]')?.textContent?.includes('Hard'));
       await page.getByRole('button',{name:'Leaderboard',exact:true}).click();
       await page.getByRole('dialog',{name:'Leaderboard',exact:true}).waitFor();
+      await page.getByText('ACE',{exact:true}).waitFor();
       assert.ok(await page.getByText('ACE',{exact:true}).isVisible());
       await page.keyboard.press('Escape');
       await page.getByRole('dialog',{name:'Leaderboard',exact:true}).waitFor({state:'hidden'});
