@@ -2,14 +2,14 @@
 
 An Astro migration of [zaynedoc.dev_4](https://github.com/zaynedoc/zaynedoc.dev_4), preserving its design tokens, typography, content and interactive features. Portfolio pages are prerendered. React islands retain the original carousels, media viewers, music library and Wave game. The homepage uses small native browser scripts for link fitting and email copying.
 
-Use Node 22.23.4 or newer. Development and validation used Node 24.16.0.
+Use Node 24.x. The package engine, version file and GitHub workflow keep development and deployment on the same major version.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-For the production preview, run `npm run preview` and open http://localhost:4321. This builds the Node adapter and serves the result with compression and byte range support. `npm run build` produces the Vercel deployment under `.vercel/output/`. Both commands regenerate share cards and responsive images before compiling. No FFmpeg or Python installation is required for an ordinary build.
+For the production preview, run `npm run preview` and open http://localhost:4321. This builds the Node adapter and serves the result with compression and byte range support. `npm run build` produces the Vercel deployment under `.vercel/output/`. Both commands regenerate share cards and refresh the responsive image manifest before compiling. Existing image variants are reused when their source content is unchanged. Run `npm run images -- --force` after changing encoding settings or to regenerate all variants. No FFmpeg or Python installation is required for an ordinary build.
 
 The routes are `/`, `/roles`, `/works`, `/me`, `/works/opacity`, `/resume`, `/library` and `/wave`. The existing 404 page, redirects, metadata, sitemap, manifest and indexing restrictions are retained. `/works/1118` and `/works/szg` remain deferred. Their historical timeline entries remain available. Reading fades and cross-page motion are deferred. Carousel controls, automatic cycling, media playback and gameplay remain functional.
 
@@ -37,4 +37,4 @@ Copy `.env.example` to `.env.local` and set `SUPABASE_URL` and `SUPABASE_SECRET_
 
 Wave preserves replay validation, request limits, origin and body checks, duplicate detection, score caching, local best scores and both difficulties. Moving from the footer to Focus carries the selected difficulty once through session storage. A direct visit starts on Easy. Automated submission tests use a local mock database, and the connected leaderboard was checked with a read-only request.
 
-See [the implementation and validation notes](docs/final/README.md), [performance measurements](docs/final/performance.md), and [browser results](docs/final/browser-checks.json). Phase 0 and Phase 1 documents are historical checkpoints. Local validation is complete. Hosted preview verification requires Vercel authentication, and the production domain has not been switched.
+See [the implementation and validation notes](docs/final/README.md), [performance measurements](docs/final/performance.md), and [browser results](docs/final/browser-checks.json). Phase 0 and Phase 1 documents are historical checkpoints. Local validation is complete. The supplied Vercel logs confirm a successful deployment. CLI-based inspection of the deployed project requires Vercel authentication.

@@ -31,4 +31,4 @@ The original robots rule that blocks `/works/opacity` is retained, alongside its
 
 The dependency audit reports 11 transitive findings, with eight moderate and three high findings, through Astro's SVG tooling and Vercel build dependencies. The compatible `path-to-regexp` 6.3.0 override resolves the affected older parser in Vercel routing tools. The remaining findings require upstream changes or major dependency overrides. No forced downgrade or incompatible override was applied. Recheck before deployment.
 
-The Vercel CLI is signed out. The build output and project configuration are ready, but a hosted preview and deployed-header verification require authentication. The production domain remains on the existing website.
+The supplied Vercel logs confirm a successful deployment of commit `d2ad847`. The local Vercel CLI remains signed out, so CLI inspection and deployed-header verification require authentication. The deployment follow-up pins Node to 24.x, explicitly approves the installed esbuild 0.28.2 install script for npm versions that require it, and reuses unchanged image variants during builds. Existing SEO restrictions remain unchanged.
