@@ -1,0 +1,351 @@
+{
+  "sourceCommit": "a400894644d3d3637167d75e6e3bb003dc9edf82",
+  "conditions": "Single Lighthouse mobile run per route, default simulated mobile throttling. Local production server. Lab results are variable and do not measure real-user INP.",
+  "audits": [
+    {
+      "route": "/",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:39:30.701Z",
+      "warnings": [],
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 904.3380999999999,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 904.3380999999999,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "total-blocking-time": {
+          "value": 22,
+          "unit": "millisecond"
+        },
+        "speed-index": {
+          "value": 904.3380999999999,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 401372,
+          "unit": "byte"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "savingsMs": 0
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 0
+        }
+      ]
+    },
+    {
+      "route": "/roles",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:39:35.536Z",
+      "warnings": [],
+      "categories": {
+        "performance": 0.79,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 904.5889999999999,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 5929.589,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "total-blocking-time": {
+          "value": 21,
+          "unit": "millisecond"
+        },
+        "speed-index": {
+          "value": 904.5889999999999,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 863237,
+          "unit": "byte"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "savingsMs": 0
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 150
+        }
+      ]
+    },
+    {
+      "route": "/works",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:39:41.332Z",
+      "warnings": [],
+      "categories": {
+        "performance": 0.9,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 904.6944000000001,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 3694.3888000000006,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "total-blocking-time": {
+          "value": 35,
+          "unit": "millisecond"
+        },
+        "speed-index": {
+          "value": 904.6944000000001,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 433168,
+          "unit": "byte"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "savingsMs": 0
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 90
+        }
+      ]
+    },
+    {
+      "route": "/me",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:39:47.176Z",
+      "warnings": [],
+      "categories": {
+        "performance": 0.82,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1056.4155,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 4973.227125,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "total-blocking-time": {
+          "value": 18.5,
+          "unit": "millisecond"
+        },
+        "speed-index": {
+          "value": 1547.0527485662888,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 733657,
+          "unit": "byte"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "savingsMs": 150
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 380
+        }
+      ]
+    },
+    {
+      "route": "/works/opacity",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:39:53.076Z",
+      "warnings": [],
+      "categories": {
+        "performance": 0.78,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 905.6404,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 6111.2808,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "total-blocking-time": {
+          "value": 25,
+          "unit": "millisecond"
+        },
+        "speed-index": {
+          "value": 905.6404,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 9732158,
+          "unit": "byte"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "savingsMs": 0
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 110
+        }
+      ]
+    },
+    {
+      "route": "/resume",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:39:58.945Z",
+      "warnings": [],
+      "categories": {
+        "performance": 0.95,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.63
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 904.4267,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 904.4267,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.1360874848116647,
+          "unit": "unitless"
+        },
+        "total-blocking-time": {
+          "value": 12.5,
+          "unit": "millisecond"
+        },
+        "speed-index": {
+          "value": 1281.7605480065572,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 403427,
+          "unit": "byte"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "savingsMs": 0
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 0
+        }
+      ]
+    },
+    {
+      "route": "/library",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:40:03.815Z",
+      "warnings": [],
+      "categories": {
+        "performance": 0.76,
+        "accessibility": 0.97,
+        "best-practices": 1,
+        "seo": 0.66
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1206.2266,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 7656.2266,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "total-blocking-time": {
+          "value": 61,
+          "unit": "millisecond"
+        },
+        "speed-index": {
+          "value": 1206.2266,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 4420488,
+          "unit": "byte"
+        }
+      },
+      "opportunities": [
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 0
+        }
+      ]
+    }
+  ]
+}

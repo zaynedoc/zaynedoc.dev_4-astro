@@ -1,0 +1,2488 @@
+{
+  "sourceCommit": "a400894644d3d3637167d75e6e3bb003dc9edf82",
+  "capturedAt": "2027-01-01T06:39:28.833Z",
+  "origin": "http://localhost:3404",
+  "conditions": "Local production server, cold browser contexts, no network/CPU throttling, 2.5 second observation after load. Transfer sizes include HTTP overhead and may be zero for cross-origin resources without Timing-Allow-Origin. No user interactions or scrolling before measurement.",
+  "measurements": [
+    {
+      "route": "/",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Zayne Dockery: Portfolio",
+      "htmlTransferBytes": 4912,
+      "resourceTransferBytes": 393624,
+      "scriptTransferBytes": 169596,
+      "resourceRequests": 21,
+      "domContentLoadedMs": 62,
+      "loadMs": 99,
+      "firstContentfulPaintMs": 848,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/me?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "transferBytes": 508
+        },
+        {
+          "url": "/roles?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/works?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/me?_rsc=JlqABmVvkGgLYtuA",
+          "type": "fetch",
+          "transferBytes": 13229
+        },
+        {
+          "url": "/roles?_rsc=sYjgAPHFG8hqkVoM",
+          "type": "fetch",
+          "transferBytes": 5311
+        },
+        {
+          "url": "/works?_rsc=Wj7h08HJMLQLnivS",
+          "type": "fetch",
+          "transferBytes": 4773
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        },
+        {
+          "url": "/_next/static/chunks/04h9cvlvjidhk.js",
+          "type": "script",
+          "transferBytes": 9207
+        }
+      ]
+    },
+    {
+      "route": "/roles",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Experience of Zayne Dockery",
+      "htmlTransferBytes": 8446,
+      "resourceTransferBytes": 853018,
+      "scriptTransferBytes": 160389,
+      "resourceRequests": 25,
+      "domContentLoadedMs": 90,
+      "loadMs": 127,
+      "firstContentfulPaintMs": 772,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-medium.ttf",
+          "type": "css",
+          "transferBytes": 49234
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/images/roles/bny.png",
+          "type": "img",
+          "transferBytes": 93676
+        },
+        {
+          "url": "/images/roles/separate.svg",
+          "type": "img",
+          "transferBytes": 534
+        },
+        {
+          "url": "/images/roles/figma.png",
+          "type": "img",
+          "transferBytes": 10741
+        },
+        {
+          "url": "/images/roles/knight-hacks.png",
+          "type": "img",
+          "transferBytes": 240011
+        },
+        {
+          "url": "/images/roles/hypercomplex.png",
+          "type": "img",
+          "transferBytes": 13446
+        },
+        {
+          "url": "/images/roles/kdi.png",
+          "type": "img",
+          "transferBytes": 39315
+        },
+        {
+          "url": "/images/roles/moonstone.png",
+          "type": "img",
+          "transferBytes": 32209
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=CncCZ4dFPdm1JL0d",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/?_rsc=nzkYs5cNEEHGsik1",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        }
+      ]
+    },
+    {
+      "route": "/works",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Projects of Zayne Dockery",
+      "htmlTransferBytes": 7664,
+      "resourceTransferBytes": 423620,
+      "scriptTransferBytes": 160389,
+      "resourceRequests": 19,
+      "domContentLoadedMs": 19,
+      "loadMs": 79,
+      "firstContentfulPaintMs": 708,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-medium.ttf",
+          "type": "css",
+          "transferBytes": 49234
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/images/roles/separate.svg",
+          "type": "img",
+          "transferBytes": 534
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=rmFFKLV8bO98UaKw",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/?_rsc=0wM0HApiNVeXhZn9",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        }
+      ]
+    },
+    {
+      "route": "/me",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "errors": [],
+      "title": "About Zayne Dockery",
+      "htmlTransferBytes": 27559,
+      "resourceTransferBytes": 951688,
+      "scriptTransferBytes": 169596,
+      "resourceRequests": 42,
+      "domContentLoadedMs": 99,
+      "loadMs": 209,
+      "firstContentfulPaintMs": 260,
+      "resources": [
+        {
+          "url": "/_next/image?url=%2Fimages%2Fcar1.webp&w=256&q=75",
+          "type": "link",
+          "transferBytes": 3600
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Falbums%2Fwmpl-imported%2Fc418_minecraft-volume-beta.jpg&w=256&q=75",
+          "type": "link",
+          "transferBytes": 5560
+        },
+        {
+          "url": "/images/geometry-dash/jump.webp",
+          "type": "link",
+          "transferBytes": 45794
+        },
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/04h9cvlvjidhk.js",
+          "type": "script",
+          "transferBytes": 9207
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-medium.ttf",
+          "type": "css",
+          "transferBytes": 49234
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fcar2.webp&w=256&q=75",
+          "type": "img",
+          "transferBytes": 10262
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fgenesis-coupe%2Ftaillight.webp&w=256&q=75",
+          "type": "img",
+          "transferBytes": 3550
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fgenesis-coupe%2Fin-the-garage.webp&w=256&q=75",
+          "type": "img",
+          "transferBytes": 9378
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fcar3.webp&w=256&q=75",
+          "type": "img",
+          "transferBytes": 10560
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fgenesis-coupe%2Fdowntown-at-night.webp&w=256&q=75",
+          "type": "img",
+          "transferBytes": 6086
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fgenesis-coupe%2Frooftop-close-up.webp&w=256&q=75",
+          "type": "img",
+          "transferBytes": 9030
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Falbums%2Fwmpl-imported%2Fnintendo_zelda-botw-ost.jpg&w=256&q=75",
+          "type": "img",
+          "transferBytes": 8780
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Falbums%2Fwmpl-imported%2Fc418_minecraft-volume-alpha.jpg&w=256&q=75",
+          "type": "img",
+          "transferBytes": 5436
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Falbums%2Fwmpl-imported%2Feve-x-sou_ao.jpg&w=256&q=75",
+          "type": "img",
+          "transferBytes": 14116
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Falbums%2Feve_official-number.webp&w=256&q=75",
+          "type": "img",
+          "transferBytes": 8678
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Falbums%2Finabakumori_weather-station.webp&w=256&q=75",
+          "type": "img",
+          "transferBytes": 7578
+        },
+        {
+          "url": "/images/geometry-dash/cerberus.webp",
+          "type": "img",
+          "transferBytes": 44484
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Falbums%2Feve_kaizin.webp&w=256&q=75",
+          "type": "img",
+          "transferBytes": 9940
+        },
+        {
+          "url": "/images/geometry-dash/never-make-it.webp",
+          "type": "img",
+          "transferBytes": 26250
+        },
+        {
+          "url": "/images/geometry-dash/dontreplaytheboredom.webp",
+          "type": "img",
+          "transferBytes": 73090
+        },
+        {
+          "url": "/images/geometry-dash/darkheart.webp",
+          "type": "img",
+          "transferBytes": 68124
+        },
+        {
+          "url": "/images/geometry-dash/secretvortex.webp",
+          "type": "img",
+          "transferBytes": 64252
+        },
+        {
+          "url": "/images/geometry-dash/instinct.webp",
+          "type": "img",
+          "transferBytes": 79026
+        },
+        {
+          "url": "/?_rsc=3N5N6-vrRCdpgc88",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/roles?_rsc=3N5N6-vrRCdpgc88",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=TiGr3mNPlKmtHWvK",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/roles?_rsc=yGt1689qYMplY49V",
+          "type": "fetch",
+          "transferBytes": 5311
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        }
+      ]
+    },
+    {
+      "route": "/works/opacity",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Opacity (case study) by Zayne Dockery",
+      "htmlTransferBytes": 11270,
+      "resourceTransferBytes": 10814755,
+      "scriptTransferBytes": 169480,
+      "resourceRequests": 26,
+      "domContentLoadedMs": 191,
+      "loadMs": 240,
+      "firstContentfulPaintMs": 392,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/videos/opacity/before-wrap.png",
+          "type": "video",
+          "transferBytes": 131245
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/0ecnhq0sylebs.js",
+          "type": "script",
+          "transferBytes": 9091
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/videos/opacity/with-wrap.png",
+          "type": "video",
+          "transferBytes": 163190
+        },
+        {
+          "url": "/videos/opacity/with-opacity.png",
+          "type": "video",
+          "transferBytes": 82950
+        },
+        {
+          "url": "/videos/opacity/overview-loop.mp4",
+          "type": "video",
+          "transferBytes": 8856392
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-medium.ttf",
+          "type": "css",
+          "transferBytes": 49234
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/?_rsc=L_volLpViGT8Oi7S",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/works?_rsc=L_volLpViGT8Oi7S",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=r8jejoXH_PMV4h50",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/videos/opacity/before-wrap.mp4",
+          "type": "video",
+          "transferBytes": 1143518
+        },
+        {
+          "url": "/works?_rsc=yXXg9T8ZZPb1kkj4",
+          "type": "fetch",
+          "transferBytes": 4773
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        }
+      ]
+    },
+    {
+      "route": "/resume",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Resume | Zayne Dockery",
+      "htmlTransferBytes": 3495,
+      "resourceTransferBytes": 306375,
+      "scriptTransferBytes": 151723,
+      "resourceRequests": 15,
+      "domContentLoadedMs": 45,
+      "loadMs": 83,
+      "firstContentfulPaintMs": 696,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/Zayne_Dockery_Resume.pdf",
+          "type": "object",
+          "transferBytes": 300
+        },
+        {
+          "url": "/?_rsc=TPFN06gW-xoSO2Nf",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=gQJneEr7SxW8gT9b",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        }
+      ]
+    },
+    {
+      "route": "/library",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Music Library | Zayne Dockery",
+      "htmlTransferBytes": 67633,
+      "resourceTransferBytes": 3885468,
+      "scriptTransferBytes": 175257,
+      "resourceRequests": 34,
+      "domContentLoadedMs": 107,
+      "loadMs": 166,
+      "firstContentfulPaintMs": 808,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/chunks/0ze1u4audq2lo.js",
+          "type": "script",
+          "transferBytes": 1257
+        },
+        {
+          "url": "/_next/static/chunks/29f9rskqrdzt2.js",
+          "type": "script",
+          "transferBytes": 12819
+        },
+        {
+          "url": "/_next/static/chunks/2akre51dnfzyk.js",
+          "type": "script",
+          "transferBytes": 9458
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Flibrary%2Flibrary1.jpg&w=1920&q=75",
+          "type": "img",
+          "transferBytes": 151496
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Flibrary%2Flibrary3.jpg&w=1920&q=75",
+          "type": "img",
+          "transferBytes": 160972
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Flibrary%2Flibrary2.jpg&w=1920&q=75",
+          "type": "img",
+          "transferBytes": 195502
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Flibrary%2Flibrary4.jpg&w=1920&q=75",
+          "type": "img",
+          "transferBytes": 145700
+        },
+        {
+          "url": "/images/albums/wmpl-imported/riot-of-color_colorful.jpg",
+          "type": "img",
+          "transferBytes": 308310
+        },
+        {
+          "url": "/images/albums/wmpl-imported/eve_oyasumi.jpg",
+          "type": "img",
+          "transferBytes": 441721
+        },
+        {
+          "url": "/images/albums/wmpl-imported/xi_parousia.jpg",
+          "type": "img",
+          "transferBytes": 133569
+        },
+        {
+          "url": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg",
+          "type": "img",
+          "transferBytes": 260791
+        },
+        {
+          "url": "/images/albums/wmpl-imported/shigeru-nagata_the-ocean-waves-original-soundtrack.jpg",
+          "type": "img",
+          "transferBytes": 98999
+        },
+        {
+          "url": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg",
+          "type": "img",
+          "transferBytes": 140311
+        },
+        {
+          "url": "/images/albums/wmpl-imported/sou-sense_of_wonder.jpg",
+          "type": "img",
+          "transferBytes": 564560
+        },
+        {
+          "url": "/images/albums/wmpl-imported/ateez_the-world-ep-fin-will.jpg",
+          "type": "img",
+          "transferBytes": 96100
+        },
+        {
+          "url": "/images/albums/wmpl-imported/tomorrow-x-together_the-chaos-chapter-fight-or-escape.jpg",
+          "type": "img",
+          "transferBytes": 78190
+        },
+        {
+          "url": "/images/albums/wmpl-imported/eve_official-number.jpg",
+          "type": "img",
+          "transferBytes": 126385
+        },
+        {
+          "url": "/images/albums/wmpl-imported/sou-x-isubokuro-x-wolpiscarter_sunrise.jpg",
+          "type": "img",
+          "transferBytes": 111027
+        },
+        {
+          "url": "/images/albums/wmpl-imported/sou_solution.jpg",
+          "type": "img",
+          "transferBytes": 483328
+        },
+        {
+          "url": "/images/albums/wmpl-imported/ateez_golden-hour-part-4.jpg",
+          "type": "img",
+          "transferBytes": 96960
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=4AwEdr8VI5Z5k2yI",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/?_rsc=w_PNXempyMZPKWDI",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        }
+      ]
+    },
+    {
+      "route": "/wave",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Wave | Zayne Dockery",
+      "htmlTransferBytes": 4096,
+      "resourceTransferBytes": 316596,
+      "scriptTransferBytes": 151723,
+      "resourceRequests": 15,
+      "domContentLoadedMs": 31,
+      "loadMs": 74,
+      "firstContentfulPaintMs": 696,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/?_rsc=wMF5sPPMfKi_G7pZ",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=Q3qsLP1BkJqfalNk",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        }
+      ]
+    },
+    {
+      "route": "/migration-missing-page",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 404,
+      "errors": [],
+      "title": "404 | Zayne Dockery",
+      "htmlTransferBytes": 4103,
+      "resourceTransferBytes": 457134,
+      "scriptTransferBytes": 169596,
+      "resourceRequests": 25,
+      "domContentLoadedMs": 54,
+      "loadMs": 83,
+      "firstContentfulPaintMs": 708,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-medium.ttf",
+          "type": "css",
+          "transferBytes": 49234
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/?_rsc=OXEfaXsCQr9qpu4a",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/roles?_rsc=OXEfaXsCQr9qpu4a",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/works?_rsc=OXEfaXsCQr9qpu4a",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/me?_rsc=OXEfaXsCQr9qpu4a",
+          "type": "fetch",
+          "transferBytes": 508
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=PzZLURlc8MWSLDh8",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/roles?_rsc=MxCtqqQzHbdjRUN5",
+          "type": "fetch",
+          "transferBytes": 5311
+        },
+        {
+          "url": "/works?_rsc=XEWB12exHK1XqbI0",
+          "type": "fetch",
+          "transferBytes": 4773
+        },
+        {
+          "url": "/me?_rsc=M13qWaKdyTX75Gaf",
+          "type": "fetch",
+          "transferBytes": 13229
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        },
+        {
+          "url": "/_next/static/chunks/04h9cvlvjidhk.js",
+          "type": "script",
+          "transferBytes": 9207
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Zayne Dockery: Portfolio",
+      "htmlTransferBytes": 4912,
+      "resourceTransferBytes": 393624,
+      "scriptTransferBytes": 169596,
+      "resourceRequests": 21,
+      "domContentLoadedMs": 21,
+      "loadMs": 67,
+      "firstContentfulPaintMs": 684,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/me?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "transferBytes": 508
+        },
+        {
+          "url": "/roles?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/works?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/roles?_rsc=sYjgAPHFG8hqkVoM",
+          "type": "fetch",
+          "transferBytes": 5311
+        },
+        {
+          "url": "/me?_rsc=JlqABmVvkGgLYtuA",
+          "type": "fetch",
+          "transferBytes": 13229
+        },
+        {
+          "url": "/works?_rsc=Wj7h08HJMLQLnivS",
+          "type": "fetch",
+          "transferBytes": 4773
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        },
+        {
+          "url": "/_next/static/chunks/04h9cvlvjidhk.js",
+          "type": "script",
+          "transferBytes": 9207
+        }
+      ]
+    },
+    {
+      "route": "/roles",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Experience of Zayne Dockery",
+      "htmlTransferBytes": 8446,
+      "resourceTransferBytes": 852484,
+      "scriptTransferBytes": 160389,
+      "resourceRequests": 24,
+      "domContentLoadedMs": 50,
+      "loadMs": 81,
+      "firstContentfulPaintMs": 708,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-medium.ttf",
+          "type": "css",
+          "transferBytes": 49234
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/images/roles/bny.png",
+          "type": "img",
+          "transferBytes": 93676
+        },
+        {
+          "url": "/images/roles/figma.png",
+          "type": "img",
+          "transferBytes": 10741
+        },
+        {
+          "url": "/images/roles/knight-hacks.png",
+          "type": "img",
+          "transferBytes": 240011
+        },
+        {
+          "url": "/images/roles/kdi.png",
+          "type": "img",
+          "transferBytes": 39315
+        },
+        {
+          "url": "/images/roles/hypercomplex.png",
+          "type": "img",
+          "transferBytes": 13446
+        },
+        {
+          "url": "/images/roles/moonstone.png",
+          "type": "img",
+          "transferBytes": 32209
+        },
+        {
+          "url": "/?_rsc=CncCZ4dFPdm1JL0d",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=nzkYs5cNEEHGsik1",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        }
+      ]
+    },
+    {
+      "route": "/works",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Projects of Zayne Dockery",
+      "htmlTransferBytes": 7664,
+      "resourceTransferBytes": 423086,
+      "scriptTransferBytes": 160389,
+      "resourceRequests": 18,
+      "domContentLoadedMs": 20,
+      "loadMs": 74,
+      "firstContentfulPaintMs": 696,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-medium.ttf",
+          "type": "css",
+          "transferBytes": 49234
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=rmFFKLV8bO98UaKw",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/?_rsc=0wM0HApiNVeXhZn9",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        }
+      ]
+    },
+    {
+      "route": "/me",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "errors": [],
+      "title": "About Zayne Dockery",
+      "htmlTransferBytes": 27559,
+      "resourceTransferBytes": 591830,
+      "scriptTransferBytes": 169596,
+      "resourceRequests": 30,
+      "domContentLoadedMs": 24,
+      "loadMs": 105,
+      "firstContentfulPaintMs": 756,
+      "resources": [
+        {
+          "url": "/_next/image?url=%2Fimages%2Fcar1.webp&w=256&q=75",
+          "type": "link",
+          "transferBytes": 3600
+        },
+        {
+          "url": "/images/geometry-dash/jump.webp",
+          "type": "link",
+          "transferBytes": 45794
+        },
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Falbums%2Fwmpl-imported%2Fc418_minecraft-volume-beta.jpg&w=256&q=75",
+          "type": "link",
+          "transferBytes": 5560
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/chunks/04h9cvlvjidhk.js",
+          "type": "script",
+          "transferBytes": 9207
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-medium.ttf",
+          "type": "css",
+          "transferBytes": 49234
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fcar2.webp&w=256&q=75",
+          "type": "img",
+          "transferBytes": 10262
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fgenesis-coupe%2Ftaillight.webp&w=256&q=75",
+          "type": "img",
+          "transferBytes": 3550
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Falbums%2Fwmpl-imported%2Fc418_minecraft-volume-alpha.jpg&w=256&q=75",
+          "type": "img",
+          "transferBytes": 5436
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Falbums%2Fwmpl-imported%2Fnintendo_zelda-botw-ost.jpg&w=256&q=75",
+          "type": "img",
+          "transferBytes": 8780
+        },
+        {
+          "url": "/images/geometry-dash/cerberus.webp",
+          "type": "img",
+          "transferBytes": 44484
+        },
+        {
+          "url": "/images/geometry-dash/never-make-it.webp",
+          "type": "img",
+          "transferBytes": 26250
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=3N5N6-vrRCdpgc88",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/roles?_rsc=3N5N6-vrRCdpgc88",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/?_rsc=TiGr3mNPlKmtHWvK",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/roles?_rsc=yGt1689qYMplY49V",
+          "type": "fetch",
+          "transferBytes": 5311
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        }
+      ]
+    },
+    {
+      "route": "/works/opacity",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Opacity (case study) by Zayne Dockery",
+      "htmlTransferBytes": 11270,
+      "resourceTransferBytes": 9671237,
+      "scriptTransferBytes": 169480,
+      "resourceRequests": 25,
+      "domContentLoadedMs": 30,
+      "loadMs": 156,
+      "firstContentfulPaintMs": 300,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/videos/opacity/before-wrap.png",
+          "type": "video",
+          "transferBytes": 131245
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/0ecnhq0sylebs.js",
+          "type": "script",
+          "transferBytes": 9091
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/videos/opacity/with-wrap.png",
+          "type": "video",
+          "transferBytes": 163190
+        },
+        {
+          "url": "/videos/opacity/with-opacity.png",
+          "type": "video",
+          "transferBytes": 82950
+        },
+        {
+          "url": "/videos/opacity/overview-loop.mp4",
+          "type": "video",
+          "transferBytes": 8856392
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-medium.ttf",
+          "type": "css",
+          "transferBytes": 49234
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/?_rsc=L_volLpViGT8Oi7S",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/works?_rsc=L_volLpViGT8Oi7S",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=r8jejoXH_PMV4h50",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/works?_rsc=yXXg9T8ZZPb1kkj4",
+          "type": "fetch",
+          "transferBytes": 4773
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        }
+      ]
+    },
+    {
+      "route": "/resume",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Resume | Zayne Dockery",
+      "htmlTransferBytes": 3495,
+      "resourceTransferBytes": 306375,
+      "scriptTransferBytes": 151723,
+      "resourceRequests": 15,
+      "domContentLoadedMs": 28,
+      "loadMs": 68,
+      "firstContentfulPaintMs": 680,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/Zayne_Dockery_Resume.pdf",
+          "type": "object",
+          "transferBytes": 300
+        },
+        {
+          "url": "/?_rsc=TPFN06gW-xoSO2Nf",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=gQJneEr7SxW8gT9b",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        }
+      ]
+    },
+    {
+      "route": "/library",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Music Library | Zayne Dockery",
+      "htmlTransferBytes": 67633,
+      "resourceTransferBytes": 3296290,
+      "scriptTransferBytes": 170122,
+      "resourceRequests": 29,
+      "domContentLoadedMs": 33,
+      "loadMs": 155,
+      "firstContentfulPaintMs": 844,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/0ze1u4audq2lo.js",
+          "type": "script",
+          "transferBytes": 1257
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/chunks/2akre51dnfzyk.js",
+          "type": "script",
+          "transferBytes": 9458
+        },
+        {
+          "url": "/_next/static/chunks/29f9rskqrdzt2.js",
+          "type": "script",
+          "transferBytes": 12819
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Flibrary%2Flibrary1.jpg&w=1920&q=75",
+          "type": "img",
+          "transferBytes": 151496
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Flibrary%2Flibrary2.jpg&w=1920&q=75",
+          "type": "img",
+          "transferBytes": 195502
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Flibrary%2Flibrary3.jpg&w=1920&q=75",
+          "type": "img",
+          "transferBytes": 160972
+        },
+        {
+          "url": "/images/albums/wmpl-imported/riot-of-color_colorful.jpg",
+          "type": "img",
+          "transferBytes": 308310
+        },
+        {
+          "url": "/images/albums/wmpl-imported/eve_oyasumi.jpg",
+          "type": "img",
+          "transferBytes": 441721
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Flibrary%2Flibrary4.jpg&w=1920&q=75",
+          "type": "img",
+          "transferBytes": 145700
+        },
+        {
+          "url": "/images/albums/wmpl-imported/xi_parousia.jpg",
+          "type": "img",
+          "transferBytes": 133569
+        },
+        {
+          "url": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg",
+          "type": "img",
+          "transferBytes": 260791
+        },
+        {
+          "url": "/images/albums/wmpl-imported/shigeru-nagata_the-ocean-waves-original-soundtrack.jpg",
+          "type": "img",
+          "transferBytes": 98999
+        },
+        {
+          "url": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg",
+          "type": "img",
+          "transferBytes": 140311
+        },
+        {
+          "url": "/images/albums/wmpl-imported/sou-sense_of_wonder.jpg",
+          "type": "img",
+          "transferBytes": 564560
+        },
+        {
+          "url": "/images/albums/wmpl-imported/ateez_the-world-ep-fin-will.jpg",
+          "type": "img",
+          "transferBytes": 96100
+        },
+        {
+          "url": "/images/albums/wmpl-imported/tomorrow-x-together_the-chaos-chapter-fight-or-escape.jpg",
+          "type": "img",
+          "transferBytes": 78190
+        },
+        {
+          "url": "/images/albums/wmpl-imported/eve_official-number.jpg",
+          "type": "img",
+          "transferBytes": 126385
+        },
+        {
+          "url": "/images/albums/wmpl-imported/sou-x-isubokuro-x-wolpiscarter_sunrise.jpg",
+          "type": "img",
+          "transferBytes": 111027
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        }
+      ]
+    },
+    {
+      "route": "/wave",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "errors": [],
+      "title": "Wave | Zayne Dockery",
+      "htmlTransferBytes": 4096,
+      "resourceTransferBytes": 316596,
+      "scriptTransferBytes": 151723,
+      "resourceRequests": 15,
+      "domContentLoadedMs": 19,
+      "loadMs": 65,
+      "firstContentfulPaintMs": 684,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/?_rsc=wMF5sPPMfKi_G7pZ",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=Q3qsLP1BkJqfalNk",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        }
+      ]
+    },
+    {
+      "route": "/migration-missing-page",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 404,
+      "errors": [],
+      "title": "404 | Zayne Dockery",
+      "htmlTransferBytes": 4103,
+      "resourceTransferBytes": 457134,
+      "scriptTransferBytes": 169596,
+      "resourceRequests": 25,
+      "domContentLoadedMs": 20,
+      "loadMs": 74,
+      "firstContentfulPaintMs": 696,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1jevqalgdyp61.css",
+          "type": "link",
+          "transferBytes": 6592
+        },
+        {
+          "url": "/_next/static/chunks/2zk83xi7580wf.css",
+          "type": "link",
+          "transferBytes": 12374
+        },
+        {
+          "url": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+          "type": "link",
+          "transferBytes": 4041
+        },
+        {
+          "url": "/_next/static/chunks/31r1mlm7oxtix.js",
+          "type": "script",
+          "transferBytes": 8682
+        },
+        {
+          "url": "/_next/static/chunks/2tgpdtu_4-emo.js",
+          "type": "script",
+          "transferBytes": 45471
+        },
+        {
+          "url": "/_next/static/chunks/2iih9jtxgzjww.js",
+          "type": "script",
+          "transferBytes": 72490
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "script",
+          "transferBytes": 4465
+        },
+        {
+          "url": "/_next/static/chunks/3kd0gwfm-w7nu.js",
+          "type": "script",
+          "transferBytes": 3814
+        },
+        {
+          "url": "/_next/static/chunks/08vmou4pl9hvc.js",
+          "type": "script",
+          "transferBytes": 11666
+        },
+        {
+          "url": "/_next/static/media/zalando-sans-latin-standard-normal.2eju5d8ls51la.woff2",
+          "type": "css",
+          "transferBytes": 86652
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-medium.ttf",
+          "type": "css",
+          "transferBytes": 49234
+        },
+        {
+          "url": "/fonts/zalando-sans-semi-expanded-regular.ttf",
+          "type": "css",
+          "transferBytes": 48590
+        },
+        {
+          "url": "/fonts/game.ttf",
+          "type": "css",
+          "transferBytes": 10521
+        },
+        {
+          "url": "/?_rsc=OXEfaXsCQr9qpu4a",
+          "type": "fetch",
+          "transferBytes": 490
+        },
+        {
+          "url": "/roles?_rsc=OXEfaXsCQr9qpu4a",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/works?_rsc=OXEfaXsCQr9qpu4a",
+          "type": "fetch",
+          "transferBytes": 510
+        },
+        {
+          "url": "/me?_rsc=OXEfaXsCQr9qpu4a",
+          "type": "fetch",
+          "transferBytes": 508
+        },
+        {
+          "url": "/favicon.ico?favicon.1vc7f4fp3gc-i.ico",
+          "type": "other",
+          "transferBytes": 40938
+        },
+        {
+          "url": "/?_rsc=PzZLURlc8MWSLDh8",
+          "type": "fetch",
+          "transferBytes": 3265
+        },
+        {
+          "url": "/roles?_rsc=MxCtqqQzHbdjRUN5",
+          "type": "fetch",
+          "transferBytes": 5311
+        },
+        {
+          "url": "/works?_rsc=XEWB12exHK1XqbI0",
+          "type": "fetch",
+          "transferBytes": 4773
+        },
+        {
+          "url": "/me?_rsc=M13qWaKdyTX75Gaf",
+          "type": "fetch",
+          "transferBytes": 13229
+        },
+        {
+          "url": "/_next/static/chunks/43uk8e84asxv9.js",
+          "type": "script",
+          "transferBytes": 5135
+        },
+        {
+          "url": "/_next/static/chunks/2tusz8v1t2grg.js",
+          "type": "script",
+          "transferBytes": 8666
+        },
+        {
+          "url": "/_next/static/chunks/04h9cvlvjidhk.js",
+          "type": "script",
+          "transferBytes": 9207
+        }
+      ]
+    }
+  ]
+}
