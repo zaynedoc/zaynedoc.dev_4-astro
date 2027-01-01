@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2027-01-01T07:34:34.967Z",
+  "origin": "http://localhost:4321",
+  "checks": [
+    "routes and layout at 390px",
+    "homepage copy, fitting and responsive resizing at 390px",
+    "timeline anchors, video mounting and Back at 390px",
+    "about carousels, album statistics and viewer at 390px",
+    "case study image and video viewer at 390px",
+    "library collection, search, album tracks and artist links at 390px",
+    "Wave difficulty, focus navigation and leaderboard at 390px",
+    "routes and layout at 1440px",
+    "homepage copy, fitting and responsive resizing at 1440px",
+    "timeline anchors, video mounting and Back at 1440px",
+    "about carousels, album statistics and viewer at 1440px",
+    "case study image and video viewer at 1440px",
+    "library collection, search, album tracks and artist links at 1440px",
+    "Wave difficulty, focus navigation and leaderboard at 1440px",
+    "static reading without JavaScript",
+    "HTTP routes, indexing, media ranges and asset caching"
+  ],
+  "errors": []
+}

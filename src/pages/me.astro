@@ -3,23 +3,64 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import Workflow from '../components/Workflow.astro';
-import StaticGallery from '../components/StaticGallery.astro';
-import { carPhotos, geometryDashClips } from '../data/media';
-import albums from '../data/albums.json';
-const firstAlbum = albums[0];
+import { AlbumCollection } from '../components/album-collection';
+import { MediaGallery } from '../me/media-gallery';
+import { carPhotos, geometryDashClips } from '../me/media';
+import { albums } from '../data/albums';
 ---
-<BaseLayout page="me"><main class="portfolio interior" id="top">
-  <SiteHeader />
-  <section class="about-heading" aria-labelledby="who-heading"><h1 id="who-heading">About Zayne Dockery</h1><div class="about-copy"><p>Self-proclaimed “buff wasian dev.” You’ll find me around the UCF area. I’m known to hang out at <a href="/roles#knight-hacks">Knight Hacks</a> often.</p></div><Workflow /></section>
-  <section class="portfolio-section" aria-labelledby="genesis-heading"><header class="about-heading"><h2 id="genesis-heading">My Genesis Coupe</h2><p>Here’s some cool photos of my car, 2014 Hyundai Genesis Coupe 2.0T Premium, or “Genny” for short lol.</p></header><StaticGallery items={carPhotos} label="Photos of Zayne’s Genesis Coupe" /></section>
-  <section class="portfolio-section" aria-labelledby="albums-heading">
-    <header class="about-heading"><h2 id="albums-heading">Collecting CD Albums</h2><p>Here’s a snippet of my <a href="https://zaynedoc.dev/library">CD album collection</a>. I&apos;ve been collecting since 2022, and buy most of my albums second-hand.</p></header>
-    <StaticGallery items={albums.map(album => ({ src:album.coverSrc,label:`${album.title} by ${album.artist}`,position:'50%' }))} label="Album collection" />
-    <dl class="album-info">
-      <div><dt>Album</dt><dd class="album-info__value"><a class="album-info__link" href={firstAlbum.url} target="_blank" rel="noreferrer"><span>{firstAlbum.title}</span><span class="album-info__artist">by {firstAlbum.artist}</span><span aria-hidden="true">↗</span></a></dd><dd class="album-info__listen-count">{firstAlbum.totalListens.toLocaleString('en-US')} listens</dd></div>
-      {firstAlbum.favoriteTrack && <div><dt>Favorite track</dt><dd class="album-info__value"><a class="album-info__link" href={firstAlbum.favoriteTrack.url} target="_blank" rel="noreferrer"><span>{firstAlbum.favoriteTrack.title}</span><span class="album-info__artist">by {firstAlbum.favoriteTrack.artist}</span><span aria-hidden="true">↗</span></a></dd><dd class="album-info__listen-count">{firstAlbum.favoriteTrack.listens.toLocaleString('en-US')} listens</dd></div>}
-    </dl>
-  </section>
-  <section class="portfolio-section" id="geometry-dash" aria-labelledby="geometry-dash-heading"><header class="about-heading"><h2 id="geometry-dash-heading">Geometry Dash</h2><p>I&apos;ve been playing since around 2015. I owe my passion for design to this game. Here&apos;s a few maps that I&apos;ve made throughout the years!</p></header><StaticGallery items={geometryDashClips} label="Geometry Dash map previews" /></section>
-  <SiteFooter />
-</main></BaseLayout>
+<BaseLayout page="me">
+<main class="portfolio interior" id="top">
+      <SiteHeader />
+      <section class="about-heading fade-group" aria-labelledby="who-heading">
+        <h1 id="who-heading">About Zayne Dockery</h1>
+        <div class="about-copy fade-group">
+          <p>Self-proclaimed “buff wasian dev.” You’ll find me around the UCF area. I’m known to hang out at <a href="/roles#knight-hacks">Knight Hacks</a> often.</p>
+        </div>
+        <Workflow />
+      </section>
+
+      <section class="portfolio-section" aria-labelledby="genesis-heading">
+        <MediaGallery client:visible={{rootMargin:"300px"}} label="Photos of Zayne’s Genesis Coupe" items={carPhotos}>
+          <header class="about-heading fade-group">
+            <h2 id="genesis-heading">My Genesis Coupe</h2>
+            <div class="about-copy">
+              <p>
+                Here’s some cool photos of my car,
+                2014 Hyundai Genesis Coupe 2.0T Premium,
+                or “Genny” for short lol.
+              </p>
+            </div>
+          </header>
+        </MediaGallery>
+      </section>
+
+      <section class="portfolio-section" aria-labelledby="albums-heading">
+        <AlbumCollection client:visible={{rootMargin:"300px"}} albums={albums}>
+          <header class="about-heading fade-group">
+            <h2 id="albums-heading">Collecting CD Albums</h2>
+            <div class="about-copy">
+              <p>Here’s a snippet of my <a href="/library">CD album collection</a>.
+              I&apos;ve been collecting since 2022, and buy most of my albums second-hand.
+              </p>
+            </div>
+          </header>
+        </AlbumCollection>
+      </section>
+
+      <section class="portfolio-section" id="geometry-dash" aria-labelledby="geometry-dash-heading">
+        <MediaGallery client:visible={{rootMargin:"300px"}} label="Geometry Dash clips" items={geometryDashClips}>
+          <header class="about-heading fade-group">
+            <h2 id="geometry-dash-heading">Geometry Dash</h2>
+            <div class="about-copy">
+              <p>
+                I&apos;ve been playing since around 2015. I owe my passion for design to this game.
+                Here&apos;s a few maps that I&apos;ve made throughout the years!
+              </p>
+            </div>
+          </header>
+        </MediaGallery>
+      </section>
+
+      <SiteFooter />
+    </main>
+</BaseLayout>

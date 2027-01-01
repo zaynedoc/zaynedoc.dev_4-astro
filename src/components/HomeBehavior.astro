@@ -1,0 +1,19 @@
+<script>
+  document.querySelectorAll<HTMLUListElement>('[data-single-line]').forEach(list => {
+    const items = [...list.querySelectorAll<HTMLLIElement>(':scope > li')];
+    const more = items.pop();
+    if (!more) return;
+    function fitLinks() {
+      items.forEach(item => { item.hidden = false; });
+      const gap = parseFloat(getComputedStyle(list).columnGap);
+      let space = list.getBoundingClientRect().width - more!.getBoundingClientRect().width;
+      const overflow = items.findIndex(item => { space -= item.getBoundingClientRect().width + gap; return space < 0; });
+      if (overflow !== -1) items.slice(overflow).forEach(item => { item.hidden = true; });
+    }
+    list.dataset.fitted = '';
+    fitLinks();
+    const observer = new ResizeObserver(fitLinks);
+    observer.observe(list); observer.observe(more);
+    document.fonts.ready.then(fitLinks);
+  });
+</script>

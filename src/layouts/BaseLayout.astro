@@ -2,11 +2,13 @@
 import '../styles/global.css';
 import '../styles/font.css';
 import { siteConfig, structuredData, type PageName } from '../data/site';
-interface Props { page: PageName | 'resume' | '404'; }
+import libraryOg from '../data/library-og.generated.json';
+import listeningData from '../data/listening-stats.generated.json';
+interface Props { page: PageName | 'resume' | '404' | 'library' | 'wave'; }
 const { page } = Astro.props;
-const config = page === 'resume' ? { title: 'Resume | Zayne Dockery', description: 'Resume for Zayne Dockery.', path: '/resume' } : page === '404' ? { title: '404 | Zayne Dockery', description: 'Page not found.', path: '/404' } : siteConfig.pages[page];
-const image = 'cover' in config ? `/og/case-studies/${config.cover.file}` : siteConfig.socialImage.path;
-const imageAlt = 'cover' in config ? config.cover.alt : siteConfig.socialImage.alt;
+const config = page === 'library' ? {title:'Music Library | Zayne Dockery',description:`Browse ${listeningData.albums.length} albums in Zayne Dockery's physical music collection, with track listings and listening counts.`,path:'/library'} : page === 'wave' ? {title:'Wave | Zayne Dockery',description:'A darting arrow travels through a deadly corridor.',path:'/wave'} : page === 'resume' ? { title: 'Resume | Zayne Dockery', description: 'Resume for Zayne Dockery.', path: '/resume' } : page === '404' ? { title: '404 | Zayne Dockery', description: 'Page not found.', path: '/404' } : siteConfig.pages[page];
+const image = page==='library' ? `/images/library-og.png?v=${libraryOg.version}` : page==='wave' ? '/images/wave-og.png' : 'cover' in config ? `/og/case-studies/${config.cover.file}` : siteConfig.socialImage.path;
+const imageAlt = page==='library' ? libraryOg.alt : page==='wave' ? 'A wave climbing through tight switchbacks on Hard difficulty.' : 'cover' in config ? config.cover.alt : siteConfig.socialImage.alt;
 const canonical = new URL(config.path, siteConfig.url).href;
 ---
 <!doctype html>
@@ -14,12 +16,13 @@ const canonical = new URL(config.path, siteConfig.url).href;
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content={config.description} />
-  <meta name="robots" content={page === 'resume' || page === '404' ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
+  <meta name="robots" content={['resume','404','library','wave'].includes(page) ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
   <meta name="format-detection" content="telephone=no, address=no, email=no" />
   <title>{config.title}</title>
   {page !== '404' && <link rel="canonical" href={canonical} />}
   <link rel="icon" href="/favicon.ico" sizes="any" /><link rel="manifest" href="/manifest.webmanifest" />
   <meta name="theme-color" content="#ffffff" />
+  {page==='opacity' && <link rel="preload" as="image" href="/images/opacity/overview.webp" />}
   <meta property="og:type" content={page === 'opacity' ? 'article' : 'website'} />
   <meta property="og:locale" content="en_US" /><meta property="og:site_name" content={siteConfig.siteName} />
   <meta property="og:title" content={config.title} /><meta property="og:description" content={config.description} />

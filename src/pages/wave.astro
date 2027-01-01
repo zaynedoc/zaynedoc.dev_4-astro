@@ -1,0 +1,7 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import { WaveGame } from '../components/wave/wave-game';
+import styles from '../styles/wave.module.css';
+---
+<BaseLayout page="wave"><main class={`portfolio ${styles.focus}`} id="top"><SiteHeader /><h1 class="sr-only">Wave</h1><WaveGame focused client:load /></main></BaseLayout>

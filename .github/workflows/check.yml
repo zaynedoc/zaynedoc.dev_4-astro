@@ -1,0 +1,38 @@
+name: Verify Astro portfolio
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - run: node scripts/build-local.mjs
+      - run: npx playwright install --with-deps chromium
+      - name: Verify production interactions
+        env:
+          BROWSER_CHANNEL: chromium
+          HOST: 127.0.0.1
+          PORT: 4321
+        run: |
+          node scripts/serve.mjs > /tmp/astro-preview.log 2>&1 &
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://localhost:4321/ > /dev/null; then break; fi
+            sleep 1
+          done
+          npm run check:browser
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: browser-review
+          path: docs/final/

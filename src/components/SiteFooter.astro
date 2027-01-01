@@ -1,9 +1,12 @@
 ---
 import { siteConfig } from '../data/site';
+import EmailContact from './EmailContact.astro';
+import { WaveGame } from './wave/wave-game';
 ---
 <footer class="site-footer">
   <nav class="site-navigation" aria-label="Site navigation"><a href="/">Home</a><a href="/roles">Experience</a><a href="/works">Projects</a><a href="/me">About me</a></nav>
   <a class="back-to-top" href="#top">Back to top ↑</a>
-  <div class="site-contacts"><a href={siteConfig.socialLinks.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={siteConfig.socialLinks.github} target="_blank" rel="noreferrer">GitHub ↗</a></div>
-  <a class="footer-email" href="mailto:zayne@zaynedoc.dev">zayne[at]zaynedoc.dev</a>
+  <div class="site-contacts"><a href={siteConfig.socialLinks.linkedin} target="_blank" rel="noreferrer">LinkedIn <span class="external-arrow" aria-hidden="true">↗</span></a><a href={siteConfig.socialLinks.github} target="_blank" rel="noreferrer">GitHub <span class="external-arrow" aria-hidden="true">↗</span></a></div>
+  <EmailContact class="footer-email" />
+  <WaveGame client:visible />
 </footer>

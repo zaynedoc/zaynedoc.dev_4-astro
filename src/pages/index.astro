@@ -3,6 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import styles from '../styles/home.module.css';
 import { siteConfig } from '../data/site';
 import timeline from '../data/timeline.json';
+import EmailContact from '../components/EmailContact.astro';
+import HomeBehavior from '../components/HomeBehavior.astro';
 type HomeGroup = {
   label: string;
   singleLine?: boolean;
@@ -60,16 +62,16 @@ const groups: HomeGroup[] = [
           </p>
         </header>
 
-        {groups.map(({ label, links }) => (
+        {groups.map(({ label, links, singleLine }) => (
           <nav aria-label={label} class={styles.group}>
             <p>{label}</p>
             <div class={styles.brackets}>
               <span aria-hidden="true">[</span>
-              <ul class={styles.links}>
+              <ul class={styles.links} data-single-line={singleLine || undefined}>
                 {links.map((link, index) => (
                   <li>
                     {"email" in link ? (
-                      <a href="mailto:zayne@zaynedoc.dev">zayne[at]zaynedoc.dev</a>
+                      <EmailContact />
                     ) : link.href.startsWith("/") ? (
                       <a href={link.href} aria-label={link.name}>
                         {link.label}
@@ -89,3 +91,4 @@ const groups: HomeGroup[] = [
       </div>
     </main>
 </BaseLayout>
+<HomeBehavior />

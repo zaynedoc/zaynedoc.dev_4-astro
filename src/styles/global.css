@@ -6,13 +6,19 @@ h1,h2,h3 { font-size: inherit; font-weight: inherit; }
 ul,ol { list-style: none; padding: 0; }
 a { color: inherit; }
 img { display: block; max-width: 100%; }
-button { font: inherit; color: inherit; }
+button { font: inherit; color: inherit; background: transparent; border: 0; padding: 0; }
+button:enabled { cursor: pointer; }
+input, select, textarea { font: inherit; color: inherit; }
+table { border-collapse: collapse; text-indent: 0; border-color: inherit; }
+svg { vertical-align: middle; }
+[hidden] { display: none !important; }
+astro-island, astro-slot, astro-static-slot { display: contents; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 
 
 @font-face {
   font-family: "Zalando Sans SemiExpanded";
-  src: url("/fonts/zalando-sans-semi-expanded-regular.ttf") format("truetype");
+  src: url("/fonts/zalando-sans-semi-expanded-regular.woff2") format("woff2");
   font-display: swap;
   font-style: normal;
   font-weight: 400;
@@ -20,7 +26,7 @@ button { font: inherit; color: inherit; }
 
 @font-face {
   font-family: "Zalando Sans SemiExpanded";
-  src: url("/fonts/zalando-sans-semi-expanded-medium.ttf") format("truetype");
+  src: url("/fonts/zalando-sans-semi-expanded-medium.woff2") format("woff2");
   font-display: swap;
   font-style: normal;
   font-weight: 500;

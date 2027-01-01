@@ -2,27 +2,57 @@
   "name": "zaynedoc.dev-astro",
   "version": "0.0.0",
   "private": true,
+  "overrides": {
+    "@vercel/routing-utils": {
+      "path-to-regexp": "6.3.0"
+    }
+  },
   "type": "module",
   "engines": {
     "node": ">=22.23.4"
   },
   "scripts": {
+    "predev": "npm run covers && npm run images",
+    "prebuild": "npm run covers && npm run images",
+    "prepreview": "npm run covers && npm run images",
+    "prebuild:local": "npm run covers && npm run images",
     "dev": "astro dev",
     "check": "astro check",
     "build": "astro check && astro build",
-    "preview": "astro preview",
+    "covers": "tsx scripts/generate-case-study-covers.tsx",
+    "images": "node scripts/optimize-images.mjs",
+    "preview": "node scripts/preview.mjs",
+    "build:local": "npm run check && node scripts/build-local.mjs",
+    "test": "node --import tsx --test tests/*.test.mjs",
+    "data:listening": "uv run --with mutagen==1.48.1 --with pillow==12.0.0 python scripts/import_listening_stats.py && npm run images",
+    "practice": "node scripts/build-wave-practice.mjs",
+    "wave:backup": "node scripts/backup-wave.mjs",
     "baseline": "node scripts/capture-baseline.mjs",
-    "check:static": "node scripts/check-static.mjs",
-    "audit:static": "node scripts/audit-static.mjs"
+    "check:browser": "node scripts/check-browser.mjs",
+    "audit:performance": "node scripts/audit-performance.mjs"
   },
   "dependencies": {
-    "astro": "7.5.8"
+    "@astrojs/react": "^7.1.13",
+    "@astrojs/vercel": "^12.0.3",
+    "astro": "7.5.8",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
+    "@astrojs/node": "^11.2.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vercel/og": "^1.4.0",
     "chrome-launcher": "^1.2.3",
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
     "lighthouse": "^13.0.0",
     "playwright": "^1.58.0",
+    "sharp": "^0.35.6",
+    "supabase": "^3.8.0",
+    "tsx": "^4.23.18",
     "typescript": "^5.9.3"
   }
 }

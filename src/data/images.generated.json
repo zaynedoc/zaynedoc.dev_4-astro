@@ -1,0 +1,3826 @@
+{
+  "/images/albums/ado_kyogen.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/822ec7e12aa722c6-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/822ec7e12aa722c6-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/822ec7e12aa722c6-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/822ec7e12aa722c6-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/822ec7e12aa722c6-960.webp"
+      },
+      {
+        "width": 1000,
+        "src": "/images/optimized/822ec7e12aa722c6-1000.webp"
+      }
+    ]
+  },
+  "/images/albums/eve-x-sou_ao.webp": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/54ff3156da6d711e-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/54ff3156da6d711e-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/54ff3156da6d711e-320.webp"
+      },
+      {
+        "width": 512,
+        "src": "/images/optimized/54ff3156da6d711e-512.webp"
+      }
+    ]
+  },
+  "/images/albums/eve_kaizin.webp": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/5f820ae0958da0f4-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/5f820ae0958da0f4-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/5f820ae0958da0f4-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/5f820ae0958da0f4-640.webp"
+      }
+    ]
+  },
+  "/images/albums/eve_official-number.webp": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/242e6cba54761ca6-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/242e6cba54761ca6-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/242e6cba54761ca6-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/242e6cba54761ca6-640.webp"
+      }
+    ]
+  },
+  "/images/albums/eve_otogi.webp": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/217dcf6f31edb65f-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/217dcf6f31edb65f-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/217dcf6f31edb65f-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/217dcf6f31edb65f-640.webp"
+      }
+    ]
+  },
+  "/images/albums/eve_round-robin.webp": {
+    "width": 530,
+    "height": 530,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/da6d5eda62848ceb-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/da6d5eda62848ceb-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/da6d5eda62848ceb-320.webp"
+      },
+      {
+        "width": 530,
+        "src": "/images/optimized/da6d5eda62848ceb-530.webp"
+      }
+    ]
+  },
+  "/images/albums/eve_wonder-word.webp": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/406eadf710db92d3-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/406eadf710db92d3-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/406eadf710db92d3-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/406eadf710db92d3-640.webp"
+      }
+    ]
+  },
+  "/images/albums/inabakumori_weather-station.webp": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/af0ba463cb05ff03-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/af0ba463cb05ff03-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/af0ba463cb05ff03-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/af0ba463cb05ff03-640.webp"
+      }
+    ]
+  },
+  "/images/albums/the-weeknd_house-of-balloons.webp": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/ae2a0b7ea26321a7-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/ae2a0b7ea26321a7-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/ae2a0b7ea26321a7-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/ae2a0b7ea26321a7-640.webp"
+      }
+    ]
+  },
+  "/images/albums/twenty-one-pilots_blurryface.webp": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/453abd5bf973928e-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/453abd5bf973928e-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/453abd5bf973928e-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/453abd5bf973928e-640.webp"
+      }
+    ]
+  },
+  "/images/albums/twenty-one-pilots_trench.webp": {
+    "width": 1425,
+    "height": 1425,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/8d7eff86f10d99b7-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/8d7eff86f10d99b7-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/8d7eff86f10d99b7-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/8d7eff86f10d99b7-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/8d7eff86f10d99b7-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/8d7eff86f10d99b7-1280.webp"
+      },
+      {
+        "width": 1425,
+        "src": "/images/optimized/8d7eff86f10d99b7-1425.webp"
+      }
+    ]
+  },
+  "/images/albums/twenty-one-pilots_vessel.webp": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/bd5e430a6ddeb6fc-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/bd5e430a6ddeb6fc-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/bd5e430a6ddeb6fc-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/bd5e430a6ddeb6fc-640.webp"
+      }
+    ]
+  },
+  "/images/albums/tyler-the-creator_igor.webp": {
+    "width": 554,
+    "height": 554,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/e758c85e451b307d-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/e758c85e451b307d-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/e758c85e451b307d-320.webp"
+      },
+      {
+        "width": 554,
+        "src": "/images/optimized/e758c85e451b307d-554.webp"
+      }
+    ]
+  },
+  "/images/albums/tyler-the-creator_wolf.webp": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/d8c3fd1babe6472c-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/d8c3fd1babe6472c-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/d8c3fd1babe6472c-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/d8c3fd1babe6472c-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wave-to-earth_play-with-earth.webp": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/c626798f89d54cf2-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/c626798f89d54cf2-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/c626798f89d54cf2-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/c626798f89d54cf2-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/ado_kyogen.jpg": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/d870b174805203f3-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/d870b174805203f3-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/d870b174805203f3-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/d870b174805203f3-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/d870b174805203f3-960.webp"
+      },
+      {
+        "width": 1000,
+        "src": "/images/optimized/d870b174805203f3-1000.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/ado_zanmu.jpg": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/34b8b23d285bd6f1-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/34b8b23d285bd6f1-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/34b8b23d285bd6f1-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/34b8b23d285bd6f1-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/34b8b23d285bd6f1-960.webp"
+      },
+      {
+        "width": 1000,
+        "src": "/images/optimized/34b8b23d285bd6f1-1000.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/ateez_golden-hour-part-4.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/9e51aa19858401c3-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/9e51aa19858401c3-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/9e51aa19858401c3-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/9e51aa19858401c3-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/ateez_the-world-ep-fin-will.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/2ecd61a767ed7bb2-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/2ecd61a767ed7bb2-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/2ecd61a767ed7bb2-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/2ecd61a767ed7bb2-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/41d277708f3e8a09-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/41d277708f3e8a09-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/41d277708f3e8a09-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/41d277708f3e8a09-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/cc8d11d89a3a7a7d-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/cc8d11d89a3a7a7d-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/cc8d11d89a3a7a7d-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/cc8d11d89a3a7a7d-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/eve-x-sou_ao.jpg": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/c06910cbf5eb5ba9-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/c06910cbf5eb5ba9-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/c06910cbf5eb5ba9-320.webp"
+      },
+      {
+        "width": 512,
+        "src": "/images/optimized/c06910cbf5eb5ba9-512.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/eve_bunka.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/67c06738105ee79f-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/67c06738105ee79f-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/67c06738105ee79f-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/67c06738105ee79f-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/eve_kaizin.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/8c818bde0bd85fb8-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/8c818bde0bd85fb8-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/8c818bde0bd85fb8-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/8c818bde0bd85fb8-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/eve_official-number.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/3822683ddecf75a5-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/3822683ddecf75a5-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/3822683ddecf75a5-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/3822683ddecf75a5-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/eve_otogi.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/2db46cb92db24ec1-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/2db46cb92db24ec1-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/2db46cb92db24ec1-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/2db46cb92db24ec1-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/eve_oyasumi.jpg": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/3e7908f988bbdc82-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/3e7908f988bbdc82-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/3e7908f988bbdc82-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/3e7908f988bbdc82-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/3e7908f988bbdc82-960.webp"
+      },
+      {
+        "width": 1000,
+        "src": "/images/optimized/3e7908f988bbdc82-1000.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/eve_round-robin.jpg": {
+    "width": 530,
+    "height": 530,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/baa68f9e8d6eabec-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/baa68f9e8d6eabec-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/baa68f9e8d6eabec-320.webp"
+      },
+      {
+        "width": 530,
+        "src": "/images/optimized/baa68f9e8d6eabec-530.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/eve_smile.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/d3b04928bf33784d-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/d3b04928bf33784d-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/d3b04928bf33784d-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/d3b04928bf33784d-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/eve_under-blue.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/9e7b163d84af42e4-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/9e7b163d84af42e4-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/9e7b163d84af42e4-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/9e7b163d84af42e4-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/eve_wonder-word.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/f65860ae8ebcce30-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/f65860ae8ebcce30-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/f65860ae8ebcce30-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/f65860ae8ebcce30-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/game-freak_pokemon-omega-ruby-_-alpha-sapphire.jpg": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/39eab8dfc36eae5c-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/39eab8dfc36eae5c-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/39eab8dfc36eae5c-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/39eab8dfc36eae5c-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/39eab8dfc36eae5c-960.webp"
+      },
+      {
+        "width": 1000,
+        "src": "/images/optimized/39eab8dfc36eae5c-1000.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/game-freak_pokemon-x-_-y-super-music-collection.jpg": {
+    "width": 1142,
+    "height": 1142,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/5e8251dc94ab6a60-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/5e8251dc94ab6a60-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/5e8251dc94ab6a60-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/5e8251dc94ab6a60-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/5e8251dc94ab6a60-960.webp"
+      },
+      {
+        "width": 1142,
+        "src": "/images/optimized/5e8251dc94ab6a60-1142.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/inabakumori_anticyclone.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/a4aeacd5f0fa100e-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/a4aeacd5f0fa100e-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/a4aeacd5f0fa100e-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/a4aeacd5f0fa100e-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/inabakumori_weather-station.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/65fe6ca883fc07ca-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/65fe6ca883fc07ca-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/65fe6ca883fc07ca-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/65fe6ca883fc07ca-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/joe-hisaishi_kikis-delivery-service-soundtrack.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/b8f0e711ae82841d-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/b8f0e711ae82841d-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/b8f0e711ae82841d-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/b8f0e711ae82841d-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/joe-hisaishi_laputa-castle-in-the-sky-soundtrack-the-mystery-of-the-levitation-stone.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/f19c8cd1a1eb2275-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/f19c8cd1a1eb2275-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/f19c8cd1a1eb2275-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/f19c8cd1a1eb2275-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/joe-hisaishi_my-neighbor-totoro-original-soundtrack.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/eaf55233c89ced80-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/eaf55233c89ced80-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/eaf55233c89ced80-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/eaf55233c89ced80-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/joe-hisaishi_nausicaa-of-the-valley-of-the-wind.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/330cdb5c7c5334b4-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/330cdb5c7c5334b4-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/330cdb5c7c5334b4-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/330cdb5c7c5334b4-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/joe-hisaishi_porco-rosso-soundtrack.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/8e87f051d9f22ab0-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/8e87f051d9f22ab0-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/8e87f051d9f22ab0-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/8e87f051d9f22ab0-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/kenshi-yonezu_lost-corner.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/103562bc107d85c1-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/103562bc107d85c1-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/103562bc107d85c1-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/103562bc107d85c1-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/michael-bublé_christmas.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/72fa9441b3589bbf-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/72fa9441b3589bbf-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/72fa9441b3589bbf-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/72fa9441b3589bbf-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg": {
+    "width": 1080,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/a68644299de1d790-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/a68644299de1d790-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/a68644299de1d790-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/a68644299de1d790-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/a68644299de1d790-960.webp"
+      },
+      {
+        "width": 1080,
+        "src": "/images/optimized/a68644299de1d790-1080.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/riot-of-color_colorful.jpg": {
+    "width": 1080,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/8edd5b12d07cf0af-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/8edd5b12d07cf0af-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/8edd5b12d07cf0af-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/8edd5b12d07cf0af-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/8edd5b12d07cf0af-960.webp"
+      },
+      {
+        "width": 1080,
+        "src": "/images/optimized/8edd5b12d07cf0af-1080.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/riot-of-color_riot-of-color.jpg": {
+    "width": 600,
+    "height": 600,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/f6f0231ed0c59c3b-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/f6f0231ed0c59c3b-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/f6f0231ed0c59c3b-320.webp"
+      },
+      {
+        "width": 600,
+        "src": "/images/optimized/f6f0231ed0c59c3b-600.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/riot-of-color_shuffle.jpg": {
+    "width": 600,
+    "height": 600,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/9bbc6d728d1505b0-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/9bbc6d728d1505b0-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/9bbc6d728d1505b0-320.webp"
+      },
+      {
+        "width": 600,
+        "src": "/images/optimized/9bbc6d728d1505b0-600.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/shigeru-nagata_the-ocean-waves-original-soundtrack.jpg": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/cf935eb75e5d51e4-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/cf935eb75e5d51e4-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/cf935eb75e5d51e4-320.webp"
+      },
+      {
+        "width": 512,
+        "src": "/images/optimized/cf935eb75e5d51e4-512.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/sou-sense_of_wonder.jpg": {
+    "width": 1024,
+    "height": 1024,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/b84c14ab06b0c7e8-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/b84c14ab06b0c7e8-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/b84c14ab06b0c7e8-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/b84c14ab06b0c7e8-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/b84c14ab06b0c7e8-960.webp"
+      },
+      {
+        "width": 1024,
+        "src": "/images/optimized/b84c14ab06b0c7e8-1024.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/sou-utopia.jpg": {
+    "width": 3321,
+    "height": 3321,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/633d021f8bb9bd08-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/633d021f8bb9bd08-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/633d021f8bb9bd08-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/633d021f8bb9bd08-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/633d021f8bb9bd08-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/633d021f8bb9bd08-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/633d021f8bb9bd08-1920.webp"
+      },
+      {
+        "width": 3321,
+        "src": "/images/optimized/633d021f8bb9bd08-3321.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/sou-x-isubokuro-x-wolpiscarter_sunrise.jpg": {
+    "width": 600,
+    "height": 600,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/7fb0a088b5d92cb0-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/7fb0a088b5d92cb0-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/7fb0a088b5d92cb0-320.webp"
+      },
+      {
+        "width": 600,
+        "src": "/images/optimized/7fb0a088b5d92cb0-600.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/sou_solution.jpg": {
+    "width": 750,
+    "height": 741,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/6012ef94f3230ee5-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/6012ef94f3230ee5-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/6012ef94f3230ee5-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/6012ef94f3230ee5-640.webp"
+      },
+      {
+        "width": 750,
+        "src": "/images/optimized/6012ef94f3230ee5-750.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/super-mario-orchestra_super-mario-galaxy.jpg": {
+    "width": 550,
+    "height": 550,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/eadb2f6a7d18031f-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/eadb2f6a7d18031f-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/eadb2f6a7d18031f-320.webp"
+      },
+      {
+        "width": 550,
+        "src": "/images/optimized/eadb2f6a7d18031f-550.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/the-weeknd_house-of-balloons.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/0a2fdeefc712ed3c-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/0a2fdeefc712ed3c-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/0a2fdeefc712ed3c-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/0a2fdeefc712ed3c-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/the-weeknd_starboy.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/32d929889fd9c91f-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/32d929889fd9c91f-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/32d929889fd9c91f-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/32d929889fd9c91f-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/toby-fox_deltarune-chapter-1.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/0f63d78f77b7158e-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/0f63d78f77b7158e-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/0f63d78f77b7158e-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/0f63d78f77b7158e-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/toby-fox_deltarune-chapter-2.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/c2a8cbc9dfed35ad-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/c2a8cbc9dfed35ad-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/c2a8cbc9dfed35ad-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/c2a8cbc9dfed35ad-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/toby-fox_undertale.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/9a7c3ddc878cd453-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/9a7c3ddc878cd453-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/9a7c3ddc878cd453-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/9a7c3ddc878cd453-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/tomorrow-x-together_setsuna-hanabi.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/46737aa159f40093-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/46737aa159f40093-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/46737aa159f40093-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/46737aa159f40093-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/tomorrow-x-together_the-chaos-chapter-fight-or-escape.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/751a395943a28db9-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/751a395943a28db9-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/751a395943a28db9-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/751a395943a28db9-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/twenty-one-pilots_blurryface.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/41d9ab00f4727d43-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/41d9ab00f4727d43-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/41d9ab00f4727d43-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/41d9ab00f4727d43-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/twenty-one-pilots_trench.jpeg": {
+    "width": 1425,
+    "height": 1425,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/b665201a450f5bcf-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/b665201a450f5bcf-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/b665201a450f5bcf-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/b665201a450f5bcf-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/b665201a450f5bcf-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/b665201a450f5bcf-1280.webp"
+      },
+      {
+        "width": 1425,
+        "src": "/images/optimized/b665201a450f5bcf-1425.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/twenty-one-pilots_vessel.jpeg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/88b2ac320e75c924-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/88b2ac320e75c924-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/88b2ac320e75c924-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/88b2ac320e75c924-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/tyler-the-creator_igor.jpg": {
+    "width": 554,
+    "height": 554,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/dc6cb4b12de11097-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/dc6cb4b12de11097-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/dc6cb4b12de11097-320.webp"
+      },
+      {
+        "width": 554,
+        "src": "/images/optimized/dc6cb4b12de11097-554.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/tyler-the-creator_wolf.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/b83b3078e3e26982-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/b83b3078e3e26982-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/b83b3078e3e26982-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/b83b3078e3e26982-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/wave-to-earth_play-with-earth.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/114c18ae87df2e63-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/114c18ae87df2e63-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/114c18ae87df2e63-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/114c18ae87df2e63-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/xi_agartha.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/0903b169b6407624-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/0903b169b6407624-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/0903b169b6407624-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/0903b169b6407624-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/xi_parousia.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/87790b6029bf04f2-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/87790b6029bf04f2-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/87790b6029bf04f2-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/87790b6029bf04f2-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/xi_quietus-ray.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/7082b78554182ccc-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/7082b78554182ccc-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/7082b78554182ccc-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/7082b78554182ccc-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/xi_world-fragments.jpg": {
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/27b2cde16d7a10fc-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/27b2cde16d7a10fc-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/27b2cde16d7a10fc-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/27b2cde16d7a10fc-640.webp"
+      }
+    ]
+  },
+  "/images/albums/wmpl-imported/zutomayo_hisohiso-banashi.jpg": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/3cb4982fbde2d7e6-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/3cb4982fbde2d7e6-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/3cb4982fbde2d7e6-320.webp"
+      },
+      {
+        "width": 512,
+        "src": "/images/optimized/3cb4982fbde2d7e6-512.webp"
+      }
+    ]
+  },
+  "/images/albums/wmp_empty.png": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/ddf344c47fc5ad03-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/ddf344c47fc5ad03-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/ddf344c47fc5ad03-320.webp"
+      },
+      {
+        "width": 512,
+        "src": "/images/optimized/ddf344c47fc5ad03-512.webp"
+      }
+    ]
+  },
+  "/images/albums/zutomayo_hisohiso-banashi.webp": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/ec01deffb2e54c91-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/ec01deffb2e54c91-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/ec01deffb2e54c91-320.webp"
+      },
+      {
+        "width": 512,
+        "src": "/images/optimized/ec01deffb2e54c91-512.webp"
+      }
+    ]
+  },
+  "/images/car1.webp": {
+    "width": 2000,
+    "height": 1500,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/0da4fd8d4dd61473-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/0da4fd8d4dd61473-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/0da4fd8d4dd61473-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/0da4fd8d4dd61473-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/0da4fd8d4dd61473-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/0da4fd8d4dd61473-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/0da4fd8d4dd61473-1920.webp"
+      },
+      {
+        "width": 2000,
+        "src": "/images/optimized/0da4fd8d4dd61473-2000.webp"
+      }
+    ]
+  },
+  "/images/car2.webp": {
+    "width": 1500,
+    "height": 2000,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/8c39ada3e6bcdb79-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/8c39ada3e6bcdb79-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/8c39ada3e6bcdb79-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/8c39ada3e6bcdb79-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/8c39ada3e6bcdb79-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/8c39ada3e6bcdb79-1280.webp"
+      },
+      {
+        "width": 1500,
+        "src": "/images/optimized/8c39ada3e6bcdb79-1500.webp"
+      }
+    ]
+  },
+  "/images/car3.webp": {
+    "width": 1500,
+    "height": 2000,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/55e1ce43e7139cf0-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/55e1ce43e7139cf0-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/55e1ce43e7139cf0-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/55e1ce43e7139cf0-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/55e1ce43e7139cf0-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/55e1ce43e7139cf0-1280.webp"
+      },
+      {
+        "width": 1500,
+        "src": "/images/optimized/55e1ce43e7139cf0-1500.webp"
+      }
+    ]
+  },
+  "/images/genesis-coupe/downtown-at-night.webp": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/a877e3318d9f99a9-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/a877e3318d9f99a9-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/a877e3318d9f99a9-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/a877e3318d9f99a9-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/a877e3318d9f99a9-960.webp"
+      },
+      {
+        "width": 1200,
+        "src": "/images/optimized/a877e3318d9f99a9-1200.webp"
+      }
+    ]
+  },
+  "/images/genesis-coupe/in-the-garage.webp": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/fddb61083a882d3c-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/fddb61083a882d3c-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/fddb61083a882d3c-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/fddb61083a882d3c-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/fddb61083a882d3c-960.webp"
+      },
+      {
+        "width": 1200,
+        "src": "/images/optimized/fddb61083a882d3c-1200.webp"
+      }
+    ]
+  },
+  "/images/genesis-coupe/rooftop-close-up.webp": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/4eb088ae8fd93fd8-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/4eb088ae8fd93fd8-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/4eb088ae8fd93fd8-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/4eb088ae8fd93fd8-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/4eb088ae8fd93fd8-960.webp"
+      },
+      {
+        "width": 1200,
+        "src": "/images/optimized/4eb088ae8fd93fd8-1200.webp"
+      }
+    ]
+  },
+  "/images/genesis-coupe/taillight.webp": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/2842357b07d10223-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/2842357b07d10223-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/2842357b07d10223-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/2842357b07d10223-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/2842357b07d10223-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/2842357b07d10223-1280.webp"
+      },
+      {
+        "width": 1600,
+        "src": "/images/optimized/2842357b07d10223-1600.webp"
+      }
+    ]
+  },
+  "/images/geometry-dash/cerberus.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/b3820df18c1f676f-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/b3820df18c1f676f-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/b3820df18c1f676f-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/b3820df18c1f676f-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/b3820df18c1f676f-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/b3820df18c1f676f-1280.webp"
+      }
+    ]
+  },
+  "/images/geometry-dash/darkheart.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/9134df4993ccf711-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/9134df4993ccf711-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/9134df4993ccf711-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/9134df4993ccf711-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/9134df4993ccf711-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/9134df4993ccf711-1280.webp"
+      }
+    ]
+  },
+  "/images/geometry-dash/dontreplaytheboredom.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/77190d3bb10bf764-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/77190d3bb10bf764-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/77190d3bb10bf764-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/77190d3bb10bf764-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/77190d3bb10bf764-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/77190d3bb10bf764-1280.webp"
+      }
+    ]
+  },
+  "/images/geometry-dash/instinct.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/fa05e7edd56a3565-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/fa05e7edd56a3565-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/fa05e7edd56a3565-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/fa05e7edd56a3565-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/fa05e7edd56a3565-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/fa05e7edd56a3565-1280.webp"
+      }
+    ]
+  },
+  "/images/geometry-dash/jump.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/309ed9ce37ab019b-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/309ed9ce37ab019b-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/309ed9ce37ab019b-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/309ed9ce37ab019b-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/309ed9ce37ab019b-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/309ed9ce37ab019b-1280.webp"
+      }
+    ]
+  },
+  "/images/geometry-dash/lunarabyss.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/a7a6e7a9ed3863f9-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/a7a6e7a9ed3863f9-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/a7a6e7a9ed3863f9-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/a7a6e7a9ed3863f9-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/a7a6e7a9ed3863f9-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/a7a6e7a9ed3863f9-1280.webp"
+      }
+    ]
+  },
+  "/images/geometry-dash/never-make-it.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/e04dd45dc5ce3a47-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/e04dd45dc5ce3a47-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/e04dd45dc5ce3a47-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/e04dd45dc5ce3a47-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/e04dd45dc5ce3a47-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/e04dd45dc5ce3a47-1280.webp"
+      }
+    ]
+  },
+  "/images/geometry-dash/nostalgicprocess.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/34b3525250c80183-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/34b3525250c80183-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/34b3525250c80183-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/34b3525250c80183-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/34b3525250c80183-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/34b3525250c80183-1280.webp"
+      }
+    ]
+  },
+  "/images/geometry-dash/secretvortex.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/d42cb5712a5abc4b-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/d42cb5712a5abc4b-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/d42cb5712a5abc4b-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/d42cb5712a5abc4b-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/d42cb5712a5abc4b-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/d42cb5712a5abc4b-1280.webp"
+      }
+    ]
+  },
+  "/images/geometry-dash/silentfunkredux.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/5b85f174bec5e159-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/5b85f174bec5e159-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/5b85f174bec5e159-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/5b85f174bec5e159-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/5b85f174bec5e159-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/5b85f174bec5e159-1280.webp"
+      }
+    ]
+  },
+  "/images/library/library1.jpg": {
+    "width": 2880,
+    "height": 2160,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/a424b3789ef4a875-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/a424b3789ef4a875-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/a424b3789ef4a875-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/a424b3789ef4a875-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/a424b3789ef4a875-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/a424b3789ef4a875-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/a424b3789ef4a875-1920.webp"
+      },
+      {
+        "width": 2880,
+        "src": "/images/optimized/a424b3789ef4a875-2880.webp"
+      }
+    ]
+  },
+  "/images/library/library2.jpg": {
+    "width": 2880,
+    "height": 2160,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/b0a31391597fea2e-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/b0a31391597fea2e-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/b0a31391597fea2e-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/b0a31391597fea2e-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/b0a31391597fea2e-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/b0a31391597fea2e-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/b0a31391597fea2e-1920.webp"
+      },
+      {
+        "width": 2880,
+        "src": "/images/optimized/b0a31391597fea2e-2880.webp"
+      }
+    ]
+  },
+  "/images/library/library3.jpg": {
+    "width": 2880,
+    "height": 2160,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/42cf4bf998f83490-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/42cf4bf998f83490-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/42cf4bf998f83490-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/42cf4bf998f83490-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/42cf4bf998f83490-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/42cf4bf998f83490-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/42cf4bf998f83490-1920.webp"
+      },
+      {
+        "width": 2880,
+        "src": "/images/optimized/42cf4bf998f83490-2880.webp"
+      }
+    ]
+  },
+  "/images/library/library4.jpg": {
+    "width": 2880,
+    "height": 2160,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/6f5f1ce81da14ea5-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/6f5f1ce81da14ea5-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/6f5f1ce81da14ea5-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/6f5f1ce81da14ea5-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/6f5f1ce81da14ea5-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/6f5f1ce81da14ea5-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/6f5f1ce81da14ea5-1920.webp"
+      },
+      {
+        "width": 2880,
+        "src": "/images/optimized/6f5f1ce81da14ea5-2880.webp"
+      }
+    ]
+  },
+  "/images/library-og.png": {
+    "width": 1200,
+    "height": 630,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/880edaa1634c72f0-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/880edaa1634c72f0-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/880edaa1634c72f0-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/880edaa1634c72f0-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/880edaa1634c72f0-960.webp"
+      },
+      {
+        "width": 1200,
+        "src": "/images/optimized/880edaa1634c72f0-1200.webp"
+      }
+    ]
+  },
+  "/images/opacity/overview.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/11a15a35b366f4ee-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/11a15a35b366f4ee-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/11a15a35b366f4ee-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/11a15a35b366f4ee-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/11a15a35b366f4ee-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/11a15a35b366f4ee-1280.webp"
+      }
+    ]
+  },
+  "/images/opacity/study_edit-metadata.png": {
+    "width": 1984,
+    "height": 1144,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/07f6fde3682c8919-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/07f6fde3682c8919-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/07f6fde3682c8919-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/07f6fde3682c8919-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/07f6fde3682c8919-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/07f6fde3682c8919-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/07f6fde3682c8919-1920.webp"
+      },
+      {
+        "width": 1984,
+        "src": "/images/optimized/07f6fde3682c8919-1984.webp"
+      }
+    ]
+  },
+  "/images/opacity/study_home.png": {
+    "width": 1984,
+    "height": 1144,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/93c0c1a22e9af29a-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/93c0c1a22e9af29a-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/93c0c1a22e9af29a-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/93c0c1a22e9af29a-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/93c0c1a22e9af29a-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/93c0c1a22e9af29a-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/93c0c1a22e9af29a-1920.webp"
+      },
+      {
+        "width": 1984,
+        "src": "/images/optimized/93c0c1a22e9af29a-1984.webp"
+      }
+    ]
+  },
+  "/images/opacity/study_missing-track.png": {
+    "width": 1984,
+    "height": 1144,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/bd0148fc620f8e55-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/bd0148fc620f8e55-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/bd0148fc620f8e55-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/bd0148fc620f8e55-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/bd0148fc620f8e55-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/bd0148fc620f8e55-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/bd0148fc620f8e55-1920.webp"
+      },
+      {
+        "width": 1984,
+        "src": "/images/optimized/bd0148fc620f8e55-1984.webp"
+      }
+    ]
+  },
+  "/images/opacity/study_popups.png": {
+    "width": 1920,
+    "height": 760,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/43f2f96c3d25ca52-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/43f2f96c3d25ca52-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/43f2f96c3d25ca52-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/43f2f96c3d25ca52-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/43f2f96c3d25ca52-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/43f2f96c3d25ca52-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/43f2f96c3d25ca52-1920.webp"
+      }
+    ]
+  },
+  "/images/opacity/study_queue.png": {
+    "width": 1984,
+    "height": 1144,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/f3d0917a43a99da1-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/f3d0917a43a99da1-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/f3d0917a43a99da1-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/f3d0917a43a99da1-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/f3d0917a43a99da1-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/f3d0917a43a99da1-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/f3d0917a43a99da1-1920.webp"
+      },
+      {
+        "width": 1984,
+        "src": "/images/optimized/f3d0917a43a99da1-1984.webp"
+      }
+    ]
+  },
+  "/images/opacity/study_selection.png": {
+    "width": 1982,
+    "height": 1142,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/bd3e0740a83272b7-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/bd3e0740a83272b7-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/bd3e0740a83272b7-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/bd3e0740a83272b7-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/bd3e0740a83272b7-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/bd3e0740a83272b7-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/bd3e0740a83272b7-1920.webp"
+      },
+      {
+        "width": 1982,
+        "src": "/images/optimized/bd3e0740a83272b7-1982.webp"
+      }
+    ]
+  },
+  "/images/project-posters/crisis-net.webp": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/d0d3e7435ba2fc2b-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/d0d3e7435ba2fc2b-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/d0d3e7435ba2fc2b-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/d0d3e7435ba2fc2b-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/d0d3e7435ba2fc2b-960.webp"
+      }
+    ]
+  },
+  "/images/project-posters/fleurish.webp": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/8c2c9b16b0041a4c-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/8c2c9b16b0041a4c-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/8c2c9b16b0041a4c-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/8c2c9b16b0041a4c-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/8c2c9b16b0041a4c-960.webp"
+      }
+    ]
+  },
+  "/images/project-posters/impacthub.webp": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/c6e8ad6ad769a4fc-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/c6e8ad6ad769a4fc-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/c6e8ad6ad769a4fc-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/c6e8ad6ad769a4fc-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/c6e8ad6ad769a4fc-960.webp"
+      }
+    ]
+  },
+  "/images/project-posters/legacy-portfolio.webp": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/64d6f32539bcaa2f-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/64d6f32539bcaa2f-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/64d6f32539bcaa2f-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/64d6f32539bcaa2f-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/64d6f32539bcaa2f-960.webp"
+      }
+    ]
+  },
+  "/images/project-posters/masters-degree-of-time.webp": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/ba67a950687e1036-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/ba67a950687e1036-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/ba67a950687e1036-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/ba67a950687e1036-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/ba67a950687e1036-960.webp"
+      }
+    ]
+  },
+  "/images/project-posters/opacity.webp": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/d7a2f7b96a547f74-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/d7a2f7b96a547f74-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/d7a2f7b96a547f74-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/d7a2f7b96a547f74-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/d7a2f7b96a547f74-960.webp"
+      }
+    ]
+  },
+  "/images/project-posters/vigil.webp": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/0df191b8a591a1c3-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/0df191b8a591a1c3-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/0df191b8a591a1c3-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/0df191b8a591a1c3-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/0df191b8a591a1c3-960.webp"
+      }
+    ]
+  },
+  "/images/project-posters/wmpl-wrap.webp": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/3ec1f926830d15c6-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/3ec1f926830d15c6-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/3ec1f926830d15c6-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/3ec1f926830d15c6-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/3ec1f926830d15c6-960.webp"
+      }
+    ]
+  },
+  "/images/roles/bny.png": {
+    "width": 900,
+    "height": 900,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/d943ef8e76493e22-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/d943ef8e76493e22-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/d943ef8e76493e22-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/d943ef8e76493e22-640.webp"
+      },
+      {
+        "width": 900,
+        "src": "/images/optimized/d943ef8e76493e22-900.webp"
+      }
+    ]
+  },
+  "/images/roles/bny1.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/9a5a67e3be8b5817-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/9a5a67e3be8b5817-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/9a5a67e3be8b5817-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/9a5a67e3be8b5817-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/9a5a67e3be8b5817-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/9a5a67e3be8b5817-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/9a5a67e3be8b5817-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/bny2.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/a24787c1c9610060-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/a24787c1c9610060-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/a24787c1c9610060-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/a24787c1c9610060-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/a24787c1c9610060-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/a24787c1c9610060-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/a24787c1c9610060-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/bny3.webp": {
+    "width": 1000,
+    "height": 750,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/a082574c5a041ec2-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/a082574c5a041ec2-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/a082574c5a041ec2-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/a082574c5a041ec2-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/a082574c5a041ec2-960.webp"
+      },
+      {
+        "width": 1000,
+        "src": "/images/optimized/a082574c5a041ec2-1000.webp"
+      }
+    ]
+  },
+  "/images/roles/bny4.webp": {
+    "width": 1000,
+    "height": 750,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/2903eb58e861fb64-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/2903eb58e861fb64-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/2903eb58e861fb64-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/2903eb58e861fb64-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/2903eb58e861fb64-960.webp"
+      },
+      {
+        "width": 1000,
+        "src": "/images/optimized/2903eb58e861fb64-1000.webp"
+      }
+    ]
+  },
+  "/images/roles/bny5.webp": {
+    "width": 1000,
+    "height": 750,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/e8941534fb349c84-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/e8941534fb349c84-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/e8941534fb349c84-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/e8941534fb349c84-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/e8941534fb349c84-960.webp"
+      },
+      {
+        "width": 1000,
+        "src": "/images/optimized/e8941534fb349c84-1000.webp"
+      }
+    ]
+  },
+  "/images/roles/figma.png": {
+    "width": 160,
+    "height": 160,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/5f007fa0cc02f7ec-128.webp"
+      },
+      {
+        "width": 160,
+        "src": "/images/optimized/5f007fa0cc02f7ec-160.webp"
+      }
+    ]
+  },
+  "/images/roles/figma1.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/10c79bb2be31ad2d-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/10c79bb2be31ad2d-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/10c79bb2be31ad2d-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/10c79bb2be31ad2d-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/10c79bb2be31ad2d-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/10c79bb2be31ad2d-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/10c79bb2be31ad2d-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/figma2.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/7fbae16cba6b732b-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/7fbae16cba6b732b-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/7fbae16cba6b732b-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/7fbae16cba6b732b-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/7fbae16cba6b732b-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/7fbae16cba6b732b-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/7fbae16cba6b732b-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/figma3.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/24d38b41417ddeab-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/24d38b41417ddeab-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/24d38b41417ddeab-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/24d38b41417ddeab-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/24d38b41417ddeab-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/24d38b41417ddeab-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/24d38b41417ddeab-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/figma4.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/1cefd23291cb8836-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/1cefd23291cb8836-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/1cefd23291cb8836-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/1cefd23291cb8836-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/1cefd23291cb8836-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/1cefd23291cb8836-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/1cefd23291cb8836-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/figma5.webp": {
+    "width": 1000,
+    "height": 750,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/84ed53e0af8dafda-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/84ed53e0af8dafda-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/84ed53e0af8dafda-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/84ed53e0af8dafda-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/84ed53e0af8dafda-960.webp"
+      },
+      {
+        "width": 1000,
+        "src": "/images/optimized/84ed53e0af8dafda-1000.webp"
+      }
+    ]
+  },
+  "/images/roles/hypercomplex.png": {
+    "width": 400,
+    "height": 400,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/a5becb9ef0865923-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/a5becb9ef0865923-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/a5becb9ef0865923-320.webp"
+      },
+      {
+        "width": 400,
+        "src": "/images/optimized/a5becb9ef0865923-400.webp"
+      }
+    ]
+  },
+  "/images/roles/kdi.png": {
+    "width": 400,
+    "height": 400,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/ed0988f19d398b9b-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/ed0988f19d398b9b-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/ed0988f19d398b9b-320.webp"
+      },
+      {
+        "width": 400,
+        "src": "/images/optimized/ed0988f19d398b9b-400.webp"
+      }
+    ]
+  },
+  "/images/roles/kdi1.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/058d4d9223e1d2e7-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/058d4d9223e1d2e7-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/058d4d9223e1d2e7-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/058d4d9223e1d2e7-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/058d4d9223e1d2e7-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/058d4d9223e1d2e7-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/058d4d9223e1d2e7-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/knight-hacks.png": {
+    "width": 400,
+    "height": 400,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/af82ebc660fb7388-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/af82ebc660fb7388-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/af82ebc660fb7388-320.webp"
+      },
+      {
+        "width": 400,
+        "src": "/images/optimized/af82ebc660fb7388-400.webp"
+      }
+    ]
+  },
+  "/images/roles/knighthacks2.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/83ad8fd19b5289e3-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/83ad8fd19b5289e3-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/83ad8fd19b5289e3-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/83ad8fd19b5289e3-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/83ad8fd19b5289e3-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/83ad8fd19b5289e3-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/83ad8fd19b5289e3-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/knighthacks3.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/76d9b0d8fe118f3a-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/76d9b0d8fe118f3a-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/76d9b0d8fe118f3a-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/76d9b0d8fe118f3a-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/76d9b0d8fe118f3a-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/76d9b0d8fe118f3a-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/76d9b0d8fe118f3a-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/knighthacks4.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/979ba7f62caac338-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/979ba7f62caac338-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/979ba7f62caac338-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/979ba7f62caac338-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/979ba7f62caac338-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/979ba7f62caac338-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/979ba7f62caac338-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/knighthacks5.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/0cdbbf27e4c14052-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/0cdbbf27e4c14052-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/0cdbbf27e4c14052-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/0cdbbf27e4c14052-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/0cdbbf27e4c14052-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/0cdbbf27e4c14052-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/0cdbbf27e4c14052-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/moonstone.png": {
+    "width": 400,
+    "height": 400,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/c46f856d368c6673-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/c46f856d368c6673-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/c46f856d368c6673-320.webp"
+      },
+      {
+        "width": 400,
+        "src": "/images/optimized/c46f856d368c6673-400.webp"
+      }
+    ]
+  },
+  "/images/roles/moonstone1.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/61ff80fbf6d56e45-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/61ff80fbf6d56e45-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/61ff80fbf6d56e45-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/61ff80fbf6d56e45-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/61ff80fbf6d56e45-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/61ff80fbf6d56e45-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/61ff80fbf6d56e45-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/moonstone2.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/24cf6716ca6f8261-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/24cf6716ca6f8261-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/24cf6716ca6f8261-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/24cf6716ca6f8261-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/24cf6716ca6f8261-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/24cf6716ca6f8261-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/24cf6716ca6f8261-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/moonstone3.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/0ac007d9adcd3e66-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/0ac007d9adcd3e66-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/0ac007d9adcd3e66-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/0ac007d9adcd3e66-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/0ac007d9adcd3e66-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/0ac007d9adcd3e66-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/0ac007d9adcd3e66-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/moonstone4.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/e89ff5b6174c6364-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/e89ff5b6174c6364-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/e89ff5b6174c6364-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/e89ff5b6174c6364-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/e89ff5b6174c6364-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/e89ff5b6174c6364-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/e89ff5b6174c6364-1920.webp"
+      }
+    ]
+  },
+  "/images/roles/project-lead.png": {
+    "width": 1280,
+    "height": 860,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/a6f5b594dfd4d6ee-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/a6f5b594dfd4d6ee-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/a6f5b594dfd4d6ee-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/a6f5b594dfd4d6ee-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/a6f5b594dfd4d6ee-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/a6f5b594dfd4d6ee-1280.webp"
+      }
+    ]
+  },
+  "/images/social-thumbnail.png": {
+    "width": 1200,
+    "height": 630,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/5050611bdbb7ddea-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/5050611bdbb7ddea-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/5050611bdbb7ddea-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/5050611bdbb7ddea-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/5050611bdbb7ddea-960.webp"
+      },
+      {
+        "width": 1200,
+        "src": "/images/optimized/5050611bdbb7ddea-1200.webp"
+      }
+    ]
+  },
+  "/images/wave-og.png": {
+    "width": 1200,
+    "height": 630,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/809fe424ef00f7ae-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/809fe424ef00f7ae-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/809fe424ef00f7ae-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/809fe424ef00f7ae-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/809fe424ef00f7ae-960.webp"
+      },
+      {
+        "width": 1200,
+        "src": "/images/optimized/809fe424ef00f7ae-1200.webp"
+      }
+    ]
+  },
+  "/videos/opacity/before-wrap.png": {
+    "width": 1600,
+    "height": 520,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/d55440b753541c59-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/d55440b753541c59-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/d55440b753541c59-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/d55440b753541c59-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/d55440b753541c59-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/d55440b753541c59-1280.webp"
+      },
+      {
+        "width": 1600,
+        "src": "/images/optimized/d55440b753541c59-1600.webp"
+      }
+    ]
+  },
+  "/videos/opacity/with-opacity.png": {
+    "width": 1600,
+    "height": 520,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/669f6eb2d6c02abc-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/669f6eb2d6c02abc-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/669f6eb2d6c02abc-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/669f6eb2d6c02abc-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/669f6eb2d6c02abc-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/669f6eb2d6c02abc-1280.webp"
+      },
+      {
+        "width": 1600,
+        "src": "/images/optimized/669f6eb2d6c02abc-1600.webp"
+      }
+    ]
+  },
+  "/videos/opacity/with-wrap.png": {
+    "width": 1600,
+    "height": 520,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/a1c837f600e41618-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/a1c837f600e41618-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/a1c837f600e41618-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/a1c837f600e41618-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/a1c837f600e41618-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/a1c837f600e41618-1280.webp"
+      },
+      {
+        "width": 1600,
+        "src": "/images/optimized/a1c837f600e41618-1600.webp"
+      }
+    ]
+  }
+}

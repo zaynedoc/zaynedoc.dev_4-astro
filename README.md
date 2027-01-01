@@ -1,52 +1,40 @@
-# zaynedoc.dev — Astro migration
+# zaynedoc.dev — Astro
 
-Phase 1 brings the portfolio's static content and original styling to Astro. The build includes `/`, `/roles`, `/works`, `/me`, `/works/opacity`, `/resume`, and a 404 page.
+An Astro migration of [zaynedoc.dev_4](https://github.com/zaynedoc/zaynedoc.dev_4), preserving its design tokens, typography, content and interactive features. Portfolio pages are prerendered. React islands retain the original carousels, media viewers, music library and Wave game. The homepage uses small native browser scripts for link fitting and email copying.
 
-## Run the preview
-
-Use Node 22.23.4 or newer. This phase was verified with Node 24.16.0 and npm 11.13.0.
+Use Node 22.23.4 or newer. Development and validation used Node 24.16.0.
 
 ```sh
 npm ci
-npm run build
-npm run preview
+npm run dev
 ```
 
-Open http://localhost:4321. For development, use `npm run dev`.
+For the production preview, run `npm run preview` and open http://localhost:4321. This builds the Node adapter and serves the result with compression and byte range support. `npm run build` produces the Vercel deployment under `.vercel/output/`. Both commands regenerate share cards and responsive images before compiling. No FFmpeg or Python installation is required for an ordinary build.
 
-Every portfolio page works with JavaScript disabled and ships no executable client JavaScript. Original typography, fixed gradient, content widths, metadata and social previews are included. Structured data is embedded as JSON-LD. The canonical domain remains `https://zaynedoc.dev`.
+The routes are `/`, `/roles`, `/works`, `/me`, `/works/opacity`, `/resume`, `/library` and `/wave`. The existing 404 page, redirects, metadata, sitemap, manifest and indexing restrictions are retained. `/works/1118` and `/works/szg` remain deferred. Their historical timeline entries remain available. Reading fades and cross-page motion are deferred. Carousel controls, automatic cycling, media playback and gameplay remain functional.
 
-Use `npm run check:static` against the running production preview for browser validation. Use `npm run audit:static` for mobile Lighthouse measurements. Both commands use an installed Google Chrome. `PREVIEW_URL` overrides the default local address. [Phase 1 notes](docs/phase-1/README.md) describe the temporary static behavior and remaining work.
+| Command | Purpose |
+| --- | --- |
+| `npm run check` | Astro and TypeScript diagnostics |
+| `npm test` | Wave physics, protection and API tests using a mock database |
+| `npm run check:browser` | Desktop/mobile interaction checks against the running production preview |
+| `npm run audit:performance` | Mobile Lighthouse measurements against the running production preview |
+| `npm run covers` | Generate case-study Open Graph cards |
+| `npm run images` | Generate responsive WebP previews and their manifest |
+| `npm run data:listening` | Import listening statistics, refresh library cards and optimize new images |
+| `npm run practice` | Build the standalone offline Wave practice file in `out/` |
+| `npm run wave:backup` | Export scores from the linked Supabase project to an ignored local backup |
 
-## Review checkpoints
+Browser checks and Lighthouse use Google Chrome by default. `BROWSER_CHANNEL=chromium` selects an installed Playwright Chromium for interaction checks. `PREVIEW_URL` overrides the local preview address. The GitHub Actions workflow builds both adapters and runs unit and browser checks.
 
-Each phase is committed and pushed for review before work starts on the following phase.
+`src/styles/tokens.css` and the component CSS preserve the original design system. `src/data/timeline.json` holds the ordered project and role entries. Rich descriptions are trusted repository-owned HTML. `src/data/site.ts` holds metadata and structured data. About-page albums derive from `src/data/albums.ts`, `album-settings.ts` and the generated listening statistics. The library initially receives album summaries and loads full track data from `/data/library.json` when an album or artist view needs it.
 
-| Phase | Deliverable | Status |
-| --- | --- | --- |
-| 0 | Astro foundation and Next.js baseline | Implemented |
-| 1 | Static portfolio pages and original styling | Implemented |
-| 2 | Essential interactions and navigation state | Pending |
-| 3 | Media and delivery optimization | Pending |
-| 4 | Motion with reduced-motion support | Pending |
-| 5 | Music library | Pending |
-| 6 | Wave game and server endpoint | Pending |
-| 7 | Final validation and deployment | Pending |
+Images keep their original full-resolution files for viewers. Generated WebP files have content-based names and responsive sizes. The original display fonts are served as WOFF2. Videos retain their original paths and use H.264/AAC with MP4 fast start. Timeline videos attach their sources when the disclosure opens and release them when it closes. Other media loads as its component becomes visible. Full Geometry Dash clips load when opened. `scripts/optimize-videos.mjs` can regenerate the encoded videos from the sibling source checkout with FFmpeg.
 
-The source is [zaynedoc.dev_4](https://github.com/zaynedoc/zaynedoc.dev_4). `/works/1118` and `/works/szg` are deferred. The current site continues serving production while this repository is reviewed.
+The listening-data import needs `uv` and the WMPL Wrap logger. Set `WMPL_LOGGER_ROOT` and, when necessary, `WMPL_COVER_ART_ROOT`, as in the original workflow. The import preserves album settings and refreshes the library overview and social preview. The build uses committed snapshots and does not access the local music library or database.
 
-## Reproduce the baseline
+Copy `.env.example` to `.env.local` and set `SUPABASE_URL` and `SUPABASE_SECRET_KEY` for the leaderboard. Configure the same server-only values in Vercel. The existing Supabase migrations are retained under `supabase/migrations`. The existing project already has those migrations. Deployment does not reapply them. CLI backups and future migrations require linking the intended Supabase project first. Keep `.env.local`, CLI state and `.wave-backups/` out of Git.
 
-Install Google Chrome. Keep the source checkout beside this repository. In the source checkout, run `npm ci`, `npm run build`, then `npm run start -- --port 3404`. In this repository, run `npm run baseline`.
+Wave preserves replay validation, request limits, origin and body checks, duplicate detection, score caching, local best scores and both difficulties. Moving from the footer to Focus carries the selected difficulty once through session storage. A direct visit starts on Easy. Automated submission tests use a local mock database, and the connected leaderboard was checked with a read-only request.
 
-`BASELINE_SOURCE` and `BASELINE_URL` can override the source checkout and local server. This command overwrites baseline measurements and screenshots, so review its Git diff before committing refreshed results.
-
-The capture script uses a new browser context for each page at desktop and mobile sizes. It records the initial load without interacting with games or submitting scores. It then runs one Lighthouse mobile audit per portfolio route. Network results and Lighthouse metrics use different throttling conditions and should be compared separately.
-
-See [the baseline notes](docs/baseline/README.md), [results table](docs/baseline/results.md), [network measurements](docs/baseline/network.json), and [Lighthouse summary](docs/baseline/lighthouse-summary.json). Full Lighthouse HTML reports are generated locally under `docs/baseline/lighthouse/` and excluded from Git.
-
-## Validation
-
-`npm run build` runs Astro diagnostics and creates `dist/`. Browser checks cover all six portfolio routes at 1440 and 390 pixels with JavaScript enabled and disabled. They verify static rendering, native disclosures, media files, local links and anchors, redirect fallbacks, indexing files and the unavailable routes. The checks also reject executable scripts, hidden reading content, page overflow, video requests and Wave API calls.
-
-Phase 1 uses still previews and defers interactive features. Compare [its performance results](docs/phase-1/performance.md) with those differences in mind. Future comparisons must use equivalent content, device settings and production builds. Lighthouse is a lab measurement. Real-user interaction latency requires field data after deployment.
+See [the implementation and validation notes](docs/final/README.md), [performance measurements](docs/final/performance.md), and [browser results](docs/final/browser-checks.json). Phase 0 and Phase 1 documents are historical checkpoints. Local validation is complete. Hosted preview verification requires Vercel authentication, and the production domain has not been switched.

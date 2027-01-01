@@ -191,6 +191,10 @@
   text-wrap: pretty;
 }
 
+.panel > astro-island + .description {
+  margin-block-start: var(--media-gap);
+}
+
 .description ul {
   list-style: disc;
   padding-inline-start: 1em;

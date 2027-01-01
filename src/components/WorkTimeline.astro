@@ -1,30 +1,37 @@
 ---
 import styles from '../styles/timeline.module.css';
 import type { TimelineItem } from '../data/types';
+import { ProjectCarousel } from './project-carousel';
+import TimelineBehavior from './TimelineBehavior.astro';
+import images from '../data/images.generated.json';
+const imageMap: Record<string,{width:number;height:number;variants:{src:string;width:number}[]}> = images;
+function preview(path:string,width:number) { return imageMap[path]?.variants.find(image=>image.width>=width)?.src ?? path; }
+function sourceSet(path:string) { return imageMap[path]?.variants.map(image=>`${image.src} ${image.width}w`).join(','); }
 interface Props { items: TimelineItem[]; }
 const { items } = Astro.props;
 ---
 <div class={styles.list}>
   {items.map(item => (
-    <details id={item.id} class={styles.entry}>
+    <details id={item.id} class={styles.entry} data-timeline-entry>
       <summary class={styles.summary}>
-        {item.logo && <span class={`${styles.logo} media-frame`}><img src={`/images/roles/${item.logo}.png`} data-logo={item.logo} width="48" height="48" alt="" loading="lazy" decoding="async" /></span>}
+        {item.logo && <span class={`${styles.logo} media-frame`}><img src={preview(`/images/roles/${item.logo}.png`,128)} srcset={sourceSet(`/images/roles/${item.logo}.png`)} sizes="48px" data-logo={item.logo} width="48" height="48" alt="" loading="lazy" decoding="async" /></span>}
         <span class={styles.text}><span class={styles.title}><span class={item.compactTitle ? styles.compact : styles.name}>{item.title}</span><img src="/images/roles/separate.svg" width="3" height="3" alt="" /><span>{item.label}</span></span><span class={styles.detail}>{item.detail}</span></span>
         <span class={styles.toggle} aria-hidden="true" />
       </summary>
       <div class={styles.reveal}><div class={styles.panel}>
-        {item.details.carousel && <section class="static-project-gallery" aria-label={item.details.carousel.label}>{item.details.carousel.slides.map(slide => <a href={slide.src}><img src={slide.src} alt={slide.alt} width="960" height="640" loading="lazy" decoding="async" /></a>)}</section>}
-        {item.details.videoSrc && item.id !== '1118' && <img class={styles.thumbnail} src={`/images/project-posters/${item.id}.webp`} width="960" height="540" alt={`${item.title} project preview`} loading="lazy" decoding="async" />}
-        {item.details.thumbnail && item.id !== 'szg' && <a href={item.details.thumbnail.src}><img class={styles.thumbnail} src={item.details.thumbnail.src} alt={item.details.thumbnail.alt} width="1920" height="1080" loading="lazy" decoding="async" /></a>}
+        {item.details.carousel && <ProjectCarousel {...item.details.carousel} sizes="(max-width:45rem) 90vw,40rem" keyboardNavigation client:visible />}
+        {item.details.videoSrc && item.id !== '1118' && <div class={`${styles.video} media-frame`}><video data-src={item.details.videoSrc} poster={`/images/project-posters/${item.id}.webp`} width="960" height="540" aria-label={`${item.title} project demonstration`} controls loop muted playsinline preload="none" /></div>}
+        {item.details.thumbnail && item.id !== 'szg' && (item.logo ? <a href={item.url} aria-label={`Visit ${item.title}`} target="_blank" rel="noreferrer"><img class={styles.thumbnail} src={item.details.thumbnail.src} alt={item.details.thumbnail.alt} width="1920" height="1080" loading="lazy" decoding="async" /></a> : <img class={styles.thumbnail} src={item.details.thumbnail.src} alt={item.details.thumbnail.alt} width="1920" height="1080" loading="lazy" decoding="async" />)}
         <div class={styles.description}>{item.details.description && <p>{item.details.description}</p>}{item.details.descriptionHtml && <Fragment set:html={item.details.descriptionHtml} />}</div>
-        {item.id !== '1118' && item.id !== 'szg' && <div class={styles.actions}>
+        {item.id !== '1118' && item.id !== 'szg' && !(item.logo && item.details.thumbnail && !item.details.carousel && !item.details.videoSrc) && <div class={styles.actions}>
           {item.caseStudyHref && <a href={item.caseStudyHref}>Read case study</a>}
-          <a href={item.url === '/library' ? 'https://zaynedoc.dev/library' : item.url} target={item.urlExternal === false && item.url !== '/library' ? undefined : '_blank'} rel="noreferrer">{item.logo ? 'Visit' : 'View'} {item.title} <span aria-hidden="true">↗</span></a>
+          <a href={item.url} target={item.urlExternal === false ? undefined : '_blank'} rel="noreferrer">{item.urlExternal === false ? 'Open' : item.logo ? 'Visit' : 'View'} {item.title} {item.urlExternal !== false && <span class="external-arrow" aria-hidden="true">↗</span>}</a>
         </div>}
       </div></div>
     </details>
   ))}
 </div>
+<TimelineBehavior />
 <style is:global>
   .static-project-gallery { display: flex; overflow-x: auto; gap: 1rem; scroll-snap-type: x mandatory; }
   .static-project-gallery a { flex: 0 0 90%; scroll-snap-align: start; }

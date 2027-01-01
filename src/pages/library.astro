@@ -1,0 +1,8 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import overview from '../data/library-overview.generated.json';
+import LibraryIsland from '../library/LibraryIsland';
+import { libraryAlbums } from '../data/library';
+const albums=libraryAlbums.map(album=>({...album,tracks:[]}));
+---
+<BaseLayout page="library"><LibraryIsland albums={albums} overview={overview} client:load /></BaseLayout>

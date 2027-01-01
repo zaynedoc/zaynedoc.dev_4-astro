@@ -1,6 +1,6 @@
 ---
+import { CaseStudyImage } from './case-study-media';
 interface Props { file: string; alt: string; width?: number; height?: number; }
 const { file, alt, width = 1984, height = 1144 } = Astro.props;
 ---
-<figure><a href={`/images/opacity/${file}`} aria-label={`View full-size image. ${alt}`}><img src={`/images/opacity/${file}`} alt={alt} width={width} height={height} loading="lazy" decoding="async" /></a></figure>
-<style>img { width: 100%; height: auto; border-radius: var(--rounding); outline: 1px solid var(--line); }</style>
+<CaseStudyImage src={`/images/opacity/${file}`} alt={alt} width={width} height={height} client:visible />
