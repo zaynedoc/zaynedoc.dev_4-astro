@@ -122,7 +122,7 @@ export function LibraryOverview({
                     height={180}
                     key={album.album}
                     src={album.coverSrc ?? "/images/albums/wmp_empty.png"}
-                   
+
                     width={180}
                   />
                 ))}

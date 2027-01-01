@@ -58,7 +58,7 @@ export function ArtistView({ artists, selectedArtist, onSelectArtist, onShowArti
               src={album.coverSrc ?? "/images/albums/wmp_empty.png"}
               width={86}
               height={86}
-             
+
             />)}
           </span>
           <span className={styles.artistCardName}>{artist.name}</span>

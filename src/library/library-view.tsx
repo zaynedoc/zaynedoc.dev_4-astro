@@ -1064,7 +1064,7 @@ export default function LibraryView({ albums, overview }: { albums: Album[]; ove
                     src={selected.coverSrc ?? "/images/albums/wmp_empty.png"}
                     width={96}
                     height={96}
-                   
+
                   />
                   <div className={styles.mobileAlbumText}>
                     <span className={styles.mobileFavoriteTitle}><strong>{selected.album}</strong>{selected.favorite && <FavoriteMark />}</span>
