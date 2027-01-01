@@ -3,7 +3,7 @@ import styles from './email-contact.module.css';
 const { class: className = '' } = Astro.props;
 ---
 <div class={`${styles.email} ${className}`} data-email-contact>
-  <a class="email-link" href="mailto:zayne@zaynedoc.dev" title="Open email app">zayne[at]zaynedoc.dev</a>
+  <button type="button" class="email-link" title="Open email app" data-open-email>zayne[at]zaynedoc.dev</button>
   <button type="button" class={styles.copyEmail} aria-label="Copy email address" title="Copy email address" data-copy-email>
     <svg aria-hidden="true" width="0.95em" height="0.95em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2" /><path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2" /></svg>
   </button>
@@ -13,10 +13,13 @@ const { class: className = '' } = Astro.props;
   document.querySelectorAll<HTMLElement>('[data-email-contact]').forEach(contact => {
     const button = contact.querySelector<HTMLButtonElement>('[data-copy-email]')!;
     const status = contact.querySelector<HTMLElement>('[role=status]')!;
+    const email = contact.querySelector<HTMLButtonElement>('[data-open-email]')!;
+    const address = () => email.textContent!.replace('[at]','@');
+    email.addEventListener('click', () => { window.location.href=`mailto:${address()}`; });
     let timer: ReturnType<typeof setTimeout>;
     button.addEventListener('click', async () => {
       try {
-        await navigator.clipboard.writeText('zayne@zaynedoc.dev');
+        await navigator.clipboard.writeText(address());
         status.textContent = 'Email address copied';
         button.title = 'Copied!';
         const svg = button.querySelector('svg')!;
@@ -26,7 +29,7 @@ const { class: className = '' } = Astro.props;
         button.dataset.copied = '';
         clearTimeout(timer);
         timer = setTimeout(() => { status.textContent = ''; button.title = 'Copy email address'; svg.innerHTML = button.dataset.originalIcon!; delete button.dataset.copied; }, 2000);
-      } catch { window.prompt('Copy email address', 'zayne@zaynedoc.dev'); }
+      } catch { window.prompt('Copy email address', address()); }
     });
   });
 </script>
