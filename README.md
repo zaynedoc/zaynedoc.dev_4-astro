@@ -4,8 +4,6 @@
 
 Google Lighthouse score of 100, gg.
 
-------
-
 ## Past portfolio iterations
 
 [zaynedoc.dev v3](https://github.com/zaynedoc/zaynedoc.dev_3) was the starting point for this version.
