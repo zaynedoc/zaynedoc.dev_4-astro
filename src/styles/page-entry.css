@@ -4,23 +4,19 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  html[data-landing-entry-pending] body[data-page-entry="home"] main.portfolio > .home-content {
-    opacity: 0;
-    animation: none;
-  }
-
-  /* Fade the whole landing content together while retaining the fixed backdrop. */
-  body[data-page-entry="home"] main.portfolio > .home-content {
-    animation: portfolio-page-enter 150ms var(--ease-out) backwards;
+  body[data-page-entry] {
+    --entry-duration: 150ms;
+    --entry-delay: 150ms;
   }
 
   body[data-page-entry] main.portfolio > .site-header {
-    animation: portfolio-page-enter 150ms var(--ease-out) backwards;
+    animation: portfolio-page-enter var(--entry-duration) var(--ease-out);
   }
 
   /* Keep every content block on the same schedule, including display:contents islands. */
+  body[data-page-entry="home"] main.portfolio > .home-content,
   body[data-page-entry] main.portfolio:has(> .site-header) > :not(.site-header, .sr-only, astro-island, script, style),
   body[data-page-entry] main.portfolio:has(> .site-header) > astro-island > :not(script, style, astro-slot, astro-static-slot) {
-    animation: portfolio-page-enter 150ms var(--ease-out) 150ms backwards;
+    animation: portfolio-page-enter var(--entry-duration) var(--ease-out) var(--entry-delay) backwards;
   }
 }
