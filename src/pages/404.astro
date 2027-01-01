@@ -1,11 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 ---
-<BaseLayout title="Page unavailable — Astro preview" description="This page is unavailable in the Astro migration preview.">
-  <main>
-    <p class="eyebrow">404</p>
-    <h1>Page unavailable</h1>
-    <p>This preview currently contains the migration foundation.</p>
-    <a href="/">Return to the preview</a>
-  </main>
-</BaseLayout>
+<BaseLayout page="404"><main class="portfolio interior not-found" id="top"><SiteHeader /><section class="about-heading"><h1>404</h1><p>Sometimes you gotta close a door to open a window</p></section><SiteFooter /></main></BaseLayout>

@@ -1,0 +1,1089 @@
+[
+  {
+    "artist": "C418",
+    "coverAlt": "Minecraft Volume Beta album cover",
+    "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg",
+    "id": "c418-minecraft-volume-beta-ujcoe9",
+    "title": "Minecraft Volume Beta",
+    "trackCount": 30,
+    "favorite": true,
+    "totalListens": 921,
+    "url": "https://www.google.com/search?q=Minecraft%20Volume%20Beta%20by%20C418",
+    "favoriteTrack": {
+      "title": "Dreiton",
+      "artist": "C418",
+      "contributingArtist": "C418",
+      "listens": 42,
+      "trackNumber": 18,
+      "discNumber": 2,
+      "durationSeconds": 496,
+      "playCount": 42,
+      "catalogNumbers": [
+        "GI-360"
+      ],
+      "url": "https://www.google.com/search?q=Dreiton%20by%20C418"
+    }
+  },
+  {
+    "artist": "Nintendo",
+    "coverAlt": "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック) album cover",
+    "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg",
+    "id": "nintendo-the-legend-of-zelda-breath-of-the-wild-original-soundtrack-17wu96b",
+    "title": "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック)",
+    "trackCount": 211,
+    "overviewFeatured": true,
+    "favorite": true,
+    "totalListens": 894,
+    "url": "https://www.google.com/search?q=The%20Legend%20of%20Zelda%20Breath%20of%20the%20Wild%20Original%20Soundtrack%20(%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%20%E3%83%96%E3%83%AC%E3%82%B9%20%E3%82%AA%E3%83%96%20%E3%82%B6%20%E3%83%AF%E3%82%A4%E3%83%AB%E3%83%89%20%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF)%20by%20Nintendo",
+    "favoriteTrack": {
+      "title": "Divine Beast Vah Naboris (Exploration) (神獣 ヴァ・ナボリス(探索))",
+      "artist": "岩田恭明",
+      "listens": 12,
+      "url": "https://www.google.com/search?q=Divine%20Beast%20Vah%20Naboris%20(Exploration)%20(%E7%A5%9E%E7%8D%A3%20%E3%83%B4%E3%82%A1%E3%83%BB%E3%83%8A%E3%83%9C%E3%83%AA%E3%82%B9(%E6%8E%A2%E7%B4%A2))%20by%20%E5%B2%A9%E7%94%B0%E6%81%AD%E6%98%8E"
+    }
+  },
+  {
+    "artist": "C418",
+    "coverAlt": "Minecraft - Volume Alpha album cover",
+    "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg",
+    "id": "c418-minecraft-volume-alpha-z1b7k",
+    "title": "Minecraft - Volume Alpha",
+    "trackCount": 24,
+    "totalListens": 833,
+    "url": "https://www.google.com/search?q=Minecraft%20-%20Volume%20Alpha%20by%20C418",
+    "favoriteTrack": {
+      "title": "Clark",
+      "artist": "C418",
+      "contributingArtist": "C418",
+      "listens": 60,
+      "trackNumber": 14,
+      "discNumber": 1,
+      "durationSeconds": 191,
+      "playCount": 60,
+      "catalogNumbers": [
+        "GI-243"
+      ],
+      "url": "https://www.google.com/search?q=Clark%20by%20C418"
+    }
+  },
+  {
+    "artist": "Eve × Sou",
+    "coverAlt": "蒼 album cover",
+    "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg",
+    "id": "eve-sou-g6qnqs",
+    "title": "蒼",
+    "trackCount": 15,
+    "overviewFeatured": true,
+    "favorite": true,
+    "totalListens": 690,
+    "url": "https://www.google.com/search?q=%E8%92%BC%20by%20Eve%20%C3%97%20Sou",
+    "favoriteTrack": {
+      "title": "Imperial Girl (帝国少女)",
+      "artist": "Sou",
+      "contributingArtist": "Sou",
+      "listens": 58,
+      "trackNumber": 7,
+      "discNumber": 1,
+      "durationSeconds": 255,
+      "playCount": 58,
+      "catalogNumbers": [
+        "SNCL-10"
+      ],
+      "url": "https://www.google.com/search?q=Imperial%20Girl%20(%E5%B8%9D%E5%9B%BD%E5%B0%91%E5%A5%B3)%20by%20Sou"
+    }
+  },
+  {
+    "artist": "Eve",
+    "coverAlt": "OFFICIAL NUMBER album cover by Eve",
+    "coverSrc": "/images/albums/eve_official-number.webp",
+    "id": "eve-official-number",
+    "title": "OFFICIAL NUMBER",
+    "trackCount": 10,
+    "releaseDate": "2016-10-19",
+    "format": "CD",
+    "musicBrainzReleaseId": "845fe29b-404b-4370-80d0-c4b377684e17",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "TEI-65"
+    },
+    "favorite": true,
+    "totalListens": 456,
+    "url": "https://www.google.com/search?q=OFFICIAL%20NUMBER%20by%20Eve",
+    "favoriteTrack": {
+      "title": "Perfect seimei (パーフェクト生命)",
+      "artist": "Eve",
+      "contributingArtist": "Eve",
+      "listens": 44,
+      "trackNumber": 8,
+      "discNumber": 1,
+      "durationSeconds": 184,
+      "playCount": 44,
+      "catalogNumbers": [
+        "TEI-65"
+      ],
+      "url": "https://www.google.com/search?q=Perfect%20seimei%20(%E3%83%91%E3%83%BC%E3%83%95%E3%82%A7%E3%82%AF%E3%83%88%E7%94%9F%E5%91%BD)%20by%20Eve"
+    }
+  },
+  {
+    "artist": "稲葉曇",
+    "coverAlt": "Weather Station album cover by Inabakumori",
+    "coverSrc": "/images/albums/inabakumori_weather-station.webp",
+    "id": "inabakumori-weather-station",
+    "title": "ウェザーステーション",
+    "trackCount": 11,
+    "releaseDate": "2022-03-23",
+    "format": "CD",
+    "musicBrainzReleaseId": "1d133f7d-62f3-463b-a631-34d332c29a11",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "UXCL-276"
+    },
+    "totalListens": 409,
+    "url": "https://www.google.com/search?q=%E3%82%A6%E3%82%A7%E3%82%B6%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20by%20%E7%A8%B2%E8%91%89%E6%9B%87",
+    "favoriteTrack": {
+      "title": "Postshelter (ポストシェルター)",
+      "artist": "稲葉曇",
+      "contributingArtist": "稲葉曇",
+      "listens": 38,
+      "trackNumber": 10,
+      "discNumber": 1,
+      "durationSeconds": 203,
+      "playCount": 38,
+      "catalogNumbers": [
+        "UXCL-276"
+      ],
+      "url": "https://www.google.com/search?q=Postshelter%20(%E3%83%9D%E3%82%B9%E3%83%88%E3%82%B7%E3%82%A7%E3%83%AB%E3%82%BF%E3%83%BC)%20by%20%E7%A8%B2%E8%91%89%E6%9B%87"
+    }
+  },
+  {
+    "artist": "Eve",
+    "coverAlt": "Kaizin album cover by Eve",
+    "coverSrc": "/images/albums/eve_kaizin.webp",
+    "id": "eve-kaizin",
+    "title": "廻人",
+    "trackCount": 14,
+    "releaseDate": "2022-03-16",
+    "format": "CD",
+    "musicBrainzReleaseId": "626680b2-63a3-4974-a2ab-8ea7810bf6b9",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "TFCC-86828"
+    },
+    "totalListens": 407,
+    "url": "https://www.google.com/search?q=%E5%BB%BB%E4%BA%BA%20by%20Eve",
+    "favoriteTrack": {
+      "title": "Taikutsuwo Saienshinaide (退屈を再演しないで)",
+      "artist": "Eve",
+      "contributingArtist": "Eve",
+      "listens": 29,
+      "trackNumber": 13,
+      "discNumber": 1,
+      "durationSeconds": 228,
+      "playCount": 29,
+      "catalogNumbers": [
+        "TFCC-86828",
+        "TFCC-86829"
+      ],
+      "url": "https://www.google.com/search?q=Taikutsuwo%20Saienshinaide%20(%E9%80%80%E5%B1%88%E3%82%92%E5%86%8D%E6%BC%94%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7)%20by%20Eve"
+    }
+  },
+  {
+    "artist": "Ado",
+    "coverAlt": "Kyogen album cover by Ado",
+    "coverSrc": "/images/albums/ado_kyogen.webp",
+    "id": "ado-kyogen",
+    "title": "狂言",
+    "trackCount": 14,
+    "releaseDate": "2022-01-26",
+    "format": "CD",
+    "musicBrainzReleaseId": "ed4e12b4-4106-4069-8e60-7e0abf6a2d77",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "TYCT-60175"
+    },
+    "totalListens": 356,
+    "url": "https://www.google.com/search?q=%E7%8B%82%E8%A8%80%20by%20Ado",
+    "favoriteTrack": {
+      "title": "Kagakushu (過学習)",
+      "artist": "Ado",
+      "contributingArtist": "Ado",
+      "listens": 34,
+      "trackNumber": 13,
+      "discNumber": 1,
+      "durationSeconds": 215,
+      "playCount": 34,
+      "catalogNumbers": [
+        "TYCT-60175"
+      ],
+      "url": "https://www.google.com/search?q=Kagakushu%20(%E9%81%8E%E5%AD%A6%E7%BF%92)%20by%20Ado"
+    }
+  },
+  {
+    "artist": "Eve",
+    "coverAlt": "Otogi album cover by Eve",
+    "coverSrc": "/images/albums/eve_otogi.webp",
+    "id": "eve-otogi",
+    "title": "おとぎ",
+    "trackCount": 11,
+    "releaseDate": "2019-02-06",
+    "format": "CD",
+    "musicBrainzReleaseId": "28170aed-c919-46d1-81e9-9ad8bbcd73b7",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "TFCC-86665"
+    },
+    "totalListens": 352,
+    "url": "https://www.google.com/search?q=%E3%81%8A%E3%81%A8%E3%81%8E%20by%20Eve",
+    "favoriteTrack": {
+      "title": "Last Dance (ラストダンス)",
+      "artist": "Eve",
+      "listens": 35,
+      "url": "https://www.google.com/search?q=Last%20Dance%20(%E3%83%A9%E3%82%B9%E3%83%88%E3%83%80%E3%83%B3%E3%82%B9)%20by%20Eve"
+    }
+  },
+  {
+    "artist": "Nintendo",
+    "coverAlt": "SUPER MARIO GALAXY ORIGINAL SOUND TRACK Platinum Version album cover",
+    "coverSrc": "/images/albums/wmpl-imported/super-mario-orchestra_super-mario-galaxy.jpg",
+    "id": "nintendo-super-mario-galaxy-original-sound-track-platinum-version-1o3z2ar",
+    "title": "SUPER MARIO GALAXY ORIGINAL SOUND TRACK Platinum Version",
+    "trackCount": 81,
+    "favorite": true,
+    "totalListens": 335,
+    "url": "https://www.google.com/search?q=SUPER%20MARIO%20GALAXY%20ORIGINAL%20SOUND%20TRACK%20Platinum%20Version%20by%20Nintendo",
+    "favoriteTrack": {
+      "title": "Daybreak - A New Dawn (夜明け 〜新しい朝〜)",
+      "artist": "横田真人",
+      "listens": 9,
+      "url": "https://www.google.com/search?q=Daybreak%20-%20A%20New%20Dawn%20(%E5%A4%9C%E6%98%8E%E3%81%91%20%E3%80%9C%E6%96%B0%E3%81%97%E3%81%84%E6%9C%9D%E3%80%9C)%20by%20%E6%A8%AA%E7%94%B0%E7%9C%9F%E4%BA%BA"
+    }
+  },
+  {
+    "artist": "Toby Fox",
+    "coverAlt": "UNDERTALE album cover",
+    "coverSrc": "/images/albums/wmpl-imported/toby-fox_undertale.jpg",
+    "id": "toby-fox-undertale-1q3d48n",
+    "title": "UNDERTALE",
+    "trackCount": 103,
+    "favorite": true,
+    "totalListens": 328,
+    "url": "https://www.google.com/search?q=UNDERTALE%20by%20Toby%20Fox",
+    "favoriteTrack": {
+      "title": "Home",
+      "artist": "Toby Fox",
+      "listens": 16,
+      "url": "https://www.google.com/search?q=Home%20by%20Toby%20Fox"
+    }
+  },
+  {
+    "artist": "Game Freak",
+    "coverAlt": "Nintendo 3DS Pokémon Omega Ruby & Alpha Sapphire Super Music Complete (ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート) album cover",
+    "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-omega-ruby-_-alpha-sapphire.jpg",
+    "id": "game-freak-nintendo-3ds-poke-mon-omega-ruby-alpha-sapphire-super-music-complete-3ds-fi2kuq",
+    "title": "Nintendo 3DS Pokémon Omega Ruby & Alpha Sapphire Super Music Complete (ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート)",
+    "trackCount": 269,
+    "totalListens": 266,
+    "url": "https://www.google.com/search?q=Nintendo%203DS%20Pok%C3%A9mon%20Omega%20Ruby%20%26%20Alpha%20Sapphire%20Super%20Music%20Complete%20(%E3%83%8B%E3%83%B3%E3%83%86%E3%83%B3%E3%83%89%E3%83%BC3DS%20%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%20%E3%82%AA%E3%83%A1%E3%82%AC%E3%83%AB%E3%83%93%E3%83%BC%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%82%B5%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AA%E3%83%BC%E3%83%88)%20by%20Game%20Freak",
+    "favoriteTrack": {
+      "title": "Battle! (Deoxys) (戦闘! デオキシス)",
+      "artist": "増田順一 & 景山将太",
+      "listens": 6,
+      "url": "https://www.google.com/search?q=Battle!%20(Deoxys)%20(%E6%88%A6%E9%97%98!%20%E3%83%87%E3%82%AA%E3%82%AD%E3%82%B7%E3%82%B9)%20by%20%E5%A2%97%E7%94%B0%E9%A0%86%E4%B8%80%20%26%20%E6%99%AF%E5%B1%B1%E5%B0%86%E5%A4%AA"
+    }
+  },
+  {
+    "artist": "ずっと真夜中でいいのに。",
+    "coverAlt": "Hisohiso Banashi album cover by Zutomayo",
+    "coverSrc": "/images/albums/zutomayo_hisohiso-banashi.webp",
+    "id": "zutomayo-hisohiso-banashi",
+    "title": "正しい偽りからの起床",
+    "trackCount": 12,
+    "releaseDate": "2018-11-14",
+    "format": "CD",
+    "musicBrainzReleaseId": "7eba86c2-a23e-47af-b475-aa04556b0ac4",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "UPCH-20497"
+    },
+    "totalListens": 252,
+    "url": "https://www.google.com/search?q=%E6%AD%A3%E3%81%97%E3%81%84%E5%81%BD%E3%82%8A%E3%81%8B%E3%82%89%E3%81%AE%E8%B5%B7%E5%BA%8A%20by%20%E3%81%9A%E3%81%A3%E3%81%A8%E7%9C%9F%E5%A4%9C%E4%B8%AD%E3%81%A7%E3%81%84%E3%81%84%E3%81%AE%E3%81%AB%E3%80%82",
+    "favoriteTrack": {
+      "title": "Saturn (サターン)",
+      "artist": "Zutomayo",
+      "listens": 47,
+      "url": "https://www.google.com/search?q=Saturn%20(%E3%82%B5%E3%82%BF%E3%83%BC%E3%83%B3)%20by%20Zutomayo"
+    }
+  },
+  {
+    "artist": "Game Freak",
+    "coverAlt": "Pokémon X & Pokémon Y: Super Music Collection (ニンテンドー3DS ポケモンX・Y スーパーミュージックコレクション) album cover",
+    "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-x-_-y-super-music-collection.jpg",
+    "id": "game-freak-poke-mon-x-poke-mon-y-super-music-collection-3ds-x-y-qc7yvl",
+    "title": "Pokémon X & Pokémon Y: Super Music Collection (ニンテンドー3DS ポケモンX・Y スーパーミュージックコレクション)",
+    "trackCount": 212,
+    "favorite": true,
+    "totalListens": 237,
+    "url": "https://www.google.com/search?q=Pok%C3%A9mon%20X%20%26%20Pok%C3%A9mon%20Y%3A%20Super%20Music%20Collection%20(%E3%83%8B%E3%83%B3%E3%83%86%E3%83%B3%E3%83%89%E3%83%BC3DS%20%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3X%E3%83%BBY%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3)%20by%20Game%20Freak",
+    "favoriteTrack": {
+      "title": "An Eternal Prison (永遠の檻)",
+      "artist": "景山将太",
+      "listens": 5,
+      "url": "https://www.google.com/search?q=An%20Eternal%20Prison%20(%E6%B0%B8%E9%81%A0%E3%81%AE%E6%AA%BB)%20by%20%E6%99%AF%E5%B1%B1%E5%B0%86%E5%A4%AA"
+    }
+  },
+  {
+    "artist": "Eve",
+    "coverAlt": "Round Robin album cover by Eve",
+    "coverSrc": "/images/albums/eve_round-robin.webp",
+    "id": "eve-round-robin",
+    "title": "Round Robin",
+    "trackCount": 10,
+    "releaseDate": "2015-08-16",
+    "format": "CD",
+    "musicBrainzReleaseId": "e1e6d72c-7c60-4018-a5bf-bc46cd00c5af",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "EVE-0002"
+    },
+    "totalListens": 216,
+    "url": "https://www.google.com/search?q=Round%20Robin%20by%20Eve",
+    "favoriteTrack": {
+      "title": "Hantaishasen (反対車線)",
+      "artist": "Eve",
+      "contributingArtist": "Eve",
+      "listens": 20,
+      "trackNumber": 5,
+      "discNumber": 1,
+      "durationSeconds": 210,
+      "playCount": 20,
+      "catalogNumbers": [
+        "EVE-0002"
+      ],
+      "url": "https://www.google.com/search?q=Hantaishasen%20(%E5%8F%8D%E5%AF%BE%E8%BB%8A%E7%B7%9A)%20by%20Eve"
+    }
+  },
+  {
+    "artist": "Eve",
+    "coverAlt": "Smile album cover",
+    "coverSrc": "/images/albums/wmpl-imported/eve_smile.jpg",
+    "id": "eve-smile-jtiiak",
+    "title": "Smile",
+    "trackCount": 16,
+    "totalListens": 214,
+    "url": "https://www.google.com/search?q=Smile%20by%20Eve",
+    "favoriteTrack": {
+      "title": "Inochi No Tabekata (いのちの食べ方)",
+      "artist": "Eve",
+      "contributingArtist": "Eve",
+      "listens": 14,
+      "trackNumber": 5,
+      "discNumber": 1,
+      "durationSeconds": 224,
+      "playCount": 14,
+      "catalogNumbers": [
+        "TFCC-86702"
+      ],
+      "url": "https://www.google.com/search?q=Inochi%20No%20Tabekata%20(%E3%81%84%E3%81%AE%E3%81%A1%E3%81%AE%E9%A3%9F%E3%81%B9%E6%96%B9)%20by%20Eve"
+    }
+  },
+  {
+    "artist": "xi",
+    "coverAlt": "Parousia album cover",
+    "coverSrc": "/images/albums/wmpl-imported/xi_parousia.jpg",
+    "id": "xi-parousia-15vv8cj",
+    "title": "Parousia",
+    "trackCount": 12,
+    "overviewFeatured": true,
+    "favorite": true,
+    "totalListens": 185,
+    "url": "https://www.google.com/search?q=Parousia%20by%20xi",
+    "favoriteTrack": {
+      "title": "Ascension to Heaven",
+      "artist": "xi",
+      "contributingArtist": "xi",
+      "listens": 15,
+      "trackNumber": 7,
+      "discNumber": 1,
+      "durationSeconds": 310,
+      "playCount": 15,
+      "catalogNumbers": [
+        "100SR-A013"
+      ],
+      "url": "https://www.google.com/search?q=Ascension%20to%20Heaven%20by%20xi"
+    }
+  },
+  {
+    "artist": "Toby Fox",
+    "coverAlt": "Deltarune: Chapter 2 Soundtrack album cover",
+    "coverSrc": "/images/albums/wmpl-imported/toby-fox_deltarune-chapter-2.jpg",
+    "id": "toby-fox-deltarune-chapter-2-soundtrack-1yav2lu",
+    "title": "Deltarune: Chapter 2 Soundtrack",
+    "trackCount": 47,
+    "totalListens": 177,
+    "url": "https://www.google.com/search?q=Deltarune%3A%20Chapter%202%20Soundtrack%20by%20Toby%20Fox",
+    "favoriteTrack": {
+      "title": "Dialtone",
+      "artist": "Toby Fox",
+      "listens": 13,
+      "url": "https://www.google.com/search?q=Dialtone%20by%20Toby%20Fox"
+    }
+  },
+  {
+    "artist": "Joe Hisaishi",
+    "coverAlt": "Kiki's Delivery Service Soundtrack Music Collection album cover",
+    "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_kikis-delivery-service-soundtrack.jpg",
+    "id": "joe-hisaishi-kiki-s-delivery-service-soundtrack-music-collection-d9u51g",
+    "title": "Kiki's Delivery Service Soundtrack Music Collection",
+    "trackCount": 21,
+    "totalListens": 175,
+    "url": "https://www.google.com/search?q=Kiki's%20Delivery%20Service%20Soundtrack%20Music%20Collection%20by%20Joe%20Hisaishi",
+    "favoriteTrack": {
+      "title": "Jeff",
+      "artist": "Joe Hisaishi",
+      "listens": 15,
+      "url": "https://www.google.com/search?q=Jeff%20by%20Joe%20Hisaishi"
+    }
+  },
+  {
+    "artist": "Eve",
+    "coverAlt": "Wonder Word album cover by Eve",
+    "coverSrc": "/images/albums/eve_wonder-word.webp",
+    "id": "eve-wonder-word",
+    "title": "Wonder Word",
+    "trackCount": 7,
+    "releaseDate": "2014-08-17",
+    "format": "CD",
+    "musicBrainzReleaseId": "01ed8341-6562-4a94-af1a-f4a0e9950a20",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "EVE-0001"
+    },
+    "totalListens": 168,
+    "url": "https://www.google.com/search?q=Wonder%20Word%20by%20Eve",
+    "favoriteTrack": {
+      "title": "Yoru wo koero (夜を超えろ)",
+      "artist": "Eve",
+      "contributingArtist": "Eve",
+      "listens": 32,
+      "trackNumber": 7,
+      "discNumber": 1,
+      "durationSeconds": 199,
+      "playCount": 32,
+      "catalogNumbers": [
+        "EVE-0001"
+      ],
+      "url": "https://www.google.com/search?q=Yoru%20wo%20koero%20(%E5%A4%9C%E3%82%92%E8%B6%85%E3%81%88%E3%82%8D)%20by%20Eve"
+    }
+  },
+  {
+    "artist": "Eve",
+    "coverAlt": "文化 album cover",
+    "coverSrc": "/images/albums/wmpl-imported/eve_bunka.jpg",
+    "id": "eve-11e32bl",
+    "title": "文化",
+    "trackCount": 10,
+    "totalListens": 166,
+    "url": "https://www.google.com/search?q=%E6%96%87%E5%8C%96%20by%20Eve",
+    "favoriteTrack": {
+      "title": "Kaishingeki (会心劇)",
+      "artist": "Eve",
+      "contributingArtist": "Eve",
+      "listens": 17,
+      "trackNumber": 6,
+      "discNumber": 1,
+      "durationSeconds": 278,
+      "playCount": 17,
+      "catalogNumbers": [
+        "TEI-74"
+      ],
+      "url": "https://www.google.com/search?q=Kaishingeki%20(%E4%BC%9A%E5%BF%83%E5%8A%87)%20by%20Eve"
+    }
+  },
+  {
+    "artist": "Sou",
+    "coverAlt": "Solution album cover",
+    "coverSrc": "/images/albums/wmpl-imported/sou_solution.jpg",
+    "id": "sou-solution-ee9nbu",
+    "title": "Solution",
+    "trackCount": 14,
+    "totalListens": 119,
+    "url": "https://www.google.com/search?q=Solution%20by%20Sou",
+    "favoriteTrack": {
+      "title": "Mrs. Huse (Mrs.ヒューズ)",
+      "artist": "Sou",
+      "listens": 12,
+      "url": "https://www.google.com/search?q=Mrs.%20Huse%20(Mrs.%E3%83%92%E3%83%A5%E3%83%BC%E3%82%BA)%20by%20Sou"
+    }
+  },
+  {
+    "artist": "Joe Hisaishi",
+    "coverAlt": "Laputa: Castle in the Sky Soundtrack -The Mystery of the Levitation Stone- album cover",
+    "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_laputa-castle-in-the-sky-soundtrack-the-mystery-of-the-levitation-stone.jpg",
+    "id": "joe-hisaishi-laputa-castle-in-the-sky-soundtrack-the-mystery-of-the-levitation-stone-1lf8cfo",
+    "title": "Laputa: Castle in the Sky Soundtrack -The Mystery of the Levitation Stone-",
+    "trackCount": 14,
+    "totalListens": 103,
+    "url": "https://www.google.com/search?q=Laputa%3A%20Castle%20in%20the%20Sky%20Soundtrack%20-The%20Mystery%20of%20the%20Levitation%20Stone-%20by%20Joe%20Hisaishi",
+    "favoriteTrack": {
+      "title": "The Girl Who Fell From the Sky",
+      "artist": "Joe Hisaishi",
+      "listens": 16,
+      "url": "https://www.google.com/search?q=The%20Girl%20Who%20Fell%20From%20the%20Sky%20by%20Joe%20Hisaishi"
+    }
+  },
+  {
+    "artist": "Joe Hisaishi",
+    "coverAlt": "My Neighbor Totoro (Original Soundtrack) album cover",
+    "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_my-neighbor-totoro-original-soundtrack.jpg",
+    "id": "joe-hisaishi-my-neighbor-totoro-original-soundtrack-9zr4br",
+    "title": "My Neighbor Totoro (Original Soundtrack)",
+    "trackCount": 20,
+    "totalListens": 102,
+    "url": "https://www.google.com/search?q=My%20Neighbor%20Totoro%20(Original%20Soundtrack)%20by%20Joe%20Hisaishi",
+    "favoriteTrack": {
+      "title": "A Haunted House!",
+      "artist": "Joe Hisaishi",
+      "listens": 19,
+      "url": "https://www.google.com/search?q=A%20Haunted%20House!%20by%20Joe%20Hisaishi"
+    }
+  },
+  {
+    "artist": "xi",
+    "coverAlt": "World Fragments album cover",
+    "coverSrc": "/images/albums/wmpl-imported/xi_world-fragments.jpg",
+    "id": "xi-world-fragments-ir6sna",
+    "title": "World Fragments",
+    "trackCount": 12,
+    "totalListens": 100,
+    "url": "https://www.google.com/search?q=World%20Fragments%20by%20xi",
+    "favoriteTrack": {
+      "title": "ANiMA",
+      "artist": "xi",
+      "contributingArtist": "xi",
+      "listens": 10,
+      "trackNumber": 4,
+      "discNumber": 1,
+      "durationSeconds": 270,
+      "playCount": 10,
+      "catalogNumbers": [
+        "DVSP-0145"
+      ],
+      "url": "https://www.google.com/search?q=ANiMA%20by%20xi"
+    }
+  },
+  {
+    "artist": "Ado",
+    "coverAlt": "残夢 album cover",
+    "coverSrc": "/images/albums/wmpl-imported/ado_zanmu.jpg",
+    "id": "ado-nf3sqp",
+    "title": "残夢",
+    "trackCount": 16,
+    "totalListens": 99,
+    "url": "https://www.google.com/search?q=%E6%AE%8B%E5%A4%A2%20by%20Ado",
+    "favoriteTrack": {
+      "title": "Value",
+      "artist": "Ado",
+      "listens": 9,
+      "url": "https://www.google.com/search?q=Value%20by%20Ado"
+    }
+  },
+  {
+    "artist": "xi",
+    "coverAlt": "Quietus Ray album cover",
+    "coverSrc": "/images/albums/wmpl-imported/xi_quietus-ray.jpg",
+    "id": "xi-quietus-ray-1815fbr",
+    "title": "Quietus Ray",
+    "trackCount": 14,
+    "totalListens": 92,
+    "url": "https://www.google.com/search?q=Quietus%20Ray%20by%20xi",
+    "favoriteTrack": {
+      "title": "Bad Elixir",
+      "artist": "xi",
+      "contributingArtist": "xi",
+      "listens": 8,
+      "trackNumber": 4,
+      "discNumber": 1,
+      "durationSeconds": 178,
+      "playCount": 8,
+      "catalogNumbers": [
+        "DVSP-0214"
+      ],
+      "url": "https://www.google.com/search?q=Bad%20Elixir%20by%20xi"
+    }
+  },
+  {
+    "artist": "Joe Hisaishi",
+    "coverAlt": "Porco Rosso Soundtrack album cover",
+    "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_porco-rosso-soundtrack.jpg",
+    "id": "joe-hisaishi-porco-rosso-soundtrack-8p8x9j",
+    "title": "Porco Rosso Soundtrack",
+    "trackCount": 23,
+    "totalListens": 89,
+    "url": "https://www.google.com/search?q=Porco%20Rosso%20Soundtrack%20by%20Joe%20Hisaishi",
+    "favoriteTrack": {
+      "title": "Fio – Seventeen",
+      "artist": "Joe Hisaishi",
+      "listens": 9,
+      "url": "https://www.google.com/search?q=Fio%20%E2%80%93%20Seventeen%20by%20Joe%20Hisaishi"
+    }
+  },
+  {
+    "artist": "twenty one pilots",
+    "coverAlt": "Blurryface album cover by twenty one pilots",
+    "coverSrc": "/images/albums/twenty-one-pilots_blurryface.webp",
+    "id": "twenty-one-pilots-blurryface",
+    "title": "Blurryface",
+    "trackCount": 14,
+    "releaseDate": "2015-05-28",
+    "format": "CD",
+    "musicBrainzReleaseId": "e5a790c9-7912-448c-9b17-29acce875463",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "549636-2"
+    },
+    "totalListens": 84,
+    "url": "https://www.google.com/search?q=Blurryface%20by%20twenty%20one%20pilots",
+    "favoriteTrack": {
+      "title": "The Judge",
+      "artist": "twenty one pilots",
+      "contributingArtist": "twenty one pilots",
+      "listens": 4,
+      "trackNumber": 7,
+      "discNumber": 1,
+      "durationSeconds": 297,
+      "playCount": 4,
+      "catalogNumbers": [
+        "549636-2"
+      ],
+      "url": "https://www.google.com/search?q=The%20Judge%20by%20twenty%20one%20pilots"
+    }
+  },
+  {
+    "artist": "Tyler, The Creator",
+    "coverAlt": "IGOR album cover by Tyler, The Creator",
+    "coverSrc": "/images/albums/tyler-the-creator_igor.webp",
+    "id": "tyler-the-creator-igor",
+    "title": "IGOR",
+    "trackCount": 12,
+    "releaseDate": "2019-08-23",
+    "format": "CD",
+    "musicBrainzReleaseId": "dafab458-d6dd-4150-89df-bbc9a335d1ad",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "19075965202"
+    },
+    "totalListens": 83,
+    "url": "https://www.google.com/search?q=IGOR%20by%20Tyler%2C%20The%20Creator",
+    "favoriteTrack": {
+      "title": "BOYFRIEND",
+      "artist": "Tyler, The Creator",
+      "contributingArtist": "Tyler, The Creator",
+      "listens": 6,
+      "trackNumber": 4,
+      "discNumber": 1,
+      "durationSeconds": 240,
+      "playCount": 6,
+      "catalogNumbers": [
+        "19075965202"
+      ],
+      "url": "https://www.google.com/search?q=BOYFRIEND%20by%20Tyler%2C%20The%20Creator"
+    }
+  },
+  {
+    "artist": "Joe Hisaishi",
+    "coverAlt": "Nausicaä of the Valley of the Wind Soundtrack album cover",
+    "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_nausicaa-of-the-valley-of-the-wind.jpg",
+    "id": "joe-hisaishi-nausicaa-of-the-valley-of-the-wind-soundtrack-1y2e5an",
+    "title": "Nausicaä of the Valley of the Wind Soundtrack",
+    "trackCount": 13,
+    "totalListens": 83,
+    "url": "https://www.google.com/search?q=Nausica%C3%A4%20of%20the%20Valley%20of%20the%20Wind%20Soundtrack%20by%20Joe%20Hisaishi",
+    "favoriteTrack": {
+      "title": "Kaze no Tani",
+      "artist": "Joe Hisaishi",
+      "listens": 15,
+      "url": "https://www.google.com/search?q=Kaze%20no%20Tani%20by%20Joe%20Hisaishi"
+    }
+  },
+  {
+    "artist": "twenty one pilots",
+    "coverAlt": "Trench album cover by twenty one pilots",
+    "coverSrc": "/images/albums/twenty-one-pilots_trench.webp",
+    "id": "twenty-one-pilots-trench",
+    "title": "Trench",
+    "trackCount": 14,
+    "releaseDate": "2018-10-05",
+    "format": "CD",
+    "musicBrainzReleaseId": "dfc90d30-1530-40b6-9157-ddafeb2c8c89",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "574556‒2"
+    },
+    "totalListens": 71,
+    "url": "https://www.google.com/search?q=Trench%20by%20twenty%20one%20pilots",
+    "favoriteTrack": {
+      "title": "Morph",
+      "artist": "twenty one pilots",
+      "contributingArtist": "twenty one pilots",
+      "listens": 7,
+      "trackNumber": 3,
+      "discNumber": 1,
+      "durationSeconds": 258,
+      "playCount": 7,
+      "catalogNumbers": [
+        "574556‒2"
+      ],
+      "url": "https://www.google.com/search?q=Morph%20by%20twenty%20one%20pilots"
+    }
+  },
+  {
+    "artist": "xi",
+    "coverAlt": "Agartha album cover",
+    "coverSrc": "/images/albums/wmpl-imported/xi_agartha.jpg",
+    "id": "xi-agartha-1bna2w1",
+    "title": "Agartha",
+    "trackCount": 9,
+    "totalListens": 64,
+    "url": "https://www.google.com/search?q=Agartha%20by%20xi",
+    "favoriteTrack": {
+      "title": "HEAVENLY GALAXiES / Xiphoid Sphere",
+      "artist": "xi",
+      "listens": 8,
+      "url": "https://www.google.com/search?q=HEAVENLY%20GALAXiES%20%2F%20Xiphoid%20Sphere%20by%20xi"
+    }
+  },
+  {
+    "artist": "稲葉曇",
+    "coverAlt": "アンチサイクロン album cover",
+    "coverSrc": "/images/albums/wmpl-imported/inabakumori_anticyclone.jpg",
+    "id": "album-b7jw",
+    "title": "アンチサイクロン",
+    "trackCount": 14,
+    "favorite": true,
+    "totalListens": 55,
+    "url": "https://www.google.com/search?q=%E3%82%A2%E3%83%B3%E3%83%81%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%B3%20by%20%E7%A8%B2%E8%91%89%E6%9B%87",
+    "favoriteTrack": {
+      "title": "Sakasama Girl Feeling (さかさま少女感)",
+      "artist": "稲葉曇",
+      "listens": 7,
+      "url": "https://www.google.com/search?q=Sakasama%20Girl%20Feeling%20(%E3%81%95%E3%81%8B%E3%81%95%E3%81%BE%E5%B0%91%E5%A5%B3%E6%84%9F)%20by%20%E7%A8%B2%E8%91%89%E6%9B%87"
+    }
+  },
+  {
+    "artist": "Toby Fox",
+    "coverAlt": "DELTARUNE Chapter 1 OST album cover",
+    "coverSrc": "/images/albums/wmpl-imported/toby-fox_deltarune-chapter-1.jpg",
+    "id": "toby-fox-deltarune-chapter-1-ost-v8n7hb",
+    "title": "DELTARUNE Chapter 1 OST",
+    "trackCount": 40,
+    "totalListens": 45,
+    "url": "https://www.google.com/search?q=DELTARUNE%20Chapter%201%20OST%20by%20Toby%20Fox",
+    "favoriteTrack": {
+      "title": "ANOTHER HIM",
+      "artist": "Toby Fox",
+      "listens": 2,
+      "url": "https://www.google.com/search?q=ANOTHER%20HIM%20by%20Toby%20Fox"
+    }
+  },
+  {
+    "artist": "ATEEZ",
+    "coverAlt": "THE WORLD EP. FIN: WILL album cover",
+    "coverSrc": "/images/albums/wmpl-imported/ateez_the-world-ep-fin-will.jpg",
+    "id": "ateez-the-world-ep-fin-will-1rcnxgw",
+    "title": "THE WORLD EP. FIN: WILL",
+    "trackCount": 12,
+    "totalListens": 36,
+    "url": "https://www.google.com/search?q=THE%20WORLD%20EP.%20FIN%3A%20WILL%20by%20ATEEZ",
+    "favoriteTrack": {
+      "title": "Crazy Form (미친 폼 (Crazy Form))",
+      "artist": "ATEEZ",
+      "contributingArtist": "ATEEZ",
+      "listens": 4,
+      "trackNumber": 3,
+      "discNumber": 1,
+      "durationSeconds": 198,
+      "playCount": 4,
+      "url": "https://www.google.com/search?q=Crazy%20Form%20(%EB%AF%B8%EC%B9%9C%20%ED%8F%BC%20(Crazy%20Form))%20by%20ATEEZ"
+    }
+  },
+  {
+    "artist": "Riot of color",
+    "coverAlt": "SHUFFLE album cover",
+    "coverSrc": "/images/albums/wmpl-imported/riot-of-color_shuffle.jpg",
+    "id": "riot-of-color-shuffle-1xhargn",
+    "title": "SHUFFLE",
+    "trackCount": 9,
+    "totalListens": 32,
+    "url": "https://www.google.com/search?q=SHUFFLE%20by%20Riot%20of%20color",
+    "favoriteTrack": {
+      "title": "diary",
+      "artist": "S!N",
+      "listens": 5,
+      "url": "https://www.google.com/search?q=diary%20by%20S!N"
+    }
+  },
+  {
+    "artist": "twenty one pilots",
+    "coverAlt": "Vessel album cover by twenty one pilots",
+    "coverSrc": "/images/albums/twenty-one-pilots_vessel.webp",
+    "id": "twenty-one-pilots-vessel",
+    "title": "Vessel",
+    "trackCount": 12,
+    "releaseDate": "2013-01-08",
+    "format": "CD",
+    "musicBrainzReleaseId": "7ce9ed22-d0b9-43bc-b28b-f0fc83c54f94",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "531792-2"
+    },
+    "favorite": true,
+    "totalListens": 32,
+    "url": "https://www.google.com/search?q=Vessel%20by%20twenty%20one%20pilots",
+    "favoriteTrack": {
+      "title": "Ode to Sleep",
+      "artist": "twenty one pilots",
+      "contributingArtist": "twenty one pilots",
+      "listens": 4,
+      "trackNumber": 1,
+      "discNumber": 1,
+      "durationSeconds": 308,
+      "playCount": 4,
+      "catalogNumbers": [
+        "531792-2"
+      ],
+      "url": "https://www.google.com/search?q=Ode%20to%20Sleep%20by%20twenty%20one%20pilots"
+    }
+  },
+  {
+    "artist": "wave to earth",
+    "coverAlt": "play with earth! 0.03 album cover by wave to earth",
+    "coverSrc": "/images/albums/wave-to-earth_play-with-earth.webp",
+    "id": "wave-to-earth-play-with-earth",
+    "title": "play with earth! 0.03",
+    "trackCount": 7,
+    "releaseDate": "2025-05-09",
+    "format": "CD",
+    "musicBrainzReleaseId": "5aa1a929-6d31-459b-b710-e61e852828a8",
+    "pressing": {
+      "version": "Regular",
+      "matrixCode": "19802901002"
+    },
+    "totalListens": 30,
+    "url": "https://www.google.com/search?q=play%20with%20earth!%200.03%20by%20wave%20to%20earth",
+    "favoriteTrack": {
+      "title": "slow dive",
+      "artist": "wave to earth",
+      "contributingArtist": "wave to earth",
+      "listens": 4,
+      "trackNumber": 6,
+      "discNumber": 1,
+      "durationSeconds": 275,
+      "playCount": 4,
+      "url": "https://www.google.com/search?q=slow%20dive%20by%20wave%20to%20earth"
+    }
+  },
+  {
+    "artist": "Riot of color",
+    "coverAlt": "COLORFUL album cover",
+    "coverSrc": "/images/albums/wmpl-imported/riot-of-color_colorful.jpg",
+    "id": "riot-of-color-colorful-n4xlys",
+    "title": "COLORFUL",
+    "trackCount": 7,
+    "overviewFeatured": true,
+    "totalListens": 29,
+    "url": "https://www.google.com/search?q=COLORFUL%20by%20Riot%20of%20color",
+    "favoriteTrack": {
+      "title": "5:04",
+      "artist": "ゆりん",
+      "listens": 5,
+      "url": "https://www.google.com/search?q=5%3A04%20by%20%E3%82%86%E3%82%8A%E3%82%93"
+    }
+  },
+  {
+    "artist": "TOMORROW X TOGETHER",
+    "coverAlt": "The Chaos Chapter: FIGHT OR ESCAPE album cover",
+    "coverSrc": "/images/albums/wmpl-imported/tomorrow-x-together_the-chaos-chapter-fight-or-escape.jpg",
+    "id": "tomorrow-x-together-the-chaos-chapter-fight-or-escape-is08zp",
+    "title": "The Chaos Chapter: FIGHT OR ESCAPE",
+    "trackCount": 11,
+    "totalListens": 24,
+    "url": "https://www.google.com/search?q=The%20Chaos%20Chapter%3A%20FIGHT%20OR%20ESCAPE%20by%20TOMORROW%20X%20TOGETHER",
+    "favoriteTrack": {
+      "title": "Frost",
+      "artist": "TOMORROW X TOGETHER",
+      "contributingArtist": "TOMORROW X TOGETHER",
+      "listens": 2,
+      "trackNumber": 10,
+      "discNumber": 1,
+      "durationSeconds": 196,
+      "playCount": 2,
+      "catalogNumbers": [
+        "BHE0082"
+      ],
+      "url": "https://www.google.com/search?q=Frost%20by%20TOMORROW%20X%20TOGETHER"
+    }
+  },
+  {
+    "artist": "Sou",
+    "coverAlt": "Sense of Wonder (センス・オブ・ワンダー) album cover",
+    "coverSrc": "/images/albums/wmpl-imported/sou-sense_of_wonder.jpg",
+    "id": "sou-sense-of-wonder-17tbxjl",
+    "title": "Sense of Wonder (センス・オブ・ワンダー)",
+    "trackCount": 20,
+    "totalListens": 23,
+    "url": "https://www.google.com/search?q=Sense%20of%20Wonder%20(%E3%82%BB%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC)%20by%20Sou",
+    "favoriteTrack": {
+      "title": "Kotoba Nokori (ことばのこり)",
+      "artist": "Sou",
+      "listens": 2,
+      "url": "https://www.google.com/search?q=Kotoba%20Nokori%20(%E3%81%93%E3%81%A8%E3%81%B0%E3%81%AE%E3%81%93%E3%82%8A)%20by%20Sou"
+    }
+  },
+  {
+    "artist": "Eve × ゆりん",
+    "coverAlt": "oyasumi album cover",
+    "coverSrc": "/images/albums/wmpl-imported/eve_oyasumi.jpg",
+    "id": "eve-oyasumi-1uz99el",
+    "title": "oyasumi",
+    "trackCount": 6,
+    "overviewFeatured": true,
+    "favorite": true,
+    "totalListens": 18,
+    "url": "https://www.google.com/search?q=oyasumi%20by%20Eve%20%C3%97%20%E3%82%86%E3%82%8A%E3%82%93",
+    "favoriteTrack": {
+      "title": "Hello Goodbye no Housoku (ハローグッバイの法則)",
+      "artist": "ゆりん",
+      "listens": 4,
+      "url": "https://www.google.com/search?q=Hello%20Goodbye%20no%20Housoku%20(%E3%83%8F%E3%83%AD%E3%83%BC%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E3%81%AE%E6%B3%95%E5%89%87)%20by%20%E3%82%86%E3%82%8A%E3%82%93"
+    }
+  },
+  {
+    "artist": "Sou x Isubokuro x Wolpiscarter",
+    "coverAlt": "SUNRISE album cover",
+    "coverSrc": "/images/albums/wmpl-imported/sou-x-isubokuro-x-wolpiscarter_sunrise.jpg",
+    "id": "sou-x-isubokuro-x-wolpiscarter-sunrise-462fu",
+    "title": "SUNRISE",
+    "trackCount": 14,
+    "totalListens": 14,
+    "url": "https://www.google.com/search?q=SUNRISE%20by%20Sou%20x%20Isubokuro%20x%20Wolpiscarter",
+    "favoriteTrack": {
+      "title": "Ai no Katamari (愛のかたまり)",
+      "artist": "いすぼくろ",
+      "listens": 1,
+      "url": "https://www.google.com/search?q=Ai%20no%20Katamari%20(%E6%84%9B%E3%81%AE%E3%81%8B%E3%81%9F%E3%81%BE%E3%82%8A)%20by%20%E3%81%84%E3%81%99%E3%81%BC%E3%81%8F%E3%82%8D"
+    }
+  },
+  {
+    "artist": "Kenshi Yonezu",
+    "coverAlt": "LOST CORNER album cover",
+    "coverSrc": "/images/albums/wmpl-imported/kenshi-yonezu_lost-corner.jpg",
+    "id": "kenshi-yonezu-lost-corner-6fl62d",
+    "title": "LOST CORNER",
+    "trackCount": 20,
+    "totalListens": 13,
+    "url": "https://www.google.com/search?q=LOST%20CORNER%20by%20Kenshi%20Yonezu",
+    "favoriteTrack": {
+      "title": "KICK BACK",
+      "artist": "Kenshi Yonezu",
+      "listens": 1,
+      "url": "https://www.google.com/search?q=KICK%20BACK%20by%20Kenshi%20Yonezu"
+    }
+  },
+  {
+    "artist": "ATEEZ",
+    "coverAlt": "GOLDEN HOUR : Part.4 album cover",
+    "coverSrc": "/images/albums/wmpl-imported/ateez_golden-hour-part-4.jpg",
+    "id": "ateez-golden-hour-part-4-1e3xb6h",
+    "title": "GOLDEN HOUR : Part.4",
+    "trackCount": 5,
+    "totalListens": 10,
+    "url": "https://www.google.com/search?q=GOLDEN%20HOUR%20%3A%20Part.4%20by%20ATEEZ",
+    "favoriteTrack": {
+      "title": "NASA",
+      "artist": "ATEEZ",
+      "listens": 3,
+      "url": "https://www.google.com/search?q=NASA%20by%20ATEEZ"
+    }
+  },
+  {
+    "artist": "Sou",
+    "coverAlt": "Utopia album cover",
+    "coverSrc": "/images/albums/wmpl-imported/sou-utopia.jpg",
+    "id": "sou-utopia-1nw6t9l",
+    "title": "Utopia",
+    "trackCount": 7,
+    "totalListens": 8,
+    "url": "https://www.google.com/search?q=Utopia%20by%20Sou",
+    "favoriteTrack": {
+      "title": "Mr. Fixer (ミスターフィクサー)",
+      "artist": "Sou",
+      "listens": 2,
+      "url": "https://www.google.com/search?q=Mr.%20Fixer%20(%E3%83%9F%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A3%E3%82%AF%E3%82%B5%E3%83%BC)%20by%20Sou"
+    }
+  },
+  {
+    "artist": "TOMORROW X TOGETHER",
+    "coverAlt": "セツナハナビ (Setsuna Hanabi) album cover",
+    "coverSrc": "/images/albums/wmpl-imported/tomorrow-x-together_setsuna-hanabi.jpg",
+    "id": "tomorrow-x-together-setsuna-hanabi-1upsucf",
+    "title": "セツナハナビ (Setsuna Hanabi)",
+    "trackCount": 4,
+    "totalListens": 8,
+    "url": "https://www.google.com/search?q=%E3%82%BB%E3%83%84%E3%83%8A%E3%83%8F%E3%83%8A%E3%83%93%20(Setsuna%20Hanabi)%20by%20TOMORROW%20X%20TOGETHER",
+    "favoriteTrack": {
+      "title": "Nice to Meet Ya",
+      "artist": "TOMORROW X TOGETHER",
+      "listens": 2,
+      "url": "https://www.google.com/search?q=Nice%20to%20Meet%20Ya%20by%20TOMORROW%20X%20TOGETHER"
+    }
+  },
+  {
+    "artist": "Riot of color",
+    "coverAlt": "Riot of color album cover",
+    "coverSrc": "/images/albums/wmpl-imported/riot-of-color_riot-of-color.jpg",
+    "id": "riot-of-color-riot-of-color-k2d1o6",
+    "title": "Riot of color",
+    "trackCount": 7,
+    "totalListens": 6,
+    "url": "https://www.google.com/search?q=Riot%20of%20color%20by%20Riot%20of%20color",
+    "favoriteTrack": {
+      "title": "diary",
+      "artist": "KK",
+      "listens": 1,
+      "url": "https://www.google.com/search?q=diary%20by%20KK"
+    }
+  },
+  {
+    "artist": "Shigeru Nagata",
+    "coverAlt": "The Ocean Waves (海がきこえる) album cover",
+    "coverSrc": "/images/albums/wmpl-imported/shigeru-nagata_the-ocean-waves-original-soundtrack.jpg",
+    "id": "shigeru-nagata-the-ocean-waves-e4uc0t",
+    "title": "The Ocean Waves (海がきこえる)",
+    "trackCount": 10,
+    "overviewFeatured": true,
+    "totalListens": 6,
+    "url": "https://www.google.com/search?q=The%20Ocean%20Waves%20(%E6%B5%B7%E3%81%8C%E3%81%8D%E3%81%93%E3%81%88%E3%82%8B)%20by%20Shigeru%20Nagata",
+    "favoriteTrack": {
+      "title": "A Girl's Thoughts (少女の想い)",
+      "artist": "永田茂",
+      "listens": 1,
+      "url": "https://www.google.com/search?q=A%20Girl's%20Thoughts%20(%E5%B0%91%E5%A5%B3%E3%81%AE%E6%83%B3%E3%81%84)%20by%20%E6%B0%B8%E7%94%B0%E8%8C%82"
+    }
+  },
+  {
+    "artist": "Eve",
+    "coverAlt": "Under Blue album cover",
+    "coverSrc": "/images/albums/wmpl-imported/eve_under-blue.jpg",
+    "id": "eve-under-blue-2h52u2",
+    "title": "Under Blue",
+    "trackCount": 2,
+    "totalListens": 3,
+    "url": "https://www.google.com/search?q=Under%20Blue%20by%20Eve",
+    "favoriteTrack": {
+      "title": "Glorious Day",
+      "artist": "Eve",
+      "listens": 2,
+      "url": "https://www.google.com/search?q=Glorious%20Day%20by%20Eve"
+    }
+  }
+]

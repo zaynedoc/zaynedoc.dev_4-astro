@@ -1,0 +1,201 @@
+{
+  "checkedAt": "2027-01-01T06:53:30.668Z",
+  "origin": "http://localhost:4321",
+  "results": [
+    {
+      "route": "/",
+      "width": 390,
+      "javaScriptEnabled": false,
+      "title": "Zayne Dockery: Portfolio",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/roles",
+      "width": 390,
+      "javaScriptEnabled": false,
+      "title": "Experience of Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/works",
+      "width": 390,
+      "javaScriptEnabled": false,
+      "title": "Projects of Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/me",
+      "width": 390,
+      "javaScriptEnabled": false,
+      "title": "About Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/works/opacity",
+      "width": 390,
+      "javaScriptEnabled": false,
+      "title": "Opacity (case study) by Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/resume",
+      "width": 390,
+      "javaScriptEnabled": false,
+      "title": "Resume | Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "javaScriptEnabled": false,
+      "title": "Zayne Dockery: Portfolio",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/roles",
+      "width": 1440,
+      "javaScriptEnabled": false,
+      "title": "Experience of Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/works",
+      "width": 1440,
+      "javaScriptEnabled": false,
+      "title": "Projects of Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/me",
+      "width": 1440,
+      "javaScriptEnabled": false,
+      "title": "About Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/works/opacity",
+      "width": 1440,
+      "javaScriptEnabled": false,
+      "title": "Opacity (case study) by Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/resume",
+      "width": 1440,
+      "javaScriptEnabled": false,
+      "title": "Resume | Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "title": "Zayne Dockery: Portfolio",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/roles",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "title": "Experience of Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/works",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "title": "Projects of Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/me",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "title": "About Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/works/opacity",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "title": "Opacity (case study) by Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/resume",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "title": "Resume | Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "javaScriptEnabled": true,
+      "title": "Zayne Dockery: Portfolio",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/roles",
+      "width": 1440,
+      "javaScriptEnabled": true,
+      "title": "Experience of Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/works",
+      "width": 1440,
+      "javaScriptEnabled": true,
+      "title": "Projects of Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/me",
+      "width": 1440,
+      "javaScriptEnabled": true,
+      "title": "About Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/works/opacity",
+      "width": 1440,
+      "javaScriptEnabled": true,
+      "title": "Opacity (case study) by Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "route": "/resume",
+      "width": 1440,
+      "javaScriptEnabled": true,
+      "title": "Resume | Zayne Dockery",
+      "executableScripts": 0,
+      "horizontalOverflow": false
+    }
+  ],
+  "checkedMediaCount": 117,
+  "checkedLinkCount": 123,
+  "pageErrors": []
+}

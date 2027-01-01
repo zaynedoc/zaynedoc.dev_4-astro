@@ -1,0 +1,358 @@
+{
+  "projects": [
+    {
+      "id": "opacity",
+      "title": "Opacity",
+      "details": {
+        "description": "An open-source Windows music app for CD collectors, bringing local playback, CD ripping, metadata lookup, listening history, and WMPL migration into one place.",
+        "videoSrc": "/videos/projects/opacity.mp4"
+      },
+      "label": "Listening and logistics software for CD collectors",
+      "detail": "Figma, .NET 10, WPF, SQLite, MusicBrainz API",
+      "url": "https://github.com/zaynedoc/opacity",
+      "caseStudyHref": "/works/opacity"
+    },
+    {
+      "id": "wmpl-wrap",
+      "title": "WMPL Wrap",
+      "details": {
+        "description": "A local listening-history companion for Windows Media Player Legacy. It captures read-only library snapshots and turns cumulative play counts into reports for top songs, albums, artists, and recent listening changes.",
+        "videoSrc": "/videos/projects/wmpl-wrap.mp4"
+      },
+      "label": "Logistics tracker for WMP Legacy",
+      "detail": "C#, PowerShell, Azure (Artifact Signing), Discord RPC",
+      "url": "https://github.com/zaynedoc/WMPL-Wrap"
+    },
+    {
+      "id": "fleurish",
+      "title": "Fleurish",
+      "details": {
+        "description": "A team-built mobile experience created for Bloom Knights 2026. After the hackathon, we maintained the project and collaborated on implementing a donation system via Venmo.",
+        "videoSrc": "/videos/projects/fleurish.mp4"
+      },
+      "label": "Knight Hacks' Bloom Knights 2026",
+      "detail": "React Native, Expo Go, Supabase, Postgres",
+      "url": "https://github.com/Kevinli7673/Fleurish"
+    },
+    {
+      "id": "vigil",
+      "title": "Vigil SIEM",
+      "details": {
+        "description": "An open-source, deployable SIEM with real-time threat detection, Sigma rule support, MITRE ATT&CK mapping, and an AI voice assistant that summarizes security posture and recommends remediation actions.",
+        "videoSrc": "/videos/projects/vigil.mp4"
+      },
+      "label": "Knight Hacks’ Project Launch 2026",
+      "detail": "Next.js, TypeScript, Python, FastAPI, SQLite",
+      "url": "https://github.com/project-vigil-knighthacks/vigil"
+    },
+    {
+      "id": "crisis-net",
+      "title": "Crisis-Net.tech",
+      "details": {
+        "description": "A real-time disaster-response dashboard that serves National Weather Service alerts through a multi-agent system of Google ADK agents and a FastAPI backend. The project won HackUSF 2026’s Best Use of .Tech award.",
+        "videoSrc": "/videos/projects/crisis-net.mp4"
+      },
+      "label": "Winner at HackUSF 2026",
+      "detail": "Next.js, FastAPI, Google ADK, Gemini, Vercel",
+      "url": "https://github.com/hackusf-2026-crisis-net/crisis-net"
+    },
+    {
+      "id": "impacthub",
+      "title": "ImpactHub",
+      "details": {
+        "description": "A workout-tracking web app shaped around the training information I value as a lifter, with focused logging and progress-tracking workflows.",
+        "videoSrc": "/videos/projects/impacthub.mp4"
+      },
+      "label": "A workout tracker WebApp",
+      "detail": "Next.js, TypeScript, Tailwind CSS, PostgreSQL",
+      "url": "https://github.com/zaynedoc/impacthub"
+    },
+    {
+      "id": "legacy-portfolio",
+      "title": "Legacy Portfolio Website",
+      "details": {
+        "description": "My first portfolio iteration, which was my major introductory learning block towards learning most things Azure when it came to resource groups, SQL, and containers.",
+        "videoSrc": "/videos/projects/legacyPortfolio.mp4"
+      },
+      "label": "My first portfolio website",
+      "detail": "ASP.NET Core, Razor Pages, Azure Web Services",
+      "url": "https://github.com/zaynedoc/portfolio-archive1"
+    },
+    {
+      "id": "masters-degree-of-time",
+      "title": "Master's Degree of Time",
+      "details": {
+        "description": "A game I made before my freshman year of UCF; one brick is placed onto a baseplate everyday, until summer of 2030. The end result will be a fully constructed house.",
+        "videoSrc": "/videos/projects/robloxGame.mp4"
+      },
+      "label": "Time capsule game for 2024 to 2030",
+      "detail": "Roblox Studio, Lua",
+      "url": "https://www.roblox.com/games/17610203181/Masters-Degree-of-Time"
+    }
+  ],
+  "pages": [
+    {
+      "id": "library",
+      "title": "WMPL Library",
+      "details": {
+        "description": "My physical music collection, with album and track listings, favorites, and listening counts from Windows Media Player Legacy.",
+        "thumbnail": {
+          "alt": "Album artwork from my listening history",
+          "src": "/images/library-og.png"
+        }
+      },
+      "label": "My music collection & listening history",
+      "detail": "Next.js, TypeScript, WMPL Wrap",
+      "url": "/library",
+      "urlExternal": false
+    },
+    {
+      "id": "1118",
+      "title": "1118",
+      "details": {
+        "description": "I got bored one day and made a Yume Nikki-inspired walking simulator game, just to try out web-game dev. No mobile support yet. Warning: insufficient mobile compatibility.",
+        "videoSrc": "/videos/projects/1118.mp4"
+      },
+      "label": "Yume Nikki-inspired web game",
+      "detail": "Next.js, TypeScript, Tailwind CSS",
+      "url": "/works/1118",
+      "urlExternal": false
+    },
+    {
+      "id": "szg",
+      "title": "SZG",
+      "details": {
+        "description": "Super Zayne Galaxy: inspired by Super Mario Galaxy. Warning: insufficient mobile compatibility.",
+        "thumbnail": {
+          "alt": "Super Zayne Website logo above a planet with a comet passing by",
+          "src": "/og/szg.jpg"
+        }
+      },
+      "label": "Super Zayne Galaxy",
+      "detail": "Next.js, React Three Fiber, Three.js",
+      "url": "/works/szg",
+      "urlExternal": false
+    }
+  ],
+  "experience": [
+    {
+      "title": "BNY",
+      "logo": "bny",
+      "url": "https://www.bny.com/",
+      "id": "bny",
+      "label": "Incoming Software Engineer Intern",
+      "detail": "Summer 2027",
+      "details": {
+        "description": "Accepted return offer for 2027 Summer Internship Program - Engineering (Developer)"
+      }
+    },
+    {
+      "id": "figma",
+      "title": "Figma",
+      "logo": "figma",
+      "url": "https://www.figma.com/",
+      "label": "Campus Leader",
+      "detail": "Aug. 2026 – Present",
+      "details": {
+        "carousel": {
+          "label": "Figma Campus Leader",
+          "intervalMs": 4000,
+          "slides": [
+            {
+              "alt": "Figma Campus Leader, photo 1 of 5",
+              "src": "/images/roles/figma1.webp"
+            },
+            {
+              "alt": "Figma Campus Leader, photo 2 of 5",
+              "src": "/images/roles/figma2.webp"
+            },
+            {
+              "alt": "Figma Campus Leader, photo 3 of 5",
+              "src": "/images/roles/figma3.webp"
+            },
+            {
+              "alt": "Figma Campus Leader, photo 4 of 5",
+              "src": "/images/roles/figma4.webp"
+            },
+            {
+              "alt": "Figma Campus Leader, photo 5 of 5",
+              "src": "/images/roles/figma5.webp"
+            }
+          ]
+        },
+        "descriptionHtml": "<ul><li>Bringing Figma education and accessibility to UCF students</li><li>Organizing and hosting workshops, events, and hackathon sponsorship initiatives that help 400+ students learn Figma, sharpen design and prototyping skills, and collaborate on creative, portfolio-ready projects</li><li>Collaborating with Figma’s Education and Product teams on unreleased features and roadmap sessions</li><li>Member of the Figma Campus Leader inaugural cohort for UCF</li></ul>"
+      }
+    },
+    {
+      "title": "BNY",
+      "logo": "bny",
+      "url": "https://www.bny.com/",
+      "id": "bny-2026",
+      "label": "Software Engineer Intern",
+      "detail": "Jul. – Dec. 2026",
+      "details": {
+        "carousel": {
+          "label": "Bank of New York internship",
+          "intervalMs": 4000,
+          "slides": [
+            {
+              "alt": "Bank of New York internship, photo 1 of 5",
+              "src": "/images/roles/bny1.webp"
+            },
+            {
+              "alt": "Bank of New York internship, photo 2 of 5",
+              "src": "/images/roles/bny2.webp"
+            },
+            {
+              "alt": "Bank of New York internship, photo 3 of 5",
+              "src": "/images/roles/bny3.webp"
+            },
+            {
+              "alt": "Bank of New York internship, photo 4 of 5",
+              "src": "/images/roles/bny4.webp"
+            },
+            {
+              "alt": "Bank of New York internship, photo 5 of 5",
+              "src": "/images/roles/bny5.webp"
+            }
+          ]
+        },
+        "descriptionHtml": "<ul><li>Conducted incident-response as the Security/Production Services Lead of project team via Microsoft Entra ID, ensured zero downtime and end-to-end infrastructure protection for application during production</li><li>Built infrastructure for a full-stack banking technology solution, applied DevOps practices, and database systems across a collaborative, semester-long project with industry mentors</li><li>Collaborated with BNY mentors and team of 5 engineers for applied financial technology solutions</li></ul>"
+      }
+    }
+  ],
+  "extracurricular": [
+    {
+      "title": "Knight Hacks",
+      "logo": "knight-hacks",
+      "url": "https://club.knighthacks.org/",
+      "id": "knight-hacks",
+      "label": "Mentor",
+      "detail": "Aug. – Dec. 2026",
+      "details": {
+        "descriptionHtml": "<ul><li>Offering guidance to new members for web dev, Figma, and student involvement in extracurriculars</li><li>Knight Hacks Kickstart Mentorship Program 2026</li></ul>"
+      }
+    },
+    {
+      "id": "kdi",
+      "title": "Knights Design Interactive",
+      "logo": "kdi",
+      "url": "https://www.instagram.com/kdi.club/",
+      "label": "Web Team",
+      "detail": "Aug. 2026 – Present",
+      "details": {
+        "thumbnail": {
+          "src": "/images/roles/kdi1.webp",
+          "alt": "Knights Design Interactive"
+        },
+        "descriptionHtml": "<ul><li>Architecting prototypes for club website in collaboration with a team of 6 developers and designers</li><li>Converting high-fidelity prototypes to responsive Next.js websites for desktop and mobile</li><li>Member of the Founding Web Dev Team in KDI’s inaugural cohort</li></ul>"
+      }
+    },
+    {
+      "title": "Knight Hacks",
+      "logo": "knight-hacks",
+      "url": "https://club.knighthacks.org/",
+      "id": "project-lead",
+      "label": "Project Lead",
+      "detail": "Feb. – Apr. 2026",
+      "details": {
+        "thumbnail": {
+          "src": "/images/roles/project-lead.png",
+          "alt": "The Knight Hacks team presenting Vigil SIEM on two laptops"
+        },
+        "descriptionHtml": "<ul><li>Architected a local SIEM (Security Information &amp; Event Management) dashboard platform, processing real-time events from integrated applications via API-authenticated endpoints</li><li>Led testing for SIEM&#x27;s connectivity via localtunnel &amp; middleware proxy APIs to deployed websites</li><li>Assisted in front-end development for dummy website for demonstrations of the SIEM</li></ul><a href=\"/works#vigil\">Vigil SIEM</a>"
+      }
+    },
+    {
+      "title": "Knight Hacks",
+      "logo": "knight-hacks",
+      "url": "https://club.knighthacks.org/",
+      "id": "outreach",
+      "compactTitle": true,
+      "label": "Outreach Team",
+      "detail": "Jan. 2026 – Present",
+      "details": {
+        "carousel": {
+          "label": "Knight Hacks",
+          "intervalMs": 4000,
+          "slides": [
+            {
+              "alt": "Knight Hacks, photo 1 of 4",
+              "src": "/images/roles/knighthacks2.webp"
+            },
+            {
+              "alt": "Knight Hacks, photo 2 of 4",
+              "src": "/images/roles/knighthacks3.webp"
+            },
+            {
+              "alt": "Knight Hacks, photo 3 of 4",
+              "src": "/images/roles/knighthacks4.webp"
+            },
+            {
+              "alt": "Knight Hacks, photo 4 of 4",
+              "src": "/images/roles/knighthacks5.webp"
+            }
+          ]
+        },
+        "descriptionHtml": "<ul><li>Coordinating with Outreach Team members to organize team operations</li><li>Attending student organization/ university tabling events to promote Knight Hacks to new audiences</li><li>Creating media promotional material for Knight Hacks to encourage new members to join</li></ul>"
+      }
+    },
+    {
+      "title": "hypercomplex",
+      "logo": "hypercomplex",
+      "url": "https://www.linkedin.com/company/hypercomplex/",
+      "id": "h-qa-tester",
+      "label": "QA Tester",
+      "detail": "May 2025 - Present",
+      "details": {
+        "descriptionHtml": "<ul><li>Conducting early testing for future gaming experience</li></ul>"
+      }
+    },
+    {
+      "title": "Moonstone Games",
+      "logo": "moonstone",
+      "url": "https://www.linkedin.com/company/moonstonegames/",
+      "compactTitle": true,
+      "id": "contributor",
+      "label": "Contributor",
+      "detail": "May 2023",
+      "details": {
+        "carousel": {
+          "label": "Moonstone Games",
+          "intervalMs": 4000,
+          "slides": [
+            {
+              "alt": "Moonstone Games, photo 1 of 4",
+              "src": "/images/roles/moonstone1.webp"
+            },
+            {
+              "alt": "Moonstone Games, photo 2 of 4",
+              "src": "/images/roles/moonstone2.webp"
+            },
+            {
+              "alt": "Moonstone Games, photo 3 of 4",
+              "src": "/images/roles/moonstone3.webp"
+            },
+            {
+              "alt": "Moonstone Games, photo 4 of 4",
+              "src": "/images/roles/moonstone4.webp"
+            }
+          ]
+        },
+        "descriptionHtml": "<ul><li>Developed numerous assets for Moonstone Games products</li></ul>"
+      }
+    },
+    {
+      "title": "Moonstone Games",
+      "logo": "moonstone",
+      "url": "https://www.linkedin.com/company/moonstonegames/",
+      "compactTitle": true,
+      "id": "m-qa-tester",
+      "label": "QA Tester",
+      "detail": "Oct. 2022 – Nov. 2024",
+      "details": {
+        "descriptionHtml": "<ul><li>Conducted bug testing during testing sessions; led to multiple positive improvements in gameplay experience</li><li>Coordinated with other QA testers to improve the usability and overall experience, and quality of products</li></ul>"
+      }
+    }
+  ]
+}

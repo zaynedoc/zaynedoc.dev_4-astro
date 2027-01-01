@@ -1,13 +1,91 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import styles from '../styles/home.module.css';
+import { siteConfig } from '../data/site';
+import timeline from '../data/timeline.json';
+type HomeGroup = {
+  label: string;
+  singleLine?: boolean;
+  links: ({ label: string; href: string; name?: string } | { email: true })[];
+};
+
+const groups: HomeGroup[] = [
+  {
+    label: "Here’s my journey, so far:",
+    singleLine: true,
+    links: [
+      { label: "BNY", href: "/roles#bny-2026" },
+      { label: "Figma", href: "/roles#figma" },
+      { label: "Knights Design Interactive", href: "/roles#kdi" },
+      { label: "Knight Hacks", href: "/roles#knight-hacks" },
+      { label: "more...", href: "/roles", name: "More experience and roles" },
+    ],
+  },
+  {
+    label: "Some cool stuff I’ve made recently:",
+    singleLine: true,
+    links: [
+      ...timeline.projects.slice(0, 4).map(({ id, title }) => ({
+        label: title,
+        href: `/works#${id}`,
+      })),
+      { label: "more...", href: "/works", name: "More projects and pages" },
+    ],
+  },
+  {
+    label: "I prefer emails, but you can also find me at:",
+    links: [
+      { label: "linkedin.com/in/zaynedoc", href: siteConfig.socialLinks.linkedin },
+      { label: "github.com/zaynedoc", href: siteConfig.socialLinks.github },
+      { email: true },
+    ],
+  },
+];
+
+
 ---
-<BaseLayout title="Zayne Dockery — Astro preview" description="Preview of the Astro migration foundation for Zayne Dockery’s portfolio.">
-  <main>
-    <p class="eyebrow">zaynedoc.dev / Astro preview</p>
-    <h1>A faster foundation.</h1>
-    <p>The Astro build is ready. The portfolio pages will arrive in the next phase.</p>
-    <hr />
-    <p>This preview serves static HTML and CSS with zero client JavaScript.</p>
-    <a href="https://zaynedoc.dev/">Visit the current portfolio</a>
-  </main>
+<BaseLayout page="home">
+    <main class={`portfolio ${styles.landing}`} id="top">
+      <div class={`home-content fade-group ${styles.outline}`}>
+        <header class={styles.intro}>
+          <h1>
+            Hey all, I’m <a href="/me" aria-label="Zayne Dockery, about me">Zayne Dockery</a>!
+          </h1>
+          <p>
+            I focus on full-stack engineering and cloud infrastructure. I’m
+            currently studying for my bachelor’s in information technology at{" "}
+            <a href="https://www.ucf.edu/" rel="noreferrer" target="_blank">
+              UCF <span class="external-arrow" aria-hidden="true">↗</span>
+            </a>.
+          </p>
+        </header>
+
+        {groups.map(({ label, links }) => (
+          <nav aria-label={label} class={styles.group}>
+            <p>{label}</p>
+            <div class={styles.brackets}>
+              <span aria-hidden="true">[</span>
+              <ul class={styles.links}>
+                {links.map((link, index) => (
+                  <li>
+                    {"email" in link ? (
+                      <a href="mailto:zayne@zaynedoc.dev">zayne[at]zaynedoc.dev</a>
+                    ) : link.href.startsWith("/") ? (
+                      <a href={link.href} aria-label={link.name}>
+                        {link.label}
+                      </a>
+                    ) : (
+                      <a href={link.href} rel="noreferrer" target="_blank">
+                        {link.label} <span class="external-arrow" aria-hidden="true">↗</span>
+                      </a>
+                    )}
+                    {index === links.length - 1 && <span aria-hidden="true">]</span>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </nav>
+        ))}
+      </div>
+    </main>
 </BaseLayout>

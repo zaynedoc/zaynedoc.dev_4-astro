@@ -1,6 +1,6 @@
 # zaynedoc.dev — Astro migration
 
-Phase 0 establishes the build and records the existing portfolio. The preview homepage is temporary. Portfolio content and visual fidelity are scheduled for Phase 1.
+Phase 1 brings the portfolio's static content and original styling to Astro. The build includes `/`, `/roles`, `/works`, `/me`, `/works/opacity`, `/resume`, and a 404 page.
 
 ## Run the preview
 
@@ -14,7 +14,9 @@ npm run preview
 
 Open http://localhost:4321. For development, use `npm run dev`.
 
-The production build contains a static homepage and 404 page. Both work with JavaScript disabled. Preview pages request no indexing. The production domain, redirects, original typography, SEO and portfolio styling will be configured as content is migrated.
+Every portfolio page works with JavaScript disabled and ships no executable client JavaScript. Original typography, fixed gradient, content widths, metadata and social previews are included. Structured data is embedded as JSON-LD. The canonical domain remains `https://zaynedoc.dev`.
+
+Use `npm run check:static` against the running production preview for browser validation. Use `npm run audit:static` for mobile Lighthouse measurements. Both commands use an installed Google Chrome. `PREVIEW_URL` overrides the default local address. [Phase 1 notes](docs/phase-1/README.md) describe the temporary static behavior and remaining work.
 
 ## Review checkpoints
 
@@ -23,7 +25,7 @@ Each phase is committed and pushed for review before work starts on the followin
 | Phase | Deliverable | Status |
 | --- | --- | --- |
 | 0 | Astro foundation and Next.js baseline | Implemented |
-| 1 | Static portfolio pages and original styling | Pending |
+| 1 | Static portfolio pages and original styling | Implemented |
 | 2 | Essential interactions and navigation state | Pending |
 | 3 | Media and delivery optimization | Pending |
 | 4 | Motion with reduced-motion support | Pending |
@@ -45,6 +47,6 @@ See [the baseline notes](docs/baseline/README.md), [results table](docs/baseline
 
 ## Validation
 
-`npm run build` runs Astro diagnostics and creates `dist/`. The Phase 0 browser smoke check verifies HTTP 200 for `/`, HTTP 404 for an unavailable route, no script elements, and no horizontal overflow at 1440 and 390 pixels with JavaScript disabled.
+`npm run build` runs Astro diagnostics and creates `dist/`. Browser checks cover all six portfolio routes at 1440 and 390 pixels with JavaScript enabled and disabled. They verify static rendering, native disclosures, media files, local links and anchors, redirect fallbacks, indexing files and the unavailable routes. The checks also reject executable scripts, hidden reading content, page overflow, video requests and Wave API calls.
 
-The placeholder is not representative of the completed portfolio's performance. Future comparisons must use equivalent content, device settings and production builds. Lighthouse is a lab measurement. Real-user interaction latency requires field data after deployment.
+Phase 1 uses still previews and defers interactive features. Compare [its performance results](docs/phase-1/performance.md) with those differences in mind. Future comparisons must use equivalent content, device settings and production builds. Lighthouse is a lab measurement. Real-user interaction latency requires field data after deployment.

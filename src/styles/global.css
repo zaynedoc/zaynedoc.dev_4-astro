@@ -1,0 +1,384 @@
+@import "./tokens.css";
+/* Minimal reset replacing Tailwind preflight for the migrated pages. */
+*,::before,::after { box-sizing: border-box; }
+h1,h2,h3,p,figure,dl,dd,ul,ol { margin: 0; }
+h1,h2,h3 { font-size: inherit; font-weight: inherit; }
+ul,ol { list-style: none; padding: 0; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+
+@font-face {
+  font-family: "Zalando Sans SemiExpanded";
+  src: url("/fonts/zalando-sans-semi-expanded-regular.ttf") format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Zalando Sans SemiExpanded";
+  src: url("/fonts/zalando-sans-semi-expanded-medium.ttf") format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 500;
+}
+
+:root {
+  --page-background: #11182d;
+  --text-primary: #d7d5ef;
+  --text-secondary: #d1aeef;
+  --decoration-muted: #74768e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--page-background);
+  overflow-x: clip;
+}
+
+body {
+  min-block-size: 100%;
+  margin: 0;
+  background: var(--page-background);
+  color: var(--text-primary);
+  font-family: "Zalando Sans SemiExpanded", Arial, sans-serif;
+  overflow-x: clip;
+}
+
+/* The variable text font lacks the landing page's northeast arrow. */
+.external-arrow {
+  font-family: var(--font-archive-display);
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* The library and archived sites keep their own type and color themes. */
+.portfolio {
+  --ink: #190625;
+  --copy: #2e0b42;
+  --accent: #6b318c;
+  --line: #2e0b4240;
+  --content-width: 40rem;
+  --rounding: 0.5rem;
+  --rule-hairline: 1px;
+  --row-gap: clamp(2rem, min(5vw, 4.5svh), 3rem);
+  --section-gap: calc(2 * var(--row-gap));
+  --gradient-stop: 75%;
+  --edge-fade: min(8svh, clamp(3rem, 7vw, 5.5rem));
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100dvh;
+  color: var(--copy);
+  font-family: "Zalando Sans Variable", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Use the same fixed gradient behind the page and over its edges. */
+.portfolio::before,
+.portfolio::after {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(#fff, #f2eaf7 var(--gradient-stop), #f4e4ff);
+  pointer-events: none;
+}
+
+.portfolio::before {
+  z-index: -1;
+  content: "";
+}
+
+@supports (mask-image: linear-gradient(black, transparent)) {
+  .portfolio::after {
+    --fade-stops: #000, #0008 40%, #0002 80%, transparent;
+    content: "";
+    z-index: 1;
+    mask-image: linear-gradient(to bottom, var(--fade-stops)),
+                linear-gradient(to top, var(--fade-stops));
+    mask-position: top, bottom;
+    mask-size: 100% var(--edge-fade);
+    mask-repeat: no-repeat;
+  }
+}
+
+@media (forced-colors: active), (prefers-contrast: more), (prefers-reduced-transparency: reduce) {
+  .portfolio::after {
+    content: none;
+  }
+}
+
+html:has(.portfolio),
+body:has(.portfolio) {
+  background: white;
+}
+
+.portfolio a,
+.portfolio .email-link {
+  color: inherit;
+  text-decoration: underline dotted from-font;
+  text-underline-position: from-font;
+  text-underline-offset: 0.08333em;
+  text-decoration-skip-ink: none;
+}
+
+.portfolio a:hover,
+.portfolio .email-link:hover {
+  color: var(--accent);
+  text-decoration-style: solid;
+}
+
+.portfolio :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+  scroll-margin-block: var(--edge-fade);
+}
+
+/* Draw the hairline above the media without changing its dimensions or hit area. */
+.media-frame::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  content: "";
+  border: var(--rule-hairline) solid var(--line);
+  border-radius: var(--rounding);
+  pointer-events: none;
+}
+
+.interior,
+.resume-page {
+  display: flex;
+  flex-direction: column;
+  padding-block-start: var(--section-gap);
+}
+
+.site-header {
+  align-self: center;
+  color: #000;
+  font-size: var(--text-md);
+  font-stretch: expanded;
+  line-height: 1.2;
+}
+
+.interior {
+  gap: var(--section-gap);
+  width: min(90%, var(--content-width));
+  margin-inline: auto;
+}
+
+.portfolio-section,
+.about-heading,
+.about-copy,
+.album-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: var(--row-gap);
+}
+
+.portfolio-section,
+.portfolio-section > h2[id],
+.portfolio-section .about-heading > h2[id] {
+  scroll-margin-top: max(3rem, var(--edge-fade));
+}
+
+.portfolio-section:has(details) {
+  gap: min(var(--row-gap), var(--space-xl));
+}
+
+.portfolio-section h2,
+.about-heading h1 {
+  font-family: var(--font-archive-display);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--copy);
+}
+
+.portfolio-section header > p {
+  margin-top: var(--space-xs);
+}
+
+.site-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-sm) var(--space-md);
+  padding-block: var(--space-md) calc(var(--edge-fade) + var(--space-md));
+  color: var(--accent);
+  font-size: 0.9375rem;
+}
+
+.site-navigation,
+.site-contacts {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-xs) clamp(1.25rem, 3vw, 2rem);
+}
+
+.back-to-top,
+.footer-email {
+  justify-self: end;
+}
+
+.about-heading {
+  gap: 1em;
+}
+
+.about-copy {
+  gap: 0.5em;
+}
+
+.album-showcase {
+  gap: var(--space-lg);
+  margin-block-end: calc(var(--row-gap) / -2);
+}
+
+.album-info {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--space-sm) var(--space-lg);
+}
+
+.album-info > div {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: baseline;
+}
+
+.album-info dt {
+  font-family: var(--font-archive-display);
+  font-weight: 500;
+}
+
+.album-info__value {
+  min-width: 0;
+  container-type: inline-size;
+}
+
+.portfolio .album-info__link {
+  position: relative;
+  display: inline-flex;
+  max-width: 100%;
+  gap: 0.25em;
+  align-items: baseline;
+  vertical-align: top;
+  white-space: nowrap;
+  text-decoration-line: none;
+}
+
+/* One underline spans the clipped title, the gaps, and the external arrow. */
+.album-info__link::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0.0625em;
+  border-bottom: var(--rule-hairline) dotted currentColor;
+}
+
+.album-info__link:hover::after {
+  border-bottom-style: solid;
+}
+
+.album-info__link > span:not(.external-arrow) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.album-info__artist {
+  /* Leave room for the title and arrow even on long artist credits. */
+  flex: none;
+  max-width: calc(100cqi - 5em);
+}
+
+.album-info__listen-count {
+  color: var(--accent);
+  text-align: end;
+  white-space: nowrap;
+}
+
+@media (max-width: 40rem) {
+  .album-info {
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: var(--space-md);
+  }
+
+  .album-info > div {
+    row-gap: var(--space-2xs);
+  }
+
+  .album-info__value {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+.not-found h1 {
+  font-size: 3em;
+}
+
+.resume-toolbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: var(--section-gap);
+  padding: 0 4vw 1rem;
+}
+
+.resume-document {
+  width: 100%;
+  min-height: min(60dvh, 24rem);
+  /* The embedded PDF scrolls independently of the surrounding page. */
+  margin-block-end: var(--edge-fade);
+  flex: 1;
+  border: 0;
+  background: #525659;
+}
+
+.resume-fallback {
+  display: grid;
+  place-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  text-align: center;
+  background: white;
+}
+
+@media (max-width: 48rem) {
+  .interior {
+    width: min(calc(100% - 2.5rem), 89%, var(--content-width));
+  }
+
+  .site-navigation,
+  .site-contacts {
+    column-gap: var(--space-md);
+  }
+
+  .responsive-copy-break {
+    display: none;
+  }
+}
+
+@media (max-width: 38rem) {
+  .site-navigation,
+  .footer-email {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .site-navigation {
+    column-gap: clamp(0.5rem, 10vw - 1.5rem, 1rem);
+  }
+
+  .back-to-top {
+    grid-area: 2 / 2;
+  }
+}

@@ -1,0 +1,6 @@
+---
+interface Props { name: string; description: string; }
+const { name, description } = Astro.props;
+---
+<figure><img src={`/videos/opacity/${name}.png`} width="1600" height="520" alt={description} loading="lazy" decoding="async" /></figure>
+<style>img { width: 100%; height: auto; }</style>

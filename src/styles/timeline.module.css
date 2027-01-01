@@ -1,0 +1,224 @@
+.list {
+  --detail-gap: clamp(1rem, 3vw, 1.25rem);
+  --media-gap: clamp(1.25rem, 4vw, 2rem);
+  display: grid;
+  gap: var(--row-gap);
+}
+
+.entry {
+  min-width: 0;
+  scroll-margin-block-start: clamp(2rem, 10svh, 6rem);
+}
+
+.entry:not(:last-child) .panel {
+  padding-block-end: var(--detail-gap);
+}
+
+.entry[open] .summary {
+  margin-block-end: var(--detail-gap);
+}
+
+.entry[open]:has(.video, .thumbnail, section) .summary {
+  margin-block-end: var(--media-gap);
+}
+
+
+.summary {
+  --text-gap: var(--space-xs);
+  display: flex;
+  align-items: center;
+  gap: var(--detail-gap);
+  line-height: 1.25rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.logo {
+  position: relative;
+  overflow: hidden;
+  flex: none;
+  /* Cap the square at the height of a title, the gap and a date line. */
+  width: clamp(2.5rem, 12vw, 2lh + var(--text-gap));
+  aspect-ratio: 1;
+  border-radius: var(--rounding);
+  background: white;
+}
+
+.logo img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.logo [data-logo="knight-hacks"] {
+  width: 101.25%;
+  max-width: none;
+  left: -0.63%;
+}
+
+.logo [data-logo="kdi"] {
+  left: -0.4%;
+  top: -3.37%;
+}
+
+.text {
+  min-width: 0;
+  display: grid;
+  gap: var(--text-gap);
+  overflow-wrap: anywhere;
+}
+
+.title {
+  color: var(--ink);
+  display: flex;
+  gap: 0.625em;
+  align-items: center;
+}
+
+.title img {
+  flex: none;
+}
+
+.detail {
+  font-size: 0.9375em;
+  text-wrap: pretty;
+}
+
+.name,
+.compact {
+  font-weight: 500;
+}
+
+.name {
+  font-family: var(--font-archive-display);
+}
+
+.toggle {
+  flex: 0 0 var(--space-lg);
+  margin-left: auto;
+  font-size: 1.375em;
+  line-height: 1;
+  text-align: center;
+}
+
+.toggle::after {
+  content: "+";
+}
+
+.entry[open] .toggle::after {
+  content: "-";
+}
+
+.summary:hover :is(.title, .toggle),
+.summary:focus-visible .toggle {
+  color: var(--accent);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  --color-rule: var(--line);
+  --color-paper-raised: white;
+  --color-focus: var(--accent);
+}
+
+.panel > a {
+  align-self: flex-start;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm) var(--space-md);
+}
+
+.panel > a:has(img) {
+  width: 100%;
+}
+
+.panel > :is(.video, .thumbnail, a, section) + .description {
+  margin-block-start: var(--media-gap);
+}
+
+.description + a,
+.description + .actions,
+.description > a {
+  margin-block-start: var(--space-sm);
+}
+
+.description > a {
+  display: block;
+  width: fit-content;
+}
+
+.video video,
+.thumbnail {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--rounding);
+}
+
+.video,
+.panel > .thumbnail {
+  aspect-ratio: 16 / 9;
+}
+
+.video {
+  position: relative;
+}
+
+.video video {
+  height: 100%;
+  background: var(--ink);
+  object-fit: contain;
+}
+
+.thumbnail {
+  outline: var(--rule-hairline) solid var(--line);
+  outline-offset: calc(-1 * var(--rule-hairline));
+  object-fit: cover;
+}
+
+.description {
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+.description ul {
+  list-style: disc;
+  padding-inline-start: 1em;
+}
+
+.description li::marker {
+  font-size: 0.75em;
+}
+
+.description li + li,
+.description p + p {
+  margin-block-start: 1em;
+}
+
+@media (width < 40rem) {
+  .summary {
+    --text-gap: var(--space-2xs);
+    gap: var(--space-sm);
+  }
+
+  .title {
+    align-items: start;
+    flex-direction: column;
+    gap: 0.1875rem;
+    text-wrap: balance;
+  }
+
+  .title img {
+    display: none;
+  }
+}

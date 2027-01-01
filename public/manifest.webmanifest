@@ -1,0 +1,9 @@
+{
+  "name": "Zayne Dockery",
+  "short_name": "zaynedoc.dev",
+  "description": "Zayne Dockery’s full-stack engineering and cloud infrastructure projects, experience, and student leadership at UCF.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+}

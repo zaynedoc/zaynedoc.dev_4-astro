@@ -1,0 +1,157 @@
+.landing {
+  --gradient-stop: 95%;
+  --inset: clamp(1.5rem, 5.25vw, 4rem);
+  display: flex;
+  justify-content: center;
+  line-height: 1.375;
+}
+
+.outline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--row-gap);
+  /* Leave enough space for the three contact links and the copy button. */
+  width: min(100%, 44rem + 2 * var(--inset));
+  padding: clamp(2rem, 7svh, 5rem) var(--inset);
+}
+
+/* The vertical rule in the handoff fades out towards the bottom. */
+.outline::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 auto;
+  translate: 50% 0;
+  width: 2px;
+  background: repeating-linear-gradient(var(--line) -5px 5px, transparent 5px 15px);
+  mask-image: linear-gradient(#0004, transparent);
+  pointer-events: none;
+}
+
+@media (max-width: 52rem) {
+  .outline::after {
+    display: none;
+  }
+}
+
+.intro,
+.group {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.intro {
+  gap: clamp(1rem, 2vw, 1.5rem);
+  max-width: var(--content-width);
+  text-wrap: pretty;
+}
+
+.intro h1 {
+  color: var(--ink);
+  font-family: var(--font-archive-display);
+  font-size: var(--text-md);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.intro p a {
+  white-space: nowrap;
+}
+
+.brackets {
+  --link-gap: clamp(0.875rem, 2.5vw, 1.5rem);
+}
+
+.brackets,
+.links,
+.links li:last-child {
+  display: flex;
+  min-width: 0;
+  align-items: baseline;
+  gap: 0.75rem var(--link-gap);
+}
+
+.brackets > span,
+.links li > span {
+  color: var(--line);
+}
+
+.links {
+  flex-wrap: wrap;
+}
+
+.links li {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Keep “more...” usable before measurement, even on a slow connection. */
+
+
+.links[data-fitted] {
+  flex: 1;
+  flex-wrap: nowrap;
+}
+
+.links[data-fitted] li {
+  flex: none;
+  white-space: nowrap;
+}
+
+.links a {
+  display: inline-block;
+}
+
+@media (max-width: 48rem) {
+  .outline {
+    padding-inline: clamp(1.25rem, 5vw, 3rem);
+  }
+
+  .group p {
+    text-wrap: balance;
+  }
+
+  .links {
+    row-gap: 0.25rem;
+  }
+
+  .links :is(a, button) {
+    padding-block: 0.5rem;
+  }
+}
+
+/* Phones in portrait and short touch screens in landscape. */
+@media (width < 40rem), (pointer: coarse) and (width < 64rem) and (height <= 30rem) {
+  .landing {
+    --edge-fade: min(4svh, 3rem);
+  }
+
+  .outline {
+    padding-block: var(--edge-fade);
+    gap: clamp(1rem, 12svh - 3rem, 2rem);
+  }
+
+  @media (height < 34rem) {
+    .landing {
+      line-height: 1.3125;
+    }
+
+    .outline {
+      padding-block: 0.375rem;
+      gap: clamp(0.5rem, 10svh - 1.5rem, 1rem);
+    }
+
+    .intro {
+      gap: 0.5rem;
+    }
+
+    .group {
+      gap: 0;
+    }
+
+    .links :is(a, button) {
+      padding-block: 0.1875rem;
+    }
+  }
+}

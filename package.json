@@ -11,7 +11,9 @@
     "check": "astro check",
     "build": "astro check && astro build",
     "preview": "astro preview",
-    "baseline": "node scripts/capture-baseline.mjs"
+    "baseline": "node scripts/capture-baseline.mjs",
+    "check:static": "node scripts/check-static.mjs",
+    "audit:static": "node scripts/audit-static.mjs"
   },
   "dependencies": {
     "astro": "7.5.8"

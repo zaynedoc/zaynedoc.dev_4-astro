@@ -1,0 +1,133 @@
+{
+  "conditions": "Single mobile Lighthouse run per route against localhost production preview, default simulated throttling. Static still previews and deferred features differ from source. These are phase measurements, not a completed migration comparison.",
+  "audits": [
+    {
+      "route": "/",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:53:33.311Z",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "first-contentful-paint": 754.0825,
+        "largest-contentful-paint": 754.0825,
+        "cumulative-layout-shift": 0.003065765241259547,
+        "total-blocking-time": 0,
+        "total-byte-weight": 229111
+      },
+      "findings": []
+    },
+    {
+      "route": "/roles",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:53:37.353Z",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "first-contentful-paint": 753.7054,
+        "largest-contentful-paint": 753.7054,
+        "cumulative-layout-shift": 0.0002412842992922787,
+        "total-blocking-time": 0,
+        "total-byte-weight": 662289
+      },
+      "findings": []
+    },
+    {
+      "route": "/works",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:53:42.162Z",
+      "categories": {
+        "performance": 1,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "first-contentful-paint": 753.4971,
+        "largest-contentful-paint": 753.4971,
+        "cumulative-layout-shift": 0.0002412842992922787,
+        "total-blocking-time": 0,
+        "total-byte-weight": 233008
+      },
+      "findings": []
+    },
+    {
+      "route": "/me",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:53:47.020Z",
+      "categories": {
+        "performance": 0.99,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "first-contentful-paint": 755.3106,
+        "largest-contentful-paint": 2181.63825,
+        "cumulative-layout-shift": 0.001217874865098685,
+        "total-blocking-time": 0,
+        "total-byte-weight": 438259
+      },
+      "findings": []
+    },
+    {
+      "route": "/works/opacity",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:53:51.863Z",
+      "categories": {
+        "performance": 0.89,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.69
+      },
+      "metrics": {
+        "first-contentful-paint": 905.4909,
+        "largest-contentful-paint": 1430.4909,
+        "cumulative-layout-shift": 0.2190133274216083,
+        "total-blocking-time": 0,
+        "total-byte-weight": 3659222
+      },
+      "findings": [
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing"
+        }
+      ]
+    },
+    {
+      "route": "/resume",
+      "lighthouseVersion": "13.9.1",
+      "fetchTime": "2027-01-01T06:53:56.777Z",
+      "categories": {
+        "performance": 0.95,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.66
+      },
+      "metrics": {
+        "first-contentful-paint": 752.17535,
+        "largest-contentful-paint": 752.17535,
+        "cumulative-layout-shift": 0.13632876911095695,
+        "total-blocking-time": 0,
+        "total-byte-weight": 224393
+      },
+      "findings": [
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing"
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration"
+        }
+      ]
+    }
+  ]
+}

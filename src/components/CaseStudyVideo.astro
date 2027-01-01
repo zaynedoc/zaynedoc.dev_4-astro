@@ -1,0 +1,6 @@
+---
+interface Props { src: string; width: number; height: number; label: string; }
+const { width, height, label } = Astro.props;
+---
+<figure><img src="/images/opacity/overview.webp" alt={label} width={width} height={height} decoding="async" fetchpriority="high" /></figure>
+<style>img { width: 100%; height: auto; border-radius: var(--rounding); }</style>

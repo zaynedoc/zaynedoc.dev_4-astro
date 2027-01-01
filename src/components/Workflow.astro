@@ -1,0 +1,33 @@
+---
+import styles from '../styles/home.module.css';
+const tools = [
+  ["Zed", "https://zed.dev/"],
+  ["Delta", "https://delta.dev/"],
+  ["Figma", "https://www.figma.com/"],
+  ["Next.js", "https://nextjs.org/"],
+  ["Astro", "https://astro.build/"],
+  ["Vercel", "https://vercel.com/"],
+  ["Cloudflare", "https://www.cloudflare.com/"],
+  ["Supabase", "https://supabase.com/"],
+  ["Windows 11", "https://www.microsoft.com/windows/windows-11"],
+  ["Arch (GNOME)", "https://archlinux.org/"],
+];
+
+
+---
+<div class="about-copy">
+      <p id="workflow-label">Stuff I use in my usual workflow:</p>
+      <div class={styles.brackets}>
+        <span aria-hidden="true">[</span>
+        <ul class={styles.links} aria-labelledby="workflow-label">
+          {tools.map(([name, href], index) => (
+            <li>
+              <a href={href} rel="noreferrer" target="_blank">
+                {name} <span class="external-arrow" aria-hidden="true">↗</span>
+              </a>
+              {index === tools.length - 1 && <span aria-hidden="true">]</span>}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>

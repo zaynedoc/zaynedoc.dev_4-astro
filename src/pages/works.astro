@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import WorkTimeline from '../components/WorkTimeline.astro';
+import timeline from '../data/timeline.json';
+const { projects, pages } = timeline;
+---
+<BaseLayout page="works">
+<main class="portfolio interior" id="top">
+      <SiteHeader />
+      <h1 class="sr-only">Selected work and projects</h1>
+      <section class="portfolio-section fade-group" aria-labelledby="projects">
+        <h2 id="projects">Projects ({projects.length})</h2>
+        <WorkTimeline items={projects} />
+      </section>
+      <section class="portfolio-section fade-group" id="pages" aria-labelledby="pages-heading">
+        <header>
+          <h2 id="pages-heading">Pages ({pages.length})</h2>
+          <p>Some of these older pages work best on desktop.</p>
+        </header>
+        <WorkTimeline items={pages} />
+      </section>
+      <SiteFooter />
+    </main>
+</BaseLayout>
