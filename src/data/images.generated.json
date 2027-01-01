@@ -1,4 +1,38 @@
 {
+  "/images/1118.png": {
+    "width": 1919,
+    "height": 1079,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/b590a7ee517425c3-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/b590a7ee517425c3-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/b590a7ee517425c3-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/b590a7ee517425c3-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/b590a7ee517425c3-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/b590a7ee517425c3-1280.webp"
+      },
+      {
+        "width": 1919,
+        "src": "/images/optimized/b590a7ee517425c3-1919.webp"
+      }
+    ]
+  },
   "/images/albums/ado_kyogen.webp": {
     "width": 1000,
     "height": 1000,
@@ -2662,6 +2696,40 @@
       {
         "width": 1982,
         "src": "/images/optimized/bd3e0740a83272b7-1982.webp"
+      }
+    ]
+  },
+  "/images/project-posters/1118.webp": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 128,
+        "src": "/images/optimized/e465fa166538a6be-128.webp"
+      },
+      {
+        "width": 256,
+        "src": "/images/optimized/e465fa166538a6be-256.webp"
+      },
+      {
+        "width": 320,
+        "src": "/images/optimized/e465fa166538a6be-320.webp"
+      },
+      {
+        "width": 640,
+        "src": "/images/optimized/e465fa166538a6be-640.webp"
+      },
+      {
+        "width": 960,
+        "src": "/images/optimized/e465fa166538a6be-960.webp"
+      },
+      {
+        "width": 1280,
+        "src": "/images/optimized/e465fa166538a6be-1280.webp"
+      },
+      {
+        "width": 1920,
+        "src": "/images/optimized/e465fa166538a6be-1920.webp"
       }
     ]
   },

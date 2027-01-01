@@ -153,9 +153,15 @@ try {
     for(const prefix of ['archive','works']) for(const id of ['1118','szg']) {
       const response=await request.get(`${origin}/${prefix}/portfolio-v2/${id}`,{maxRedirects:0});
       assert.equal(response.status(),308);
-      assert.equal(response.headers().location,`/works#${id}`);
+      assert.equal(response.headers().location,`/works/${id}`);
     }
-    for(const route of ['/missing','/works/1118','/works/szg']) assert.equal((await request.get(origin+route)).status(),404);
+    for(const route of ['/missing','/api/editor/save-room']) assert.equal((await request.get(origin+route)).status(),404);
+    for (const id of ['1118', 'szg']) {
+      const response = await request.get(origin + '/' + id, { maxRedirects: 0 });
+      assert.equal(response.status(), 308);
+      assert.equal(response.headers().location, '/works/' + id);
+      assert.equal((await request.get(origin + '/works/' + id)).status(), 200);
+    }
     const pdf=await request.head(origin+'/Zayne_Dockery_Resume.pdf');
     assert.match(pdf.headers()['x-robots-tag'],/noindex/);
     const data=await request.get(origin+'/data/library.json');

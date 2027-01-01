@@ -7,7 +7,7 @@ async function walk(directory) {
   for(const item of await readdir(directory,{withFileTypes:true})) {
     const path=join(directory,item.name);
     if(item.isDirectory()) { await walk(path); continue; }
-    if(!item.name.endsWith('.mp4') || item.name==='1118.mp4') continue;
+    if(!item.name.endsWith('.mp4')) continue;
     const relative=path.slice(source.length).replaceAll('\\','/');
     if(!/^\/(projects|geometry-dash|opacity)\//.test(relative)) continue;
     const target=`public/videos${relative}`;

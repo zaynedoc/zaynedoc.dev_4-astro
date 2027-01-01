@@ -1,0 +1,8 @@
+---
+import Experience from '../../layouts/Experience.astro';
+import SuperZayneGalaxy from '../../components/szg/SuperZayneGalaxy';
+import '../../components/szg/utilities.css';
+---
+<Experience title="Super Zayne Galaxy" description="A 3D space experience inspired by Super Mario Galaxy." image="/og/szg.jpg">
+  <SuperZayneGalaxy client:only="react" />
+</Experience>
